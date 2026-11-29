@@ -1,11 +1,253 @@
 {
   "metadata": {
-    "lastRefreshed": "2026-11-28",
-    "nextRefresh": "2026-11-29",
-    "totalTracked": 18858,
+    "lastRefreshed": "2026-11-29",
+    "nextRefresh": "2026-11-30",
+    "totalTracked": 18872,
     "coverageStart": "2024-01-01"
   },
   "developments": [
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-australian-dairy-conference-2027-heads-to-ade",
+      "title": "Australian Dairy Conference 2027 Heads to Adelaide Under “Our Dairy Industry. Ours to Shape.”",
+      "summary": "Australian Dairy Conference 2027 takes place Feb 24–26 in Adelaide with sessions on AI, TMR vs. pasture, biosecurity, and leadership.",
+      "date": "2026-11-29",
+      "sourceUrl": "https://en.edairynews.com/australian-dairy-conference-2027-heads-to-adelaide-under-our-dairy-industry-ours-to-shape/",
+      "sourceName": "eDairyNews",
+      "function": "Nutrition & Feeding",
+      "region": "Australia",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-idf-world-dairy-summit-2026-concludes-in-auck",
+      "title": "IDF World Dairy Summit 2026 Concludes in Auckland With Handover to Mumbai",
+      "summary": "The IDF World Dairy Summit 2026 concludes in Auckland on healthy people, planet, and economies, handing hosting duties to Mumbai for 2027.",
+      "date": "2026-11-29",
+      "sourceUrl": "https://en.edairynews.com/idf-world-dairy-summit-2026-concludes-in-auckland-with-handover-to-mumbai/",
+      "sourceName": "eDairyNews",
+      "function": "Animal Health",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-australian-dairy-nutritionals-sees-key-agm-re",
+      "title": "Australian Dairy Nutritionals Sees Key AGM Resolutions Rejected as Two Directors Step Down",
+      "summary": "Australian Dairy Nutritionals shareholders reject remuneration, director, and incentive resolutions at its 2026 AGM as Peter Nathan and Daniel Espie step down.",
+      "date": "2026-11-29",
+      "sourceUrl": "https://en.edairynews.com/australian-dairy-nutritionals-sees-key-agm-resolutions-rejected-as-two-directors-step-down/",
+      "sourceName": "eDairyNews",
+      "function": "Nutrition & Feeding",
+      "region": "Australia",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-aprueban-un-acuerdo-judicial-de-the-a",
+      "title": "Australian court approves The a2 Milk Company's AUD 62 million shareholder settlement",
+      "summary": "The Supreme Court of Victoria approved a settlement of AUD 62 million by The a2 Milk Company Limited to resolve a shareholder class action. The terms, announced in late November 2026, involve no admission of liability by the company.",
+      "date": "2026-11-28",
+      "sourceUrl": "https://dairynews.today/news/aprueban_un_acuerdo_judicial_de_the_a2_milk_company_por_62_millones_de_aud_2546506.html",
+      "sourceName": "DairyNews.today",
+      "function": "Product Development",
+      "region": "Australia",
+      "company": "a2 Milk",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-brazil-argentina-supplied-84-4-of-whe",
+      "title": "Brazil: Argentina supplied 84.4% of whey imports; five countries supplied 98.4% of lactose",
+      "summary": "Brazil’s 2025 import figures show Argentina accounting for 84.4% of whey purchases by value, while five countries represented 98.4% of spending on lactose and lactose syrup. The United States led the latter category with a 30.0% share, and no supplier accounted for more than a third of its value.",
+      "date": "2026-11-28",
+      "sourceUrl": "https://dairynews.today/news/brazil_argentina_supplied_84_4_of_whey_imports_five_countries_supplied_98_4_of_lactose_3536112.html",
+      "sourceName": "DairyNews.today",
+      "function": "Dairy Processing",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-university-of-toronto-study-links-who",
+      "title": "University of Toronto study links whole milk to nearly 70% lower childhood obesity risk",
+      "summary": "Children who drank whole milk at about five years old had a nearly 70% lower risk of obesity around age eight than those drinking skimmed milk, according to University of Toronto researchers. The whole-milk group also had a significantly lower body-mass index.",
+      "date": "2026-11-28",
+      "sourceUrl": "https://dairynews.today/news/university_of_toronto_study_links_whole_milk_to_nearly_70_lower_childhood_obesity_risk_9048680.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-consumer-reports-kite-hill-vanilla-al",
+      "title": "Consumer Reports: Kite Hill vanilla almond yogurt ranks last among 24 dairy-free products",
+      "summary": "Kite Hill’s Vanilla Almond Milk Yogurt received the lowest rating in Consumer Reports’ assessment of 24 dairy-free yogurts, with poor scores for sensory qualities and nutrition. Harmless Harvest’s strawberry-flavoured Dairy-free Organic Coconut Yogurt ranked highest.",
+      "date": "2026-11-28",
+      "sourceUrl": "https://dairynews.today/news/consumer_reports_kite_hill_vanilla_almond_yogurt_ranks_last_among_24_dairy_free_products_7863114.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-hf-cross-cow-wins-indian-dairy-compet",
+      "title": "HF-cross cow wins Indian dairy competition with 57.08 kg daily milk yield",
+      "summary": "A Holstein Friesian cross-bred cow belonging to Ravi Sharma of Sandhir village, Karnal, won the milk-production competition after yielding 57.08 kg over 24 hours. The result came at the close of the three-day National Dairy Mela and Agri-Expo 2026, hosted by the National Dairy Research Institute (NDRI) in Karnal.",
+      "date": "2026-11-28",
+      "sourceUrl": "https://dairynews.today/news/hf_cross_cow_wins_indian_dairy_competition_with_57_08_kg_daily_milk_yield_2060944.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-irish-dairy-farmer-agrinet-herdapp-si",
+      "title": "Irish dairy farmer: AgriNet HerdApp simplifies record-keeping and inspection preparation",
+      "summary": "Waterford dairy farmer Shane Fitzgerald says AgriNet HerdApp has reduced the time he spends maintaining farm records and preparing for inspections. After a decade using the app, he regards access to records on his phone as one of its main benefits.",
+      "date": "2026-11-28",
+      "sourceUrl": "https://dairynews.today/news/irish_dairy_farmer_agrinet_herdapp_simplifies_record_keeping_and_inspection_preparation_5666816.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-ndussl-to-raise-milk-procurement-pric",
+      "title": "NDUSSL to raise milk procurement price by ₹3 per litre from February 2027",
+      "summary": "Nainital Dugdh Utpadak Sahakari Sangh Limited (NDUSSL) will increase the price it pays for milk by ₹3 per litre from February 1, 2027. The cooperative expects about 34,000 milk-producing families to benefit.",
+      "date": "2026-11-28",
+      "sourceUrl": "https://dairynews.today/news/ndussl_to_raise_milk_procurement_price_by_3_per_litre_from_february_2027_9686403.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-india-suspends-food-safety-officer-ov",
+      "title": "India suspends food-safety officer over alleged inaction on Goras Bhandar inspections",
+      "summary": "Maharashtra’s food-safety commissioner, Tukaram Mundhe, has suspended Wardha officer P. B. Topale over allegations that he failed to act on inspection findings concerning dairy cooperative Goras Bhandar. The November 27, 2026 order takes immediate effect and proposes disciplinary proceedings under state civil-service rules.",
+      "date": "2026-11-28",
+      "sourceUrl": "https://dairynews.today/news/india_suspends_food_safety_officer_over_alleged_inaction_on_goras_bhandar_inspections_6326016.html",
+      "sourceName": "DairyNews.today",
+      "function": "Quality & Food Safety",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-milking-checks-five-observation-point",
+      "title": "Milking checks: five observation points for detecting early problems",
+      "summary": "An article translated from Food & AB for eDairyNews outlines five stages of milking at which staff can spot early signs of problems. It recommends observing cow behaviour, milk flow and teat condition, alongside routine measures such as bulk-tank somatic-cell counts and clinical mastitis records.",
+      "date": "2026-11-28",
+      "sourceUrl": "https://dairynews.today/news/milking_checks_five_observation_points_for_detecting_early_problems_4800648.html",
+      "sourceName": "DairyNews.today",
+      "function": "Animal Health",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-58578-kijst-v3i3-12806",
+      "title": "Genomic Organisation and Promoter Analysis of the Beta-Lactoglobulin (BLG) Gene in Cattle, Sheep, and Goats",
+      "summary": "β-Lactoglobulin is a major whey protein in ruminant milk, and its transcriptional regulation is relevant to milk yield and quality. This study compared the genomic organization, chromosomal location, synteny, and promoter architecture of the β-lactoglobulin gene (BLG) in cattle, sheep, and goats. Gene models from Ensembl, NCBI, and other databases were used to compare exon–intron organization and ",
+      "date": "2026-11-28",
+      "sourceUrl": "https://doi.org/10.58578/kijst.v3i3.12806",
+      "sourceName": "Kwaghe International Journal of Sciences and Technology",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-purabi-dairy-holds-milk-safety-and-nu",
+      "title": "Purabi Dairy holds milk-safety and nutrition events across Assam",
+      "summary": "Purabi Dairy marked National Milk Day on November 26, 2026, with school visits, consumer campaigns and community activities across Assam. The programme included roadshows in Guwahati and Silchar, sessions at Army establishments and free milk distribution in eight locations.",
+      "date": "2026-11-27",
+      "sourceUrl": "https://dairynews.today/news/purabi_dairy_holds_milk_safety_and_nutrition_events_across_assam_9389848.html",
+      "sourceName": "DairyNews.today",
+      "function": "Marketing",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1016-j-cryobiol-2026-105912",
+      "title": "Lyophilized Coffea arabica pulp extract preserves post-thaw sperm function in Bos taurus breeding bulls",
+      "summary": "Cryopreservation of bovine semen can impair sperm quality through oxidative and cryogenic damage. This study evaluated the effects of lyophilized Coffea arabica pulp (CAP) extract as a natural antioxidant supplement for preserving sperm quality during refrigeration and cryopreservation in Bos taurus breeding bulls. The antioxidant properties of CAP were assessed by determining total phenolic conte",
+      "date": "2026-11-27",
+      "sourceUrl": "https://doi.org/10.1016/j.cryobiol.2026.105912",
+      "sourceName": "Cryobiology",
+      "function": "Breeding & Genetics",
+      "region": "Peru",
+      "institution": "National University Toribio Rodríguez de Mendoza",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
     {
       "id": "rss-DairyNews-today-https-dairynews-today-news-protein-works-appoints-amy-townsend-c",
       "title": "Protein Works appoints Amy Townsend chief growth officer following Lactalis acquisition",
@@ -457,23 +699,6 @@
       "function": "Nutrition & Feeding",
       "region": "Indonesia",
       "institution": "Universitas Gadjah Mada",
-      "rdType": "Research Paper",
-      "tags": [
-        "OpenAlex",
-        "peer-reviewed",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "openalex-10-11648-j-avs-20261406-12",
-      "title": "Review on Potential of Feeding Strategies to Reduce Greenhouse Gas Emission from Ruminant Livestock in the Tropics",
-      "summary": "Ruminant livestock production plays an important role in food security, livelihoods, and economic development in tropical regions. However, it is also a major source of greenhouse gas (GHG) emissions, particularly methane (CH 4) from enteric fermentation and manure management. These emissions contribute to climate change and represent a loss of dietary energy that could otherwise support animal pr",
-      "date": "2026-11-26",
-      "sourceUrl": "https://doi.org/10.11648/j.avs.20261406.12",
-      "sourceName": "Animal and Veterinary Sciences",
-      "function": "Nutrition & Feeding",
-      "region": "Ethiopia",
-      "institution": "Mattu University",
       "rdType": "Research Paper",
       "tags": [
         "OpenAlex",
