@@ -1,11 +1,192 @@
 {
   "metadata": {
-    "lastRefreshed": "2026-12-04",
-    "nextRefresh": "2026-12-05",
-    "totalTracked": 19222,
+    "lastRefreshed": "2026-12-05",
+    "nextRefresh": "2026-12-06",
+    "totalTracked": 19232,
     "coverageStart": "2024-01-01"
   },
   "developments": [
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-from-farm-to-seoul-dairy-farm-led-mission",
+      "title": "From Farm to Seoul: Dairy Farm-Led Mission to South Korea",
+      "summary": "Farmer-led mission to strengthen a strategic market for U.S. dairy, to better understand the trade and policy landscape, and build relationships along the supply chain. In early November, a delegation of U.S. dairy farmers [Read More ...]",
+      "date": "2026-12-05",
+      "sourceUrl": "https://dairybusiness.com/from-farm-to-seoul-dairy-farm-led-mission-to-south-korea/",
+      "sourceName": "Dairy Business",
+      "function": "Farm Management",
+      "region": "South Korea",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-dfa-invests-in-major-expansion-of-the-cre",
+      "title": "DFA Invests In Major Expansion Of The Creamery In Beaver, Utah",
+      "summary": "Project includes a 20-pump fuel station, 6,200-square-foot market and expanded kitchen Dairy Farmers of America (DFA), a leading global dairy cooperative owned by dairy farm families across the United States, is investing in a major [Read More ...]",
+      "date": "2026-12-05",
+      "sourceUrl": "https://dairybusiness.com/dfa-invests-in-major-expansion-of-the-creamery-in-beaver-utah/",
+      "sourceName": "Dairy Business",
+      "function": "Farm Management",
+      "region": "USA",
+      "company": "Dairy Farmers of America",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-dr-tom-earlywine-on-how-producers-can-man",
+      "title": "Dr. Tom Earlywine on how producers can manage weaning and transition stress",
+      "summary": "What happens with a calf from day one through weening? In this episode of DairyVoice, host Connie Kuber of Sealpro Silage Barrier Films talks with Dr. Tom Earlywine on what role early-life nutrition plays in [Read More ...]",
+      "date": "2026-12-04",
+      "sourceUrl": "https://dairybusiness.com/dr-tom-earlywine-on-how-producers-can-manage-weaning-and-transition-stress/",
+      "sourceName": "Dairy Business",
+      "function": "Nutrition & Feeding",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-world-dairy-short-by-dairyvoice-farrah-ne",
+      "title": "World Dairy Short by DairyVoice: Farrah Newberry, CEO of The Dairy Alliance",
+      "summary": "During the 2026 World Dairy Expo, DairyVoice host Mike Opperman of Black Dirt Communications caught up with several notable people that support the dairy industry. Over the next 2 weeks, DairyVoice by DairyBusiness News will [Read More ...]",
+      "date": "2026-12-04",
+      "sourceUrl": "https://dairybusiness.com/world-dairy-short-by-dairyvoice-farrah-newberry-ceo-of-the-dairy-alliance/",
+      "sourceName": "Dairy Business",
+      "function": "Farm Management",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-the-dairy-alliance-celebrates-giving-tues",
+      "title": "The Dairy Alliance Celebrates Giving Tuesday by Inviting Consumers to Support Food Banks Across the Southeast",
+      "summary": "From Our Farm to Your Family campaign inspires holiday giving and celebrates dairy farmers’ year-round commitment to nourishing communities. This Giving Tuesday, The Dairy Alliance is bringing communities across the Southeast together to help [Read More ...]",
+      "date": "2026-12-04",
+      "sourceUrl": "https://dairybusiness.com/the-dairy-alliance-celebrates-giving-tuesday-by-inviting-consumers-to-support-food-banks-across-the-southeast/",
+      "sourceName": "Dairy Business",
+      "function": "Marketing",
+      "region": "USA",
+      "rdType": "Product Launch",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3390-su182312393",
+      "title": "Turning Routine Farm Records into Indicators for Climate-Smart Management: A One-Year Case Study of Milk Yield, Milk Composition, and Ambient Heat Load on a Mediterranean Dairy Goat Excellence Farm",
+      "summary": "Mediterranean dairy goat farms can use routine records to support climate-adaptation learning, but single-year data require cautious interpretation. This case study combined four individual yield snapshots, monthly farm production records, 155 bulk-tank certificates, and hourly ERA5-Land climate data from a farm in central Greece in 2025. Because snapshot-day yields in November and December were p",
+      "date": "2026-12-04",
+      "sourceUrl": "https://doi.org/10.3390/su182312393",
+      "sourceName": "Sustainability",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-22358-jafs-240445-2026",
+      "title": "Preliminary in vitro evaluation of a plant-derived formulation for potential use in mastitis control",
+      "summary": "Mastitis is a common inflammatory disease of the mammary gland in humans and other mammals, frequently associated with bacterial infections, particularly Staphylococcus aureus . Importantly, in dairy cattle, it causes substantial economic losses worldwide. Due to their antimicrobial and anti-inflammatory properties, herbal products may be a promising alternative for mastitis management. Therefore,",
+      "date": "2026-12-04",
+      "sourceUrl": "https://doi.org/10.22358/jafs/240445/2026",
+      "sourceName": "Journal of Animal and Feed Sciences",
+      "function": "Animal Health",
+      "region": "Poland",
+      "institution": "Warsaw University of Technology",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-52338-tjocmb-2026-6222",
+      "title": "Genetic Diversity, Phylogenetic Structure, And Assessment Of The Zoonotic Potential Of Coxiella Burnetii Strains Circulating In Africa: Review Study",
+      "summary": "Background Coxiella burnetii, the agent of Q fever, is an obligate intracellular bacterium with worldwide distribution and major zoonotic and economic impact. In Africa, knowledge of the genetic diversity and phylogenetic structure of circulating strains remains fragmentary. Methods This structured narrative review, reported with reference to the Preferred Reporting Items for Systematic Reviews an",
+      "date": "2026-12-04",
+      "sourceUrl": "https://doi.org/10.52338/tjocmb.2026.6222",
+      "sourceName": "The journal of clinical microbiology.",
+      "function": "Breeding & Genetics",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1007-s43681-026-01523-3",
+      "title": "Neither instruments nor mirrors: animal alterity and the ethics of algorithmic mediation",
+      "summary": "Artificial intelligence systems represent, measure, and interpret animals: sensor collars predict a dairy cow’s fertility, image classifiers count elephants from camera-trap photographs, and machine-learning models search whale vocalizations for structure. This article asks what an ethical relation to an animal known mainly through such systems would require, and proposes representational authorit",
+      "date": "2026-12-04",
+      "sourceUrl": "https://doi.org/10.1007/s43681-026-01523-3",
+      "sourceName": "AI and Ethics",
+      "function": "Digital Platforms & Innovation",
+      "region": "USA",
+      "institution": "Northwestern University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-5281-zenodo-24811877",
+      "title": "ASSESSING THE PROFITABILITY OF AUTOMATION AND ROBOTICS IN LIVESTOCK AND CROP PRODUCTION",
+      "summary": "The article assesses the farm-level profitability of automation and robotics in livestock and crop production on the basis of peer-reviewed economic evidence. Data from Dutch dairy farms show that automatic milking reduces labour use by 29 % while raising capital costs to 12.71 euros per 100 kg of milk against 10.10 euros on conventional farms, so that the overall economic performance of the two s",
+      "date": "2026-12-04",
+      "sourceUrl": "https://doi.org/10.5281/zenodo.24811877",
+      "sourceName": "Zenodo (CERN European Organization for Nuclear Research)",
+      "function": "Robotics & AI",
+      "region": "Global",
+      "institution": "Toshkent iqtisodiyot va texnologiyalari universiteti",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3390-foods15234395",
+      "title": "Antimicrobial Resistance and Foodborne Bacterial Contamination in Raw Goat Milk as a Potential Public Health Concern in Thailand",
+      "summary": "The emergence of antimicrobial resistance in foodborne pathogens has become a challenge to food safety worldwide. This study evaluated the microbiological quality, chemical composition, and antimicrobial resistance profiles of bacterial isolates from raw goat milk in central and southern Thailand. From June 2024 to March 2025, a cross-sectional study was conducted using raw goat milk samples colle",
+      "date": "2026-12-04",
+      "sourceUrl": "https://doi.org/10.3390/foods15234395",
+      "sourceName": "Foods",
+      "function": "Animal Health",
+      "region": "Thailand",
+      "institution": "Prince of Songkla University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
     {
       "id": "rss-DairyNews-today-https-dairynews-today-news-usda-propone-limitar-az-cares-a-adido",
       "title": "USDA proposes added sugars below 5% in school lunches, 8% in breakfasts",
@@ -357,6 +538,57 @@
       "tags": [
         "OpenAlex",
         "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1093-jas-skag386",
+      "title": "Impact of Rumen-protected Vitamins on Performance and Immune Parameters of Newly Received Beef Steers",
+      "summary": "Newly weaned Angus-cross steers (n = 100; 221 ± 20 kg SD) from a single ranch were used in a 56-d receiving study to determine the effects of rumen-protected vitamin supplementation on growth and immune parameters. Steers were sorted into 18 pens (n = 5 or 6 steers per pen) in a completely randomized design: 0 (control; CON) or 6 g/steer/d of rumen-protected formula of vitamins in a total mixed ra",
+      "date": "2026-12-03",
+      "sourceUrl": "https://doi.org/10.1093/jas/skag386",
+      "sourceName": "Journal of Animal Science",
+      "function": "Nutrition & Feeding",
+      "region": "USA",
+      "institution": "Iowa State University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1093-tas-txag183",
+      "title": "Early-life feeding strategies influence performance and carcass characteristics in beef × dairy steers",
+      "summary": "Beef × dairy (BXD) crossbreeding is increasingly common on U.S. dairy farms, yet early-life management practices for BXD calves remain poorly understood. This study evaluated the effects of pre-weaning starter starch level and post-weaning receiving diet form on lifetime growth, health, carcass characteristics, and economics of BXD steers. Angus × Holstein bull calves (n = 118) were assigned to a ",
+      "date": "2026-12-03",
+      "sourceUrl": "https://doi.org/10.1093/tas/txag183",
+      "sourceName": "Translational Animal Science",
+      "function": "Nutrition & Feeding",
+      "region": "USA",
+      "institution": "Iowa State University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "arxiv-2612.05792v1",
+      "title": "Plato: A Conversational Multimodal Chatbot for Real-World Meal Logging and Nutrition Analysis",
+      "summary": "Accurately recording dietary intake is vital for consumer health and nutritional epidemiology. Studies often use surveys or recalls to track dietary intake, but image-based logs are popular among consumers due to their low user burden. However, food photos have a fundamental limitation that has not been addressed: many nutritionally important details are not visible in images, such as sweeteners a",
+      "date": "2026-12-03",
+      "sourceUrl": "http://arxiv.org/abs/2612.05792v1",
+      "sourceName": "arXiv",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "institution": "Shreyoshi Ghosh",
+      "rdType": "Research Paper",
+      "tags": [
+        "arXiv",
+        "preprint",
         "auto-ingested"
       ]
     },
@@ -1320,7 +1552,7 @@
       "date": "2026-12-03",
       "sourceUrl": "https://doi.org/10.1186/s12864-026-13625-7",
       "sourceName": "BMC Genomics",
-      "function": "Animal Health",
+      "function": "Farm Management",
       "region": "Germany",
       "institution": "Jena University Hospital",
       "rdType": "Research Paper",
@@ -1354,7 +1586,7 @@
       "date": "2026-12-03",
       "sourceUrl": "https://doi.org/10.3390/vetsci13121333",
       "sourceName": "Veterinary Sciences",
-      "function": "Breeding & Genetics",
+      "function": "Animal Welfare",
       "region": "China",
       "institution": "Inner Mongolia Academy of Agricultural & Animal Husbandry Sciences",
       "company": "Microsoft",
@@ -1396,23 +1628,6 @@
       "tags": [
         "OpenAlex",
         "peer-reviewed",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "arxiv-2612.05792v1",
-      "title": "Plato: A Conversational Multimodal Chatbot for Real-World Meal Logging and Nutrition Analysis",
-      "summary": "Accurately recording dietary intake is vital for consumer health and nutritional epidemiology. Studies often use surveys or recalls to track dietary intake, but image-based logs are popular among consumers due to their low user burden. However, food photos have a fundamental limitation that has not been addressed: many nutritionally important details are not visible in images, such as sweeteners a",
-      "date": "2026-12-03",
-      "sourceUrl": "http://arxiv.org/abs/2612.05792v1",
-      "sourceName": "arXiv",
-      "function": "Nutrition & Feeding",
-      "region": "Global",
-      "institution": "Shreyoshi Ghosh",
-      "rdType": "Research Paper",
-      "tags": [
-        "arXiv",
-        "preprint",
         "auto-ingested"
       ]
     },
@@ -1594,22 +1809,6 @@
       ]
     },
     {
-      "id": "rss-Food-Navigator-https-www-foodmanufacture-co-uk-Article-2026-12-02-ehrmann-cornis",
-      "title": "Ehrmann targets UK dairy top three",
-      "summary": "Ehrmann targets UK dairy top three",
-      "date": "2026-12-02",
-      "sourceUrl": "https://www.foodmanufacture.co.uk/Article/2026/12/02/ehrmann-cornish-dairy-has-secured-tesco-listing-with-protein-puddings-as-it-looks-to-expand-uk-foothold/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "sourceName": "Food Navigator",
-      "function": "Farm Management",
-      "region": "UK",
-      "rdType": "Industry News",
-      "tags": [
-        "RSS",
-        "Food Navigator",
-        "auto-ingested"
-      ]
-    },
-    {
       "id": "rss-Food-Navigator-https-www-foodnavigator-com-Article-2026-12-02-semicarbazide-in-f",
       "title": "Semicarbazide in food: EFSA cannot rule out risk",
       "summary": "EFSA cannot rule out the risk that semicarbazide, a chemical compound found in gelatine, collagen and some milk proteins, could pose a risk of changing DNA in infants and toddlers.",
@@ -1618,6 +1817,22 @@
       "sourceName": "Food Navigator",
       "function": "Nutrition & Feeding",
       "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Food Navigator",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Food-Navigator-https-www-foodmanufacture-co-uk-Article-2026-12-02-ehrmann-cornis",
+      "title": "Ehrmann targets UK dairy top three",
+      "summary": "Ehrmann targets UK dairy top three",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.foodmanufacture.co.uk/Article/2026/12/02/ehrmann-cornish-dairy-has-secured-tesco-listing-with-protein-puddings-as-it-looks-to-expand-uk-foothold/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "sourceName": "Food Navigator",
+      "function": "Farm Management",
+      "region": "UK",
       "rdType": "Industry News",
       "tags": [
         "RSS",
@@ -1649,7 +1864,7 @@
       "date": "2026-12-02",
       "sourceUrl": "https://doi.org/10.1016/j.foodres.2026.121378",
       "sourceName": "Food Research International",
-      "function": "Robotics & AI",
+      "function": "Digital Platforms & Innovation",
       "region": "Australia",
       "institution": "The University of Melbourne",
       "rdType": "Research Paper",
@@ -1673,22 +1888,6 @@
       "tags": [
         "OpenAlex",
         "peer-reviewed",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "epmc-10-21203-rs-3-rs-11932871-v1",
-      "title": "Determinants of Foodborne Pathogen and Contamination in Bangladesh, 2006 to 2026: A Systematic Review",
-      "summary": "<title>Abstract</title>  <p>Foodborne disease is a leading public health problem in low- and middle-income countries, and Bangladesh is regularly described as carrying a disproportionate share of that burden. To synthesize the 2006 to 2026 evidence base on determinants of foodborne pathogen contamination in Bangladesh, covering microbial contamination of food commodities, antimicrobial resistance ",
-      "date": "2026-12-02",
-      "sourceUrl": "https://doi.org/10.21203/rs.3.rs-11932871/v1",
-      "sourceName": "Europe PMC",
-      "function": "Animal Health",
-      "region": "Global",
-      "rdType": "Academic Study",
-      "tags": [
-        "Europe PMC",
-        "PubMed",
         "auto-ingested"
       ]
     },
@@ -17819,24 +18018,6 @@
       "tags": [
         "RSS",
         "Dairy Business",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "epmc-10-1007-s44197-026-00664-2",
-      "title": "Further Analysis for Surveillance-Based Associations in Foodborne Disease: Leafy Greens and Raw Milk.",
-      "summary": "<h4>Background</h4>Transdisciplinary collaborations with risk analysis practitioners may enhance epidemiologic investigations and expand public health protections in light of federal and state laws and policies.<h4>Methods</h4>Previous analysis of US outbreak data for a 16-year period (2005-2020) reported in Microsoft Access<sup>®</sup> data tables was extended for deeper analysis of foodborne pub",
-      "date": "2026-11-13",
-      "sourceUrl": "https://doi.org/10.1007/s44197-026-00664-2",
-      "sourceName": "Europe PMC",
-      "function": "Animal Health",
-      "region": "USA",
-      "institution": "Syracuse University",
-      "company": "Microsoft",
-      "rdType": "Academic Study",
-      "tags": [
-        "Europe PMC",
-        "PubMed",
         "auto-ingested"
       ]
     },
@@ -69260,23 +69441,6 @@
       "tags": [
         "RSS",
         "Dairy Business",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "epmc-10-3390-foods15183274",
-      "title": "Prevalence and Phenotypic Antimicrobial Resistance of &lt;i&gt;Listeria monocytogenes&lt;/i&gt; from Animal-Derived Foods: A Scoping Review.",
-      "summary": "<i>Listeria monocytogenes</i> is one of the leading foodborne pathogens and an increasing public health concern because of the emergence of antimicrobial-resistant strains. This scoping review aimed to synthesize the available evidence on the prevalence and phenotypic antimicrobial resistance profiles of <i>L. monocytogenes</i> in animal-derived foods. The review was conducted following the Joanna",
-      "date": "2026-09-16",
-      "sourceUrl": "https://doi.org/10.3390/foods15183274",
-      "sourceName": "Europe PMC",
-      "function": "Animal Health",
-      "region": "Global",
-      "institution": "Master's Program in Applied Microbiology",
-      "rdType": "Academic Study",
-      "tags": [
-        "Europe PMC",
-        "PubMed",
         "auto-ingested"
       ]
     },
