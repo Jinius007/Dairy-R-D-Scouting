@@ -1,11 +1,310 @@
 {
   "metadata": {
-    "lastRefreshed": "2026-12-12",
-    "nextRefresh": "2026-12-13",
-    "totalTracked": 19593,
+    "lastRefreshed": "2026-12-13",
+    "nextRefresh": "2026-12-14",
+    "totalTracked": 19616,
     "coverageStart": "2024-01-01"
   },
   "developments": [
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-dairy-farm-income-to-fall-17-in-2026-",
+      "title": "Dairy Farm Income to Fall 17% in 2026",
+      "summary": "Four Risk Management Priorities for 2027 Average net cash farm income for U.S. dairy farm businesses is projected to decline 17% in 2026. Across the agricultural sector, production expenses are expected to reach a record [Read More ...]",
+      "date": "2026-12-12",
+      "sourceUrl": "https://dairybusiness.com/dairy-farm-income-to-fall-17-in-2026/",
+      "sourceName": "Dairy Business",
+      "function": "Farm Management",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-ukraine-s-spop-vidrodzhennia-opens-da",
+      "title": "Ukraine’s SPOP Vidrodzhennia opens dairy unit designed for 1,500 milking cows",
+      "summary": "Yurii Liashenko and his daughter Tetiana have opened a modern dairy facility at SPOP Vidrodzhennia Farm in Ukraine’s Cherkasy region, with capacity for a target herd of 1,500 milking cows. The first section began operating in August 2025, and more than 200 cows now occupy the new barn.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://dairynews.today/news/ukraine_s_spop_vidrodzhennia_opens_dairy_unit_designed_for_1_500_milking_cows_8700404.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-brazilian-government-and-dairy-compan",
+      "title": "Brazilian government and dairy companies discuss three priorities for 2035",
+      "summary": "Brazilian government officials and dairy companies discussed capacity-building, value creation and market access, and policy instruments for the sector through 2035. A preliminary version of the Inova Leite plan is still to be drafted.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://dairynews.today/news/brazilian_government_and_dairy_companies_discuss_three_priorities_for_2035_6727205.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Brazil",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-brazil-s-mais-leite-saud-vel-tax-ince",
+      "title": "Brazil’s Mais Leite Saudável tax incentive ends on December 31st 2026",
+      "summary": "Brazil’s Mais Leite Saudável programme will stop calculating presumptive tax credits and accepting new qualification applications after December 31st 2026. Projects scheduled to continue beyond that date must be revised or closed.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://dairynews.today/news/brazil_s_mais_leite_saud_vel_tax_incentive_ends_on_december_31st_2026_8733501.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Brazil",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-castilla-y-le-n-registra-una-renta-ag",
+      "title": "Spain’s Castile and León records record farm income of €3.835 billion in 2024",
+      "summary": "Agricultural income in this Spanish region increased by €531 million from €3.304 billion in 2023. Farmers’ organisations say the improvement in the indicator coexists with profitability problems on farms caused by the prices they receive, costs and reduced support payments.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://dairynews.today/news/castilla_y_le_n_registra_una_renta_agraria_r_cord_de_3_835_millones_en_2024_7315802.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Spain",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-brazil-introduces-municipal-inspectio",
+      "title": "Brazil introduces municipal inspection scheme that could benefit around 800 producers and agribusinesses",
+      "summary": "Contagem, in Brazil’s Greater Belo Horizonte area, has established a municipal inspection service for animal-origin products that could benefit around 800 producers and agribusinesses. The scheme covers milk and dairy products and will allow compliant goods to enter supermarkets and other formal retail outlets.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://dairynews.today/news/brazil_introduces_municipal_inspection_scheme_that_could_benefit_around_800_producers_and_agribusine_9066854.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Brazil",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-heritage-foods-invests-750-million-in",
+      "title": "Heritage Foods invests ₹750 million in new paneer facility",
+      "summary": "Heritage Foods has inaugurated a paneer plant following an investment of ₹750 million, bringing its total paneer production capacity to 34 tonnes a day. The company expects the facility to generate approximately ₹2.8 billion in annual net realisation revenue at full capacity.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://dairynews.today/news/heritage_foods_invests_750_million_in_new_paneer_facility_5179810.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Global",
+      "company": "Heritage Foods",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-welsh-dairy-herd-records-better-mobil",
+      "title": "Welsh dairy herd records better mobility and lower mastitis levels",
+      "summary": "Preventive management changes have improved hoof health and mobility and reduced mastitis in Grant Hartman's dairy herd in Carmarthenshire. Changes to flooring, cattle movement and foot care have also helped reduce herd losses.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://dairynews.today/news/welsh_dairy_herd_records_better_mobility_and_lower_mastitis_levels_3790357.html",
+      "sourceName": "DairyNews.today",
+      "function": "Animal Health",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1128-msphere-00744-26",
+      "title": "The impact of Klebsiella pneumoniae clinical mastitis on the bacterial community in raw milk from Holstein dairy cattle",
+      "summary": "Klebsiella pneumoniae is an opportunistic bacterial pathogen that can cause severe clinical mastitis in dairy cattle. Optimizing the bovine udder microbiome to resist mastitis pathogens is a growing area of research; however, previous work has not examined which members of the mammary microbiome may have antagonistic interactions with K. pneumoniae. In this study, we collected quarter-level milk s",
+      "date": "2026-12-11",
+      "sourceUrl": "https://doi.org/10.1128/msphere.00744-26",
+      "sourceName": "mSphere",
+      "function": "Animal Health",
+      "region": "Canada",
+      "institution": "McGill University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3389-ffunb-2026-2027614",
+      "title": "MALDI-TOF MS and internal transcribed spacer sequencing-based identification and diversity of yeast species isolated from California mastitis test-positive milk",
+      "summary": "In dairy farming, mastitis remains a significant problem due to economic losses and animal health. The identification of yeasts in mastitic milk has become more important in the management of dairy health. This study aimed to isolate yeast species from milk of dairy animals with recurrent mastitis and identify them by automated Matrix-Assisted Laser Desorption/Ionization-Time of Flight Mass Spectr",
+      "date": "2026-12-11",
+      "sourceUrl": "https://doi.org/10.3389/ffunb.2026.2027614",
+      "sourceName": "Frontiers in Fungal Biology",
+      "function": "Animal Health",
+      "region": "India",
+      "institution": "Gujarat University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-64388-ire1726617",
+      "title": "PashuArogya: Multimodal AI-Based Livestock Health Triage and Surveillance",
+      "summary": "Smallholder farming families rely on livestock for their livelihoods and financial security. Delayed disease detection and limited access to veterinary services can, however, lead to substantial economic losses. Many existing digital solutions either store basic administrative records or use single-image classification models that assess visible symptoms without considering an animal’s medical his",
+      "date": "2026-12-11",
+      "sourceUrl": "https://doi.org/10.64388/ire1726617",
+      "sourceName": "Iconic Research and Engineering Journals",
+      "function": "Animal Health",
+      "region": "India",
+      "institution": "Zeal College of Engineering and Research, Pune",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3390-app162412294",
+      "title": "Rumen Metabolomic Responses to Co-Ensiled Corn Silage, Spent Mushroom Substrate, and Oilseeds in a RUSITEC System",
+      "summary": "Co-ensiling corn silage (CS) with Pleurotus-based spent mushroom substrate (SMS) and oilseeds (OS) reduced methane production in a previous Rumen Simulation Technique (RUSITEC) experiment, but the associated biochemical responses were not characterized. This study used untargeted chemical-isotope-labeling liquid chromatography-mass spectrometry to profile rumen fluid from four diets: CON (100% CS)",
+      "date": "2026-12-11",
+      "sourceUrl": "https://doi.org/10.3390/app162412294",
+      "sourceName": "Applied Sciences",
+      "function": "Nutrition & Feeding",
+      "region": "USA",
+      "institution": "North Carolina Agricultural and Technical State University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-17159-sajas-v56si-04",
+      "title": "Global Methane Genetics Initiative Africa Chapter: Design and preliminary methane phenotyping in Kenyan dairy cattle",
+      "summary": "Africa contributes a substantial share of global livestock greenhouse gas emissions, but reducing herd size is not practicable where cattle are central to livelihoods. Genetic selection for lower enteric methane production can result in permanent and cumulative reductions, but requires investment in recording, genotyping, evaluation, and delivery of genetics. This paper describes the rationale, de",
+      "date": "2026-12-11",
+      "sourceUrl": "https://doi.org/10.17159/sajas.v56si.04",
+      "sourceName": "South African Journal of Animal Science",
+      "function": "Nutrition & Feeding",
+      "region": "Kenya",
+      "institution": "International Livestock Research Institute",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1071-an25463",
+      "title": "Mobilisation and replenishment of phosphorus reserves in Bos indicus cows. 3. Mature cows ingesting diets deficient or adequate in phosphorus during pregnancy and lactation",
+      "summary": "Context Beef cattle grazing rangelands with low phosphorus (P) soils are often P deficient. Aim To examine the effects of severe dietary P deficiency on mature Bos indicus cross cows and weaner heifers. Methods Cows (n = 32) consumed low P (LP) or high P (HP) diets during late pregnancy (Phase 1), and/or during early lactation (Phase 2), in a 2 × 2 factorial design (LP-LP, LP-HP, HP-LP and HP-HP).",
+      "date": "2026-12-11",
+      "sourceUrl": "https://doi.org/10.1071/an25463",
+      "sourceName": "Animal Production Science",
+      "function": "Nutrition & Feeding",
+      "region": "Australia",
+      "institution": "The University of Queensland",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-59496-20261ah6",
+      "title": "FARM-LEVEL VARIATION AND SEASONAL PROFILES IN THE MINERAL COMPOSITION OF GROUNDWATER-DERIVED DRINKING WATER FOR DAIRY CATTLE: A PILOT STUDY IN SOUTHERN BULGARIA",
+      "summary": "Groundwater used for dairy-cattle drinking can differ in mineral composition among farms and across seasons. This pilot study characterized groundwater-derived drinking water from three dairy farms in Southern Bulgaria across summer, autumn, and winter. One field sample was collected from each farm in each season, yielding nine independent farm–season samples. Ten physicochemical indicators were m",
+      "date": "2026-12-11",
+      "sourceUrl": "https://doi.org/10.59496/20261ah6",
+      "sourceName": "Bulgarian One Health Journal",
+      "function": "Quality & Food Safety",
+      "region": "Bulgaria",
+      "institution": "Trakia University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3389-fgene-2026-1974083",
+      "title": "Weaning age shapes the skeletal muscle proteome of grazing Nellore cattle from weaning to the end of the finishing phase",
+      "summary": "Background Early weaning is an established management strategy to improve cow reproductive performance, but its molecular consequences for calf muscle metabolism remain poorly characterized. This study investigated how weaning age affects the Longissimus thoracis muscle proteome of grazing Nellore cattle. Methods Thirty male calves were assigned to two weaning strategies: 120 days of age (WA120) o",
+      "date": "2026-12-11",
+      "sourceUrl": "https://doi.org/10.3389/fgene.2026.1974083",
+      "sourceName": "Frontiers in Genetics",
+      "function": "Nutrition & Feeding",
+      "region": "Brazil",
+      "institution": "Universidade Estadual Paulista (Unesp)",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3390-vetsci13121370",
+      "title": "Epidemiological Investigation, Isolation and Identification of Mastitis-Associated Bacteria in Beijing and Its Surrounding Areas",
+      "summary": "To investigate the prevalence of mastitis-associated bacteria in Beijing and its surrounding areas, bacteria DNA detection was performed on 218 milk samples from cows with clinical mastitis, which were collected from 10 dairy farms in the study area. Antibody detection was conducted on 739 serum samples obtained from dairy farms independent from the milk sample sources. A comprehensive epidemiolog",
+      "date": "2026-12-11",
+      "sourceUrl": "https://doi.org/10.3390/vetsci13121370",
+      "sourceName": "Veterinary Sciences",
+      "function": "Animal Health",
+      "region": "China",
+      "institution": "China Institute of Veterinary Drug Control",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1016-j-jrurstud-2026-104573",
+      "title": "Farm structure, ownership and non-family labour on Spanish bovine holdings: evidence from the 2020 Agricultural Census",
+      "summary": "Family labour on Spanish farms has declined and hired labour has grown, but the farm characteristics associated with employing non-family workers in livestock farming are poorly documented. Drawing on labour demand, agricultural household and farm life-cycle theories, this study examines the presence, number and gender composition of regular non-family workers on Spanish bovine holdings. It uses m",
+      "date": "2026-12-11",
+      "sourceUrl": "https://doi.org/10.1016/j.jrurstud.2026.104573",
+      "sourceName": "Journal of Rural Studies",
+      "function": "Farm Management",
+      "region": "UK",
+      "institution": "University of Nottingham",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
     {
       "id": "rss-DairyNews-today-https-dairynews-today-news-kuldeep-sharma-fodder-grid-could-cut-",
       "title": "Kuldeep Sharma: Fodder grid could cut India’s shortfall from 208m to 93m tonnes",
@@ -338,7 +637,7 @@
       "date": "2026-12-11",
       "sourceUrl": "https://www.mdpi.com/2076-2615/16/24/3969",
       "sourceName": "MDPI Animals",
-      "function": "Nutrition & Feeding",
+      "function": "Farm Management",
       "region": "Global",
       "company": "Yili",
       "rdType": "Research Paper",
@@ -426,6 +725,57 @@
       "tags": [
         "RSS",
         "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3390-molecules31244548",
+      "title": "Probiotics and Functional Microorganisms in Animal Nutrition: Mechanisms, Species-Specific Evidence, and Future Directions",
+      "summary": "The heterogeneous restrictions on antibiotic growth promoters across regions have positioned probiotics and other microbial feed additives as central tools for maintaining intestinal health and productive performance in terrestrial livestock (ruminants, poultry, and swine). This study was carried out based on a structured search of PubMed/MEDLINE, Scopus, Web of Science, Google Scholar, AGRIS, and",
+      "date": "2026-12-10",
+      "sourceUrl": "https://doi.org/10.3390/molecules31244548",
+      "sourceName": "Molecules",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "institution": "Universidad Técnica Particular de Loja",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-61308-mgsn2872",
+      "title": "Genetic uniformity at the leptin gene in rams from the North-East Bulgarian Merino and the Bulgarian Dairy Synthetic population",
+      "summary": "The sheep leptin gene (LEP) has been extensively studied due to its role in regulating energy balance, growth, reproduction, and productivity traits. In the present study, the genetic variation at the T387G locus within exon 3 of the LEP gene was analyzed in two Bulgarian sheep breeds – North-East Bulgarian Merino (NEBM), a dual-purpose breed, and the Bulgarian Dairy Synthetic Population (BDSP), s",
+      "date": "2026-12-10",
+      "sourceUrl": "https://doi.org/10.61308/mgsn2872",
+      "sourceName": "Bulgarian Journal of Agricultural Science",
+      "function": "Breeding & Genetics",
+      "region": "Bulgaria",
+      "institution": "University of Forestry",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-36899-japs-2027-2-0029",
+      "title": "MACHINE LEARNING APPROACHES FOR DAIRY CATTLE MILK YIELD PREDICTION",
+      "summary": "This study aimed to evaluate and compare the performance of 12 machine learning methods in predicting daily milk yield in dairy cattle using physiological and environmental variables. The analysis was based on a dataset of 90 observations, with month, outdoor temperature, indoor temperature, milking period, and live weight included as predictor variables. Features were generated using advanced tec",
+      "date": "2026-12-10",
+      "sourceUrl": "https://doi.org/10.36899/japs.2027.2.0029",
+      "sourceName": "The Journal of Animal and Plant Sciences",
+      "function": "Engineering & Automation",
+      "region": "Turkey",
+      "institution": "Atatürk University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
         "auto-ingested"
       ]
     },
@@ -8855,6 +9205,22 @@
       "tags": [
         "RSS",
         "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "epmc-Integrating-Mastitis-Transcriptomics-with-1000-Bull-Genomes-Data-Prioritizes-Can",
+      "title": "Integrating Mastitis Transcriptomics with 1000 Bull Genomes Data Prioritizes Candidate Functional Variants in Dairy Cattle",
+      "summary": "Integrating Mastitis Transcriptomics with 1000 Bull Genomes Data Prioritizes Candidate Functional Variants in Dairy Cattle",
+      "date": "2026-12-01",
+      "sourceUrl": "https://europepmc.org/article/MED/undefined",
+      "sourceName": "Europe PMC",
+      "function": "Animal Health",
+      "region": "Global",
+      "rdType": "Academic Study",
+      "tags": [
+        "Europe PMC",
+        "PubMed",
         "auto-ingested"
       ]
     },
@@ -17370,6 +17736,22 @@
       "tags": [
         "RSS",
         "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "epmc-Candidate-Genetic-Markers-Associated-with-Fertility-and-Heat-Related-Physiologic",
+      "title": "Candidate Genetic Markers Associated with Fertility and Heat-Related Physiological Traits in Holstein Cows Under Summer Heat Stress",
+      "summary": "Candidate Genetic Markers Associated with Fertility and Heat-Related Physiological Traits in Holstein Cows Under Summer Heat Stress",
+      "date": "2026-11-21",
+      "sourceUrl": "https://europepmc.org/article/MED/undefined",
+      "sourceName": "Europe PMC",
+      "function": "Breeding & Genetics",
+      "region": "Global",
+      "rdType": "Academic Study",
+      "tags": [
+        "Europe PMC",
+        "PubMed",
         "auto-ingested"
       ]
     },
