@@ -1,11 +1,143 @@
 {
   "metadata": {
-    "lastRefreshed": "2026-12-19",
-    "nextRefresh": "2026-12-20",
-    "totalTracked": 19994,
+    "lastRefreshed": "2026-12-20",
+    "nextRefresh": "2026-12-21",
+    "totalTracked": 20008,
     "coverageStart": "2024-01-01"
   },
   "developments": [
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-16-24-4083",
+      "title": "Animals, Vol. 16, Pages 4083: A Single-Cell Transcriptomic Atlas of Mongolian Cattle Ovaries Reveals Cellular Remodeling and Transcriptional Dynamics During Maturation",
+      "summary": "The functional maturation of the ovary is a complex process involving coordinated interactions between somatic and immune cell populations. Despite the unique environmental adaptation and reproductive traits of Mongolian cattle, the cell-type-specific molecular mechanisms driving their ovarian development remain uncharacterized. In this study, single-cell RNA sequencing (scRNA-seq) was performed o",
+      "date": "2026-12-20",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/16/24/4083",
+      "sourceName": "MDPI Animals",
+      "function": "Breeding & Genetics",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-gofundme-appeal-raises-over-50-000-to",
+      "title": "GoFundMe appeal raises over £50,000 to help family retain 70-cow dairy herd",
+      "summary": "An online appeal has collected more than £50,000 for Thomas and Georgia Parkinson after falling milk prices left their dairy business in financial difficulty. The couple had been preparing to sell their 70 cows and leave their farm to repay debts.",
+      "date": "2026-12-19",
+      "sourceUrl": "https://dairynews.today/news/gofundme_appeal_raises_over_50_000_to_help_family_retain_70_cow_dairy_herd_9133466.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-organic-valley-s-7-stringles-wins-str",
+      "title": "Organic Valley’s $7 Stringles wins string cheese category at 2026 World Dairy Expo contest",
+      "summary": "Organic Valley’s Organic Stringles Mozzarella String Cheese placed first in its category at the 2026 World Dairy Expo Championship Dairy Product Contest in Madison, Wisconsin. The winning cheese has a suggested retail price of $7 for eight sticks, with Crave Brothers Farmstead Cheese and Karoun taking second and third place respectively.",
+      "date": "2026-12-19",
+      "sourceUrl": "https://dairynews.today/news/organic_valley_s_7_stringles_wins_string_cheese_category_at_2026_world_dairy_expo_contest_6487139.html",
+      "sourceName": "DairyNews.today",
+      "function": "Dairy Processing",
+      "region": "Global",
+      "company": "Organic Valley",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-nepal-s-ddc-raises-standard-milk-pric",
+      "title": "Nepal’s DDC raises standard milk prices by Rs14 a litre after Rs7 farm-gate increase",
+      "summary": "Nepal’s state-owned Dairy Development Corporation (DDC) has increased its standard packaged milk price to Rs114 a litre from Rs100, effective Sunday. The revision follows a government decision to raise the raw-milk purchase price by Rs7 a litre.",
+      "date": "2026-12-19",
+      "sourceUrl": "https://dairynews.today/news/nepal_s_ddc_raises_standard_milk_prices_by_rs14_a_litre_after_rs7_farm_gate_increase_1141473.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-parmalat-becomes-cricket-south-africa",
+      "title": "Parmalat becomes Cricket South Africa’s official dairy supplier in multi-year deal",
+      "summary": "Cricket South Africa (CSA) and Lactalis South Africa have announced a multi-year partnership making Parmalat CSA’s official dairy supplier. Parmalat Protein+, the brand’s high-protein range, will serve as the official dairy partner of the Proteas men’s and women’s teams.",
+      "date": "2026-12-19",
+      "sourceUrl": "https://dairynews.today/news/parmalat_becomes_cricket_south_africa_s_official_dairy_supplier_in_multi_year_deal_8369720.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "South Africa",
+      "company": "Lactalis",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-22194-jgias-26-2384",
+      "title": "Milk Productivity and Morphofunctional Characteristics of the Udder in Cows of Various Genotypes in their Third or Higher Lactation",
+      "summary": "This study compared milk yield and morphofunctional udder traits of Red Steppe cows, Holstein cows and their ½ Holstein × ½ Red Steppe first-generation (F1) crossbreds in the third and subsequent lactations. The study was carried out at the Islom-Komil breeding farm (Khanka district, Khorezm region, Uzbekistan) from October 1, 2024 to March 26, 2025 with 15 cows per genotype (45 cows in total). Mi",
+      "date": "2026-12-19",
+      "sourceUrl": "https://doi.org/10.22194/jgias/26.2384",
+      "sourceName": "Journal of Global Innovations in Agricultural Sciences",
+      "function": "Breeding & Genetics",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1186-s12917-026-06157-5",
+      "title": "Salmonella spp. fecal shedding, antimicrobial resistance, and virulence-associated genes in dairy cattle in Jordan",
+      "summary": "Salmonella is a major zoonotic pathogen in cattle with a significant public health risk. Infected and healthy cattle may shed the organism and contribute to environmental persistence and dissemination. This study aimed to determine the prevalence rate of Salmonella spp. in healthy cattle in Al-Dulail, Jordan, by detecting the invA gene using PCR of selenite enrichment broth, compare the diagnostic",
+      "date": "2026-12-19",
+      "sourceUrl": "https://doi.org/10.1186/s12917-026-06157-5",
+      "sourceName": "BMC Veterinary Research",
+      "function": "Animal Health",
+      "region": "Global",
+      "institution": "Jordan University of Science and Technology",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1038-s41598-026-85038-1",
+      "title": "Lipid-related transcriptional suppression converges across tissues and independent experiments under pair-fed heat stress in dairy cows",
+      "summary": "Heat stress reduces dairy-cow productivity partly by depressing feed intake, but whether metabolic tissues share transcriptional responses when feed quantity is matched remains unclear. Public bulk RNA-sequencing data were reanalyzed from skeletal muscle and subcutaneous adipose tissue collected in one heat-stress versus pair-fed thermoneutral experiment (4 versus 4 animals) and liver from an inde",
+      "date": "2026-12-19",
+      "sourceUrl": "https://doi.org/10.1038/s41598-026-85038-1",
+      "sourceName": "Scientific Reports",
+      "function": "Animal Welfare",
+      "region": "Turkey",
+      "institution": "Van Yüzüncü Yıl Üniversitesi",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
     {
       "id": "rss-DairyNews-today-https-dairynews-today-news-ektifa-enters-kuwait-meliha-organic-d",
       "title": "EKTIFA enters Kuwait: Meliha organic dairy and Saba Sanabel products go on sale via Al Yasra Foods",
@@ -45,7 +177,7 @@
       "date": "2026-12-19",
       "sourceUrl": "https://www.mdpi.com/2076-2615/16/24/4080",
       "sourceName": "MDPI Animals",
-      "function": "Animal Health",
+      "function": "Digital Platforms & Innovation",
       "region": "Global",
       "rdType": "Research Paper",
       "tags": [
@@ -83,6 +215,173 @@
       "tags": [
         "RSS",
         "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-16-24-4065",
+      "title": "Animals, Vol. 16, Pages 4065: Field Trial of a Shortened Welfare Assessment Tool (sWAT) for Working Equids in Low- and Middle-Income Countries",
+      "summary": "Robust, reliable welfare assessment tools are needed to monitor and improve working equid welfare in low- and middle-income countries. This study describes the update and evaluation of a shortened welfare assessment tool (sWAT) developed by World Horse Welfare for application in its international programmes. An initial retrospective review of data recorded by an earlier version of the tool (sWAT-v",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/16/24/4065",
+      "sourceName": "MDPI Animals",
+      "function": "Digital Platforms & Innovation",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyReporter-https-www-bakeryandsnacks-com-Article-2026-12-18-2027-bakery-trend",
+      "title": "Butter, bananas and bakery tourism: The trends set to shape 2027",
+      "summary": "Yelp’s 2027 trend forecast reveals how bakery tourism, butter-led indulgence, banana innovation and changing spending habits could shape bakery and snack NPD.",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/18/2027-bakery-trends-butter-nostalgia-and-viral-pastries/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "sourceName": "DairyReporter",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyReporter",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Just-Food-https-www-just-food-com-news-schwarz-invests-in-ice-cream-output-",
+      "title": "Lidl owner Schwarz invests in ice-cream output",
+      "summary": "Schwarz Produktion, a unit of the Schwarz Group that owns retailer Lidl, is investing more than €250m ($268.4m) in its ice-cream production. The post Lidl owner Schwarz invests in ice-cream output appeared first on Just Food .",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.just-food.com/news/schwarz-invests-in-ice-cream-output/",
+      "sourceName": "Just Food",
+      "function": "Digital Platforms & Innovation",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Just Food",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3390-dairy7060113",
+      "title": "Genomic Characterization of Mastitis-Associated Escherichia coli from Sardinia, Italy",
+      "summary": "Escherichia coli is a leading environmental cause of bovine mastitis. Continued genomic research in specialized dairy systems remains essential for understanding population dynamics and adaptive strategies. We carried out the detailed molecular characterization of mastitis-associated E. coli (MAEC) isolates collected in the Arborea district (Sardinia, Italy) during a period of 7 months. A total of",
+      "date": "2026-12-18",
+      "sourceUrl": "https://doi.org/10.3390/dairy7060113",
+      "sourceName": "Dairy",
+      "function": "Animal Health",
+      "region": "Italy",
+      "institution": "University of Milan",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-48165-ijee-2027-63104",
+      "title": "Determinants of Knowledge of Improved Animal Husbandry Practices Among Tribal Dairy Farmers",
+      "summary": "The study was conducted during 2025 in Chhotaudepur district of Gujarat to assess the knowledge of tribal dairy farmers regarding improved animal husbandry practices and examine its association with selected socioeconomic, production and communication characteristics. A non-experimental cross-sectional research design and multistage sampling were used to select 210 tribal dairy farmers from 30 vil",
+      "date": "2026-12-18",
+      "sourceUrl": "https://doi.org/10.48165/ijee.2027.63104",
+      "sourceName": "OpenAlex",
+      "function": "Farm Management",
+      "region": "India",
+      "institution": "Sardarkrushinagar Dantiwada Agricultural University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-2754-avb202695040325",
+      "title": "The impact of breed and sex on qualitative indicators and cobalamin concentrations in beef",
+      "summary": "Vitamin B12 (cobalamin) is an essential micronutrient predominantly found in animal-derived foods, with beef representing an important dietary source. While factors such as diet and muscle type have been shown to influence vitamin B12 concentrations, the effects of breed and sex remain insufficiently explored. This study investigated the influence of breed (Holstein vs. beef crossbreeds) and sex o",
+      "date": "2026-12-18",
+      "sourceUrl": "https://doi.org/10.2754/avb202695040325",
+      "sourceName": "Acta Veterinaria Brno",
+      "function": "Nutrition & Feeding",
+      "region": "Croatia",
+      "institution": "University of Zagreb",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-51244-ijrsi-2026-1312000139",
+      "title": "The Effects of Ca-Oil, Corn Meal, and Corn Stover Silage on Dry Matter Intake, Protein Intake, Average Daily Gain, and Feed Efficiency in Heifers",
+      "summary": "This study aimed to evaluate the effects of Ca-oil and corn meal supplementation in a corn stover silage-based ration on dry matter intake, protein intake, average daily gain (ADG), and feed conversion ratio (FCR) of Friesian Holstein dairy heifers. The study was conducted experimentally using a Completely Randomized Design with four treatments and four replicates, involving 16 heifers aged approx",
+      "date": "2026-12-18",
+      "sourceUrl": "https://doi.org/10.51244/ijrsi.2026.1312000139",
+      "sourceName": "International journal of research and scientific innovation",
+      "function": "Nutrition & Feeding",
+      "region": "Indonesia",
+      "institution": "Padjadjaran University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3390-ani16244063",
+      "title": "Daily Behavioural Rhythms and Day-Night Differences in Rumen Microbiota and Metabolism in Small-Tailed Han Lambs",
+      "summary": "Circadian rhythms coordinate animal behaviour and metabolism, yet their associations with the rumen ecosystem in lambs remain poorly understood. This study investigated daily rhythms in behaviour and rumen pH, together with day–night differences in the rumen microbiota and metabolome, in six ad libitum-fed, fully weaned small-tailed Han lambs. Eight daily behaviours of six small-tailed Han lambs w",
+      "date": "2026-12-18",
+      "sourceUrl": "https://doi.org/10.3390/ani16244063",
+      "sourceName": "Animals",
+      "function": "Nutrition & Feeding",
+      "region": "China",
+      "institution": "Linyi University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1093-biolre-ioag285",
+      "title": "THE FIRST ENVIRONMENT: HOW THE PREIMPLANTATION CULTURE CONDITIONS PROGRAM EMBRYONIC AND POSTNATAL HEALTH IN DIFFERENT SPECIES",
+      "summary": "The preimplantation embryo develops within a dynamic reproductive-tract environment that changes with anatomical location, reproductive stage, and embryonic development. Conventional embryo culture replaces this environment with a comparatively static and simplified system. This review examines the oviductal and uterine environments, preimplantation embryo metabolism, and culture media composition",
+      "date": "2026-12-18",
+      "sourceUrl": "https://doi.org/10.1093/biolre/ioag285",
+      "sourceName": "Biology of Reproduction",
+      "function": "Breeding & Genetics",
+      "region": "USA",
+      "institution": "University of California, San Francisco",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-37349-eff-2026-1010213",
+      "title": "Consumers exposure to resistant Escherichia coli and Staphylococcus aureus from bovine milk with antibiotic residues sold in Korhogo, Côte d’Ivoire",
+      "summary": "Aim: An inappropriate use of antibiotics in farms likely contributes to the transfer of resistant bacteria to milk consumers. This study aimed to assess the exposure of local consumers to resistant Escherichia coli (E. coli) and Staphylococcus aureus (S. aureus) from cow’s milk containing antibiotic residues sold in Korhogo. Methods: A cross-sectional study was carried out from March to June 2023 ",
+      "date": "2026-12-18",
+      "sourceUrl": "https://doi.org/10.37349/eff.2026.1010213",
+      "sourceName": "Exploration of Foods and Foodomics",
+      "function": "Animal Health",
+      "region": "Global",
+      "institution": "Université Pelefero Gon Coulibaly",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
         "auto-ingested"
       ]
     },
@@ -296,61 +595,13 @@
       ]
     },
     {
-      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-16-24-4065",
-      "title": "Animals, Vol. 16, Pages 4065: Field Trial of a Shortened Welfare Assessment Tool (sWAT) for Working Equids in Low- and Middle-Income Countries",
-      "summary": "Robust, reliable welfare assessment tools are needed to monitor and improve working equid welfare in low- and middle-income countries. This study describes the update and evaluation of a shortened welfare assessment tool (sWAT) developed by World Horse Welfare for application in its international programmes. An initial retrospective review of data recorded by an earlier version of the tool (sWAT-v",
-      "date": "2026-12-18",
-      "sourceUrl": "https://www.mdpi.com/2076-2615/16/24/4065",
-      "sourceName": "MDPI Animals",
-      "function": "Digital Platforms & Innovation",
-      "region": "Global",
-      "rdType": "Research Paper",
-      "tags": [
-        "RSS",
-        "MDPI Animals",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "rss-DairyReporter-https-www-bakeryandsnacks-com-Article-2026-12-18-2027-bakery-trend",
-      "title": "Butter, bananas and bakery tourism: The trends set to shape 2027",
-      "summary": "Yelp’s 2027 trend forecast reveals how bakery tourism, butter-led indulgence, banana innovation and changing spending habits could shape bakery and snack NPD.",
-      "date": "2026-12-18",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/18/2027-bakery-trends-butter-nostalgia-and-viral-pastries/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "sourceName": "DairyReporter",
-      "function": "Farm Management",
-      "region": "Global",
-      "rdType": "Industry News",
-      "tags": [
-        "RSS",
-        "DairyReporter",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "rss-Just-Food-https-www-just-food-com-news-schwarz-invests-in-ice-cream-output-",
-      "title": "Lidl owner Schwarz invests in ice-cream output",
-      "summary": "Schwarz Produktion, a unit of the Schwarz Group that owns retailer Lidl, is investing more than €250m ($268.4m) in its ice-cream production. The post Lidl owner Schwarz invests in ice-cream output appeared first on Just Food .",
-      "date": "2026-12-18",
-      "sourceUrl": "https://www.just-food.com/news/schwarz-invests-in-ice-cream-output/",
-      "sourceName": "Just Food",
-      "function": "Digital Platforms & Innovation",
-      "region": "Global",
-      "rdType": "Industry News",
-      "tags": [
-        "RSS",
-        "Just Food",
-        "auto-ingested"
-      ]
-    },
-    {
       "id": "openalex-10-1007-s44187-026-01409-7",
       "title": "Evaluation of the physicochemical and microbial quality of raw milk across dairy farms and vending units in Hossana City, central Ethiopia",
       "summary": "Milk is the single most complete food; it contains a comprehensive mix of protein, fat, carbohydrates, vitamins, and minerals essential for human health and growth. However, it is highly perishable and a favourable growth medium for microbes. This study aimed to evaluate the nutritional quality, adulteration, and microbial load of raw milk in Hossana city, Central Ethiopia, with a comparative anal",
       "date": "2026-12-18",
       "sourceUrl": "https://doi.org/10.1007/s44187-026-01409-7",
       "sourceName": "Discover Food",
-      "function": "Quality & Food Safety",
+      "function": "Nutrition & Feeding",
       "region": "Ethiopia",
       "institution": "Wachemo University",
       "rdType": "Research Paper",
@@ -367,7 +618,7 @@
       "date": "2026-12-18",
       "sourceUrl": "https://doi.org/10.29136/mediterranean.1914264",
       "sourceName": "Mediterranean Agricultural Sciences",
-      "function": "Product Development",
+      "function": "Animal Welfare",
       "region": "Turkey",
       "institution": "Isparta University of Applied Sciences",
       "rdType": "Research Paper",
@@ -621,38 +872,6 @@
       ]
     },
     {
-      "id": "rss-DairyNews-today-https-dairynews-today-news-burdine-dairy-cows-exceeded-57-of-us-",
-      "title": "Burdine: Dairy cows exceeded 57% of US cow slaughter in January–October 2026",
-      "summary": "Dairy cattle accounted for an unusually large proportion of American cow slaughter during the first ten months of 2026, according to Kenny Burdine of the University of Kentucky. His analysis linked the shift to contrasting herd sizes and a historically low rate of beef-cow culling.",
-      "date": "2026-12-17",
-      "sourceUrl": "https://dairynews.today/news/burdine_dairy_cows_exceeded_57_of_us_cow_slaughter_in_january_october_2026_8572751.html",
-      "sourceName": "DairyNews.today",
-      "function": "Farm Management",
-      "region": "Global",
-      "rdType": "Industry News",
-      "tags": [
-        "RSS",
-        "DairyNews.today",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "rss-DairyNews-today-https-dairynews-today-news-brazil-s-mais-leite-saud-vel-records-",
-      "title": "Brazil’s Mais Leite Saudável records over R$446 million in declared investments",
-      "summary": "Brazil’s Mais Leite Saudável programme recorded 1,012 projects with declared investment exceeding R$446 million between 2023 and August 2026. The scheme offers dairy processors and co-operatives tax benefits when they invest in farming.",
-      "date": "2026-12-17",
-      "sourceUrl": "https://dairynews.today/news/brazil_s_mais_leite_saud_vel_records_over_r_446_million_in_declared_investments_6527202.html",
-      "sourceName": "DairyNews.today",
-      "function": "Farm Management",
-      "region": "Brazil",
-      "rdType": "Industry News",
-      "tags": [
-        "RSS",
-        "DairyNews.today",
-        "auto-ingested"
-      ]
-    },
-    {
       "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-16-24-4041",
       "title": "Animals, Vol. 16, Pages 4041: Comparing Urea Alone Versus Urea Combined with Ammonium Chloride as Partial Replacements for Soybean Meal in High-Concentrate Lambs: A 90-Day Evaluation of Performance, H",
       "summary": "Soybean meal (SBM) is costly, but sole urea feeding in high-concentrate diets can cause metabolic issues. We evaluated whether combining urea with ammonium chloride (AC) prevents the negative effects of long-term sole urea replacement in high-concentrate finishing lambs. Eighteen Dumeng male lambs (23.23 &amp;plusmn; 1.34 kg) received three isonitrogenous high-concentrate diets (n = 6): CON, 1.5% ",
@@ -717,6 +936,38 @@
       ]
     },
     {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-burdine-dairy-cows-exceeded-57-of-us-",
+      "title": "Burdine: Dairy cows exceeded 57% of US cow slaughter in January–October 2026",
+      "summary": "Dairy cattle accounted for an unusually large proportion of American cow slaughter during the first ten months of 2026, according to Kenny Burdine of the University of Kentucky. His analysis linked the shift to contrasting herd sizes and a historically low rate of beef-cow culling.",
+      "date": "2026-12-17",
+      "sourceUrl": "https://dairynews.today/news/burdine_dairy_cows_exceeded_57_of_us_cow_slaughter_in_january_october_2026_8572751.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-brazil-s-mais-leite-saud-vel-records-",
+      "title": "Brazil’s Mais Leite Saudável records over R$446 million in declared investments",
+      "summary": "Brazil’s Mais Leite Saudável programme recorded 1,012 projects with declared investment exceeding R$446 million between 2023 and August 2026. The scheme offers dairy processors and co-operatives tax benefits when they invest in farming.",
+      "date": "2026-12-17",
+      "sourceUrl": "https://dairynews.today/news/brazil_s_mais_leite_saud_vel_records_over_r_446_million_in_declared_investments_6527202.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Brazil",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
       "id": "openalex-10-3390-vetsci13121400",
       "title": "In Vitro Activity of Cefovecin Against Mannheimia haemolytica and Pasteurella multocida Isolated from the Respiratory Tract of Ruminants: A Broth Microdilution Study",
       "summary": "Mannheimia haemolytica and Pasteurella multocida are the main bacterial causes of respiratory disease in cattle, sheep, and goats and cause heavy losses worldwide. Cefovecin is a long-acting, extended-spectrum cephalosporin approved only for use in dogs and cats. Its activity against M. haemolytica and against P. multocida from the ruminant respiratory tract has not been described. We measured the",
@@ -751,30 +1002,13 @@
       ]
     },
     {
-      "id": "openalex-10-35172-rvz-2026-v33-1696",
-      "title": "PROTOCOLO DE SINCRONIZAÇÃO EM VACAS LEITEIRAS - AVALIAÇÃO QUANTITATIVA E QUALITATIVA DOS FOLÍCULOS E SUA CORRELAÇÃO",
-      "summary": "Reproductive health in females is influenced by numerous factors, such as species, breed, age, body condition score (BCS), nutrition, and environment. The present study aims to investigate the relationship between the number of follicles in the selection phase and the size of the dominant follicle in relation to the animal’s overall hemostasis. A hormonal synchronization protocol was applied to cr",
-      "date": "2026-12-17",
-      "sourceUrl": "https://doi.org/10.35172/rvz.2026.v33.1696",
-      "sourceName": "Veterinária e Zootecnia",
-      "function": "Animal Health",
-      "region": "Brazil",
-      "institution": "Centro Universitário de Jaguariúna",
-      "rdType": "Research Paper",
-      "tags": [
-        "OpenAlex",
-        "peer-reviewed",
-        "auto-ingested"
-      ]
-    },
-    {
       "id": "openalex-10-3390-ani16244026",
       "title": "Breeding for Disease Resilience in Cattle: Integrating Genomic Selection, Functional Genomics, Microbiome and Gene Editing for Sustainable Cattle Production",
       "summary": "Infectious diseases remain a major constraint on cattle health, welfare, productivity, and sustainability. Genetic improvement offers a complementary and cumulative strategy for disease control, but breeding healthier cattle requires clear distinction between resistance, tolerance, resilience, and infectivity, which represent different components of the host response and may have different epidemi",
       "date": "2026-12-17",
       "sourceUrl": "https://doi.org/10.3390/ani16244026",
       "sourceName": "Animals",
-      "function": "Animal Health",
+      "function": "Breeding & Genetics",
       "region": "Portugal",
       "institution": "Universidade do Porto",
       "rdType": "Research Paper",
@@ -791,7 +1025,7 @@
       "date": "2026-12-17",
       "sourceUrl": "https://doi.org/10.3390/dairy7060112",
       "sourceName": "Dairy",
-      "function": "Digital Platforms & Innovation",
+      "function": "Robotics & AI",
       "region": "Global",
       "institution": "Zarqa University",
       "rdType": "Research Paper",
@@ -1790,22 +2024,6 @@
       ]
     },
     {
-      "id": "rss-DairyNews-today-https-dairynews-today-news-miura-america-offers-new-steam-boiler",
-      "title": "Miura America offers new steam boilers with 24–48-hour shipping as an alternative to rental units",
-      "summary": "Miura America has launched its Quick Ship Xpress programme, offering new, test-fired steam boilers of 50–300 horsepower that ship within 24–48 hours.",
-      "date": "2026-12-16",
-      "sourceUrl": "https://dairynews.today/news/miura-america-offers-new-steam-boilers-with-24-48-hour-shipping-as-an-alternative-to-rental-units.html",
-      "sourceName": "DairyNews.today",
-      "function": "Farm Management",
-      "region": "USA",
-      "rdType": "Industry News",
-      "tags": [
-        "RSS",
-        "DairyNews.today",
-        "auto-ingested"
-      ]
-    },
-    {
       "id": "arxiv-2612.26651v1",
       "title": "A Stage-Structured Model for Studying the Polyendocrine Metabolic Ovarian Syndrome",
       "summary": "Physiologically-structured population models (PSPMs) provide a framework for describing ovarian follicle development by representing the continuous evolution of cellular maturity within each follicle. This allows follicular development to be characterized by two macroscopic quantities: size, which reflects the geometric dimensions observable via ultrasonography, and physiological stage, which enco",
@@ -1819,6 +2037,22 @@
       "tags": [
         "arXiv",
         "preprint",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-miura-america-offers-new-steam-boiler",
+      "title": "Miura America offers new steam boilers with 24–48-hour shipping as an alternative to rental units",
+      "summary": "Miura America has launched its Quick Ship Xpress programme, offering new, test-fired steam boilers of 50–300 horsepower that ship within 24–48 hours.",
+      "date": "2026-12-16",
+      "sourceUrl": "https://dairynews.today/news/miura-america-offers-new-steam-boilers-with-24-48-hour-shipping-as-an-alternative-to-rental-units.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
         "auto-ingested"
       ]
     },
