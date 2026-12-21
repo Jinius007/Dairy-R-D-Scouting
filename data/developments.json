@@ -1,17 +1,243 @@
 {
   "metadata": {
-    "lastRefreshed": "2026-12-20",
-    "nextRefresh": "2026-12-21",
-    "totalTracked": 20008,
+    "lastRefreshed": "2026-12-21",
+    "nextRefresh": "2026-12-22",
+    "totalTracked": 20062,
     "coverageStart": "2024-01-01"
   },
   "developments": [
     {
-      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-16-24-4083",
-      "title": "Animals, Vol. 16, Pages 4083: A Single-Cell Transcriptomic Atlas of Mongolian Cattle Ovaries Reveals Cellular Remodeling and Transcriptional Dynamics During Maturation",
-      "summary": "The functional maturation of the ovary is a complex process involving coordinated interactions between somatic and immune cell populations. Despite the unique environmental adaptation and reproductive traits of Mongolian cattle, the cell-type-specific molecular mechanisms driving their ovarian development remain uncharacterized. In this study, single-cell RNA sequencing (scRNA-seq) was performed o",
-      "date": "2026-12-20",
-      "sourceUrl": "https://www.mdpi.com/2076-2615/16/24/4083",
+      "id": "rss-DairyNews-today-https-dairynews-today-news-nadec-to-buy-21-100-head-of-dairy-cat",
+      "title": "NADEC to buy 21,100 head of dairy cattle from Nada for SAR 370 million and supply it with raw milk for 20 years",
+      "summary": "Saudi Arabia's NADEC has signed definitive agreements to buy a dairy herd of about 21,100 head from Nada for SAR 370 million and to supply Nada with raw milk for 20 years, with estimated annual revenue of SAR 275 million.",
+      "date": "2026-12-21",
+      "sourceUrl": "https://dairynews.today/news/nadec-to-buy-21-100-head-of-dairy-cattle-from-nada-for-sar-370-million-and-supply-it-with-raw-milk-f.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Saudi Arabia",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-maksim-barziankou-the-future-belongs-",
+      "title": "Maksim Barziankou: \"The future belongs to farms that turn information into timely actions\"",
+      "summary": "Maksim Barziankou, Founder and CEO of BARZ Group and a speaker at the 2nd MENA Dairy Congress, on where AI pays off on Gulf dairy farms, why drinking water quality deserves the same attention as feed, and how to build a business case for sustainability.",
+      "date": "2026-12-21",
+      "sourceUrl": "https://dairynews.today/news/maksim-barziankou-the-future-belongs-to-farms-that-turn-information-into-timely-actions.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-prostokvashino-vernulos-v-top-20-lyub",
+      "title": "OMI: Prostokvashino returns to Russians’ top 20 favorite brands with 44.1% of dairy mentions",
+      "summary": "According to OMI’s “Russians’ Favorite Brands 2026” study, Prostokvashino ranked 16th overall after a three-year absence, becoming the only food brand in the top 20.",
+      "date": "2026-12-21",
+      "sourceUrl": "https://dairynews.today/news/prostokvashino-vernulos-v-top-20-lyubimykh-brendov-rossiyan-i-uderzhivaet-44-upominaniy-v-molochnoy-.html",
+      "sourceName": "DairyNews.today",
+      "function": "Marketing",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-us-congress-passes-2026-farm-bill-wit",
+      "title": "US Congress passes 2026 Farm Bill with dairy and export measures",
+      "summary": "The US Congress has approved bipartisan farm legislation backed by Donald Trump’s administration, including measures to remove barriers for dairy producers, expand credit and promote agricultural exports. Its passage also prompted political debate over food assistance and tariff policy.",
+      "date": "2026-12-21",
+      "sourceUrl": "https://dairynews.today/news/us_congress_passes_2026_farm_bill_with_dairy_and_export_measures_5146359.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-obernskiy-universitet-vaktsinatsiya-k",
+      "title": "Auburn University: Vaccinating cows against rotavirus reduced calf diarrhea deaths by 83%",
+      "summary": "On farms where cows were vaccinated against bovine rotavirus before calving, calf mortality from digestive disorders was 83% lower than in unvaccinated groups. The incidence of neonatal diarrhea on farms fell by 63%, according to an analysis by veterinary specialists at Auburn University in the United States.",
+      "date": "2026-12-21",
+      "sourceUrl": "https://dairynews.today/news/obernskiy_universitet_vaktsinatsiya_korov_protiv_rotavirusa_snizila_padezh_telyat_ot_diarei_na_83_1275062.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-brazil-s-senate-approves-labelling-ru",
+      "title": "Brazil’s Senate approves labelling rules for dairy substitutes",
+      "summary": "Brazil’s Senate has approved an amended bill governing products similar to dairy foods. The proposal will return to the Chamber of Deputies for further consideration.",
+      "date": "2026-12-21",
+      "sourceUrl": "https://dairynews.today/news/brazil_s_senate_approves_labelling_rules_for_dairy_substitutes_4193682.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Brazil",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-italia-rechaza-tratar-parmesan-y-gran",
+      "title": "Italy opposes treating parmesan and grana as generic names in US trade deals",
+      "summary": "Italian producers and authorities rejected provisions in the 2026 US farm bill promoting the use of “parmesan” and “grana” as generic terms in negotiations with third countries. Agriculture Minister Francesco Lollobrigida called on the European Commission to defend protected designations of origin and protected geographical indications.",
+      "date": "2026-12-21",
+      "sourceUrl": "https://dairynews.today/news/italia_rechaza_tratar_parmesan_y_grana_como_nombres_gen_ricos_en_acuerdos_comerciales_estadounidense_5445270.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "France",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-lactalis-records-31-2-billion-in-2025",
+      "title": "Lactalis records €31.2 billion in 2025 revenue after decades of acquisitions",
+      "summary": "Lactalis, the world’s largest dairy company, reported annual revenue of €31.2 billion for 2025. The family-owned French group’s corporate figures record 124 acquisitions over 20 years, alongside operations spanning cheese, drinking milk, butter, cream, yoghurt and specialised nutrition.",
+      "date": "2026-12-21",
+      "sourceUrl": "https://dairynews.today/news/lactalis_records_31_2_billion_in_2025_revenue_after_decades_of_acquisitions_1654391.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "company": "Lactalis",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-lactalis-supera-los-30-000-millones-d",
+      "title": "Lactalis exceeds €30 billion in annual revenue after more than 120 acquisitions",
+      "summary": "French family-owned group Lactalis has become the world's largest dairy company, with annual revenue exceeding €30 billion and 85,000 employees. Under Emmanuel Besnier, who has led the company since 2000, it has made more than 120 acquisitions, including Galbani and Parmalat.",
+      "date": "2026-12-21",
+      "sourceUrl": "https://dairynews.today/news/lactalis_supera_los_30_000_millones_de_euros_anuales_tras_m_s_de_120_adquisiciones_1921821.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "company": "Lactalis",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-beef-on-dairy-calves-add-3-5-cwt-to-us-farm-i",
+      "title": "Beef-on-Dairy Calves Add $3–$5/cwt to US Farm Income",
+      "summary": "Beef-on-dairy calves averaging $1,600/head and cattle sales adding $3–$5/cwt help buffer U.S. dairy farms as the herd reaches 9.75 million head.",
+      "date": "2026-12-21",
+      "sourceUrl": "https://en.edairynews.com/beef-on-dairy-calves-add-3-5-cwt-to-us-farm-income/",
+      "sourceName": "eDairyNews",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-solar-and-battery-storage-could-cut-100-cow-d",
+      "title": "Solar and Battery Storage Could Cut 100-Cow Dairy Power Bills by 90%",
+      "summary": "Teagasc analysis highlights how solar panels and battery storage could cut 100-cow dairy electricity bills by up to 90%, saving about €6,000 a year.",
+      "date": "2026-12-21",
+      "sourceUrl": "https://en.edairynews.com/solar-and-battery-storage-could-cut-100-cow-dairy-power-bills-by-90/",
+      "sourceName": "eDairyNews",
+      "function": "Engineering & Automation",
+      "region": "Ireland",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-the-dairy-alliance-launches-tennessee-theater",
+      "title": "The Dairy Alliance Launches Tennessee Theater Milk Drive",
+      "summary": "The Dairy Alliance runs Tennessee theater ads through Jan. 3, 2027 for the Randy Davis Memorial Milk Fund, backing 6,500+ gallons of pantry milk since 2023.",
+      "date": "2026-12-21",
+      "sourceUrl": "https://en.edairynews.com/the-dairy-alliance-launches-tennessee-theater-milk-drive/",
+      "sourceName": "eDairyNews",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-wcma-applauds-agriculture-committee-leade",
+      "title": "WCMA Applauds Agriculture Committee Leadership Appointments",
+      "summary": "The Wisconsin Cheese Makers Association (WCMA) congratulates the newly appointed leaders of the Wisconsin State Legislature’s Senate and Assembly Agriculture Committees, welcoming their experience, agricultural connections, and longstanding commitment to advancing Wisconsin agriculture. WCMA also [Read More ...]",
+      "date": "2026-12-21",
+      "sourceUrl": "https://dairybusiness.com/wcma-applauds-agriculture-committee-leadership-appointments/",
+      "sourceName": "Dairy Business",
+      "function": "Digital Platforms & Innovation",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-the-dairy-alliance-fuels-athletes-with-mi",
+      "title": "The Dairy Alliance Fuels Athletes with Milk’s Got Game® at 2026 GHSA Football State Championship",
+      "summary": "The Dairy Alliance, a nonprofit organization funded by dairy farm families in the Southeast, is bringing Milk’s Got Game® to the 2026 GHSA/Tommy Guillebeau Football State Championships, presented by Alfa [Read More ...]",
+      "date": "2026-12-21",
+      "sourceUrl": "https://dairybusiness.com/the-dairy-alliance-fuels-athletes-with-milks-got-game-at-2026-ghsa-football-state-championship/",
+      "sourceName": "Dairy Business",
+      "function": "Farm Management",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-16-24-4103",
+      "title": "Animals, Vol. 16, Pages 4103: Molecular Insights into Donor Age-Associated Impairment of Developmental Competence in Porcine Somatic Cell Nuclear Transfer Embryos",
+      "summary": "Donor-cell age affects porcine somatic cell nuclear transfer (SCNT), but age comparisons are often confounded by genetic background and experimental conditions. We compared ear fibroblasts collected from the same three Duroc boars as juveniles (mean age, 25 days; PF) and young adults (mean age, 358 days; AF), together with their SCNT embryos and transfer outcomes. Donor cells underwent RNA sequenc",
+      "date": "2026-12-21",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/16/24/4103",
       "sourceName": "MDPI Animals",
       "function": "Breeding & Genetics",
       "region": "Global",
@@ -19,6 +245,669 @@
       "tags": [
         "RSS",
         "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-16-24-4102",
+      "title": "Animals, Vol. 16, Pages 4102: Correction: Dai et al. Effect of Benzoic Acid on Nutrient Digestibility and Rectal Microbiota of Weaned Holstein Dairy Calves. Animals 2025, 15, 2080",
+      "summary": "In the original publication [...]",
+      "date": "2026-12-21",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/16/24/4102",
+      "sourceName": "MDPI Animals",
+      "function": "Digital Platforms & Innovation",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-16-24-4096",
+      "title": "Animals, Vol. 16, Pages 4096: An Initial Assessment of Copy Number Variation in Tiantai Cattle Based on 2b-RAD Read Depth",
+      "summary": "Copy number variation (CNV) has not been described in Tiantai cattle, an indigenous southern Chinese indicine breed. We made an initial assessment of candidate CNVs from the read depth of 2b-RAD tags in 13 cattle from three farms. One animal was excluded before normalisation because of low library complexity and three after it because of excess noise or calls, leaving nine animals. Depth of 395,23",
+      "date": "2026-12-21",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/16/24/4096",
+      "sourceName": "MDPI Animals",
+      "function": "Animal Health",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-16-24-4093",
+      "title": "Animals, Vol. 16, Pages 4093: Brucellosis in Ruminants in Karamoja, Uganda: Seroprevalence and Post-Vaccination Antibody Response from a One Health Perspective",
+      "summary": "Brucellosis remains an important zoonotic disease in pastoral livestock systems, yet epidemiological data from Karamoja, north-eastern Uganda, are limited. Conducted within a One Health development cooperation project, this study aimed to estimate Brucella spp. seroprevalence, identify associated factors, and assess early antibody responses following Rev.1 vaccination in sheep and goats, including",
+      "date": "2026-12-21",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/16/24/4093",
+      "sourceName": "MDPI Animals",
+      "function": "Animal Health",
+      "region": "Uganda",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Just-Food-https-www-just-food-com-news-glacier-gains-netherlands-footprint-with-",
+      "title": "Glacier gains Netherlands factory with IJspaleis ice-cream deal",
+      "summary": "Glacier has agreed to acquire Dutch ice-cream manufacturer IJspaleis, establishing its first production footprint in the Netherlands. The post Glacier gains Netherlands factory with IJspaleis ice-cream deal appeared first on Just Food .",
+      "date": "2026-12-21",
+      "sourceUrl": "https://www.just-food.com/news/glacier-gains-netherlands-footprint-with-ijspaleis-ice-cream-deal/",
+      "sourceName": "Just Food",
+      "function": "Digital Platforms & Innovation",
+      "region": "Netherlands",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Just Food",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-uk-investigation-traces-formula-recal",
+      "title": "UK investigation traces formula recalls across more than 60 countries to contaminated oil",
+      "summary": "A British investigation into infant formula recalls involving Nestlé, Danone and Lactalis traced the contamination to arachidonic acid oil manufactured in China. The UK Health Security Agency (UKHSA) recommended improvements in testing, clinical guidance, surveillance and emergency planning after the incident affected more than 60 countries.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/uk_investigation_traces_formula_recalls_across_more_than_60_countries_to_contaminated_oil_7888202.html",
+      "sourceName": "DairyNews.today",
+      "function": "Animal Health",
+      "region": "UK",
+      "company": "Danone",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-usda-beijing-office-china-s-cheese-co",
+      "title": "USDA Beijing office: China’s cheese consumption forecast to rise almost 8% in 2027",
+      "summary": "China’s cheese consumption is projected to increase from 270,000 tonnes in 2026 to 291,000 tonnes in 2027, according to forecasts released in November by the USDA’s Beijing office. The office also projects higher butter consumption, while demand for whole-milk powder is expected to decline.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/usda_beijing_office_china_s_cheese_consumption_forecast_to_rise_almost_8_in_2027_7366152.html",
+      "sourceName": "DairyNews.today",
+      "function": "Dairy Processing",
+      "region": "China",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-around-500-mexican-dairy-farmers-seek",
+      "title": "Around 500 Mexican dairy farmers seek tariffs on US milk powder",
+      "summary": "Around 500 organised dairy producers in Puebla are asking Mexico’s federal government to impose tariffs on milk powder imported from the United States. Farmers warn that its growing use in Oaxaca and panela cheeses is displacing fresh milk from local farms.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/around_500_mexican_dairy_farmers_seek_tariffs_on_us_milk_powder_9941957.html",
+      "sourceName": "DairyNews.today",
+      "function": "Dairy Processing",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-glacier-buys-ijspaleis-to-add-its-fir",
+      "title": "Glacier buys IJspaleis to add its first Dutch ice-cream plant",
+      "summary": "Glacier announced its acquisition of Dutch ice-cream producer IJspaleis on December 21, adding its first manufacturing site in the Netherlands. The transaction remains subject to customary closing conditions.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/glacier_buys_ijspaleis_to_add_its_first_dutch_ice_cream_plant_3404086.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Netherlands",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-over-600-mexican-goat-farming-familie",
+      "title": "Over 600 Mexican goat-farming families lose buyer for over 20,000 litres daily",
+      "summary": "The sole goat-milk collector in Durango’s Comarca Lagunera stopped collections without warning on December 16, leaving more than 600 farming families without a buyer. More than 20,000 litres of daily production are at risk.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/over_600_mexican_goat_farming_families_lose_buyer_for_over_20_000_litres_daily_9810536.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-bord-bia-takes-seven-irish-dairy-farm",
+      "title": "Bord Bia takes seven Irish dairy farmers to Frankfurt ingredients fair",
+      "summary": "Seven Irish dairy farmers visited Food Ingredients Europe in Frankfurt with Bord Bia in November to meet the industry buying and processing their milk. The exhibition drew more than 25,000 professionals representing 130 countries, alongside over 1,500 exhibiting businesses.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/bord_bia_takes_seven_irish_dairy_farmers_to_frankfurt_ingredients_fair_2410223.html",
+      "sourceName": "DairyNews.today",
+      "function": "Dairy Processing",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-kirovskaya-oblast-sokhranila-vypusk-m",
+      "title": "Russia’s Kirov Region Maintains Milk Output at 883,000 Tonnes in 2026",
+      "summary": "Milk production in Kirov Region remained at last year’s level of 883,000 tonnes in 2026, against an annual target of 895,000 tonnes. Regional Prime Minister Mikhail Sandalov presented the results of the region’s agricultural and food sector at the governor’s weekly meeting.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/kirovskaya_oblast_sokhranila_vypusk_moloka_na_urovne_883_tys_tonn_v_2026_godu_1829493.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-moloko-buryatii-uvelichilo-pererabotk",
+      "title": "Moloko Buryatii more than triples processing to 12,000 tonnes annually",
+      "summary": "Annual processing at Moloko Buryatii has risen from 3,000–4,000 tonnes to 12,000 tonnes in recent years. Alexey Tsydenov visited the dairy processor and Buryatkhlebprom; both producers receive subsidies from the republic to upgrade equipment.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/moloko_buryatii_uvelichilo_pererabotku_bolee_chem_vtroe_do_12_tysyach_tonn_v_god_1905808.html",
+      "sourceName": "DairyNews.today",
+      "function": "Engineering & Automation",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-girolando-breeding-programme-offers-g",
+      "title": "Girolando breeding programme offers genetic assessments to guide dairy herd selection",
+      "summary": "Brazil’s Girolando genetic-improvement programme provides breeders with technical information for selecting cattle and planning matings. Developed in partnership with Embrapa Gado de Leite, it supports a dairy breed adapted to tropical conditions.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/girolando_breeding_programme_offers_genetic_assessments_to_guide_dairy_herd_selection_8976600.html",
+      "sourceName": "DairyNews.today",
+      "function": "Breeding & Genetics",
+      "region": "Brazil",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-dairy-shorthorn-heifer-sets-6-500-bre",
+      "title": "Dairy Shorthorn heifer sets £6,500 breed record at online sale",
+      "summary": "Cotonhall Ricochet Sapphire established a Dairy Shorthorn breed record of £6,500 at Greenslade Taylor Hunt’s annual Spotlight online auction. Other livestock sales included a 9,200gns Texel gimmer at Omagh and Christmas champion lambs fetching £400 a head at Bentham.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/dairy_shorthorn_heifer_sets_6_500_breed_record_at_online_sale_6722902.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-kulundakonservmoloko-prekratilo-proiz",
+      "title": "Kulundakonservmoloko halts production and lays off employees",
+      "summary": "The Kulundakonservmoloko canned dairy plant in Altai Krai has halted operations and laid off its employees, Vesti Altai reports. The plant was the largest of its kind in the region.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/kulundakonservmoloko_prekratilo_proizvodstvo_i_uvolilo_sotrudnikov_5762081.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-brazilian-state-s-milk-purchases-rise",
+      "title": "Brazilian state's milk purchases rise 8.15% to record 21.7 million litres",
+      "summary": "Sanitarily inspected establishments in Brazil’s Piauí state purchased 21.7 million litres of raw milk between January and September 2026, a record for that period. The volume was 8.15% higher than in the corresponding months of 2025, according to the Instituto Brasileiro de Geografia e Estatística (IBGE).",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/brazilian_state_s_milk_purchases_rise_8_15_to_record_21_7_million_litres_7454580.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Brazil",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-sader-outstanding-payments-to-dairy-f",
+      "title": "SADER: outstanding payments to dairy farmers in northern Mexico settled in full",
+      "summary": "Mexico’s federal agriculture ministry said all overdue payments to dairy producers in Chihuahua had been settled. The notification followed a resolution by the state Congress urging officials to expedite the release of the money.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/sader_outstanding_payments_to_dairy_farmers_in_northern_mexico_settled_in_full_3517731.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Mexico",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-hutchinsons-recalls-arla-pudding-agai",
+      "title": "Hutchinsons recalls Arla pudding again after accidental sale of previously recalled stock",
+      "summary": "Hutchinsons Ltd is conducting a further recall in New Zealand after Arla Protein Pudding Vanilla Cookie (200g), previously recalled over possible glass contamination, was mistakenly released for sale. The affected stock came from a new shipment sold nationwide between 14 and 20 December.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/hutchinsons_recalls_arla_pudding_again_after_accidental_sale_of_previously_recalled_stock_1993136.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "New Zealand",
+      "company": "Arla",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-mohan-yadav-opens-mp-dairy-tech-2026-",
+      "title": "Mohan Yadav opens MP Dairy Tech-2026 exhibition in Bhopal",
+      "summary": "Madhya Pradesh Chief Minister Mohan Yadav inaugurated MP Dairy Tech-2026 in Bhopal, highlighting increased milk purchases under the state’s Sanchi brand. He said daily procurement had risen from 800,000 to 1.2 million litres over two years.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/mohan_yadav_opens_mp_dairy_tech_2026_exhibition_in_bhopal_1639294.html",
+      "sourceName": "DairyNews.today",
+      "function": "Marketing",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-amul-proposes-1-billion-dairy-investm",
+      "title": "Amul proposes ₹1 billion dairy investment in India's Tripura",
+      "summary": "Amul has proposed investing ₹1 billion in dairy development in the Indian state of Tripura. The proposal combines a milk-processing plant with expanded collection networks, herd genetics development and support services for farmers.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/amul_proposes_1_billion_dairy_investment_in_india_s_tripura_6123846.html",
+      "sourceName": "DairyNews.today",
+      "function": "Breeding & Genetics",
+      "region": "India",
+      "company": "Amul",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-karnataka-minister-milk-price-rises-a",
+      "title": "Karnataka minister: Milk-price rises and incentive total Rs 17 per litre",
+      "summary": "Karnataka’s Congress government has increased milk procurement rates by Rs 12 per litre during three and a half years in office, Water Resources Minister N. Chaluvaryaswamy said. Together with an existing incentive of Rs 5 per litre, he put the additional benefit for dairy farmers at Rs 17 per litre.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/karnataka_minister_milk_price_rises_and_incentive_total_rs_17_per_litre_9927493.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-vivici-firma-con-symbiotec-pharmalab-",
+      "title": "Vivici signs ten-year whey protein production agreement with Symbiotec Pharmalab",
+      "summary": "Vivici has signed an agreement with India's Symbiotec Pharmalab to manufacture whey proteins using precision fermentation. The company has already committed its entire 2027 protein supply to customers.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/vivici_firma_con_symbiotec_pharmalab_un_acuerdo_de_producci_n_por_diez_a_os_9843908.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-european-commission-proposes-over-20-",
+      "title": "European Commission proposes over €20 million for Nigeria’s dairy sector",
+      "summary": "The European Commission has proposed a programme that could provide more than €20 million to develop Nigeria’s dairy value chain. Support would follow priorities set by Nigeria’s livestock ministry, covering breeding, animal health, feed infrastructure and sustainable livestock management.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/european_commission_proposes_over_20_million_for_nigeria_s_dairy_sector_8794447.html",
+      "sourceName": "DairyNews.today",
+      "function": "Animal Health",
+      "region": "Nigeria",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-nigerian-state-s-dairy-project-target",
+      "title": "Nigerian state’s dairy project targets 50,000 litres daily and over 51,000 jobs",
+      "summary": "Kwara State Government expects its dairy development at Malete to produce 50,000 litres of milk a day and provide employment opportunities for more than 51,000 residents next year. Farm manager Salim Mohamed Bello said the project would combine cattle breeding, feed cultivation, milk collection, processing and yoghurt manufacturing.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/nigerian_state_s_dairy_project_targets_50_000_litres_daily_and_over_51_000_jobs_5958780.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Nigeria",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-senar-launches-360-degree-virtual-tou",
+      "title": "Senar launches 360-degree virtual tour of Grupo Boa Fé dairy farm",
+      "summary": "Brazil’s Serviço Nacional de Aprendizagem Rural (Senar) has made a digital dairy-farm visit available on Senar Play. The recording takes viewers inside a Grupo Boa Fé operation in Uberaba, Minas Gerais.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/senar_launches_360_degree_virtual_tour_of_grupo_boa_f_dairy_farm_3608152.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Brazil",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-borrins-farm-seeks-permission-for-75-",
+      "title": "Borrins Farm seeks permission for 75-cubicle dairy building in Giggleswick",
+      "summary": "Borrins Farm in Giggleswick has applied for permission to construct a building with 75 cubicles for its dairy herd. The application proposes modern accommodation for cattle currently kept in older buildings.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/borrins_farm_seeks_permission_for_75_cubicle_dairy_building_in_giggleswick_6204027.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-dairy-farm-succession-documenting-rou",
+      "title": "Dairy-farm succession: documenting routines, sharing authority and investing for the next generation",
+      "summary": "Joao Pereira’s concluding article in The Milking Revolution series recommends recording farm knowledge, transferring management responsibility early and investing with successors in mind. It cites Eurostat figures published in 2022 showing that, in 2020, 11.9% of European Union farm managers were younger than 40, while 57.6% were at least 55.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/dairy_farm_succession_documenting_routines_sharing_authority_and_investing_for_the_next_generation_9880997.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-ea-ja-hiscock-ltd-fined-14-000-after-",
+      "title": "EA & JA Hiscock Ltd fined £14,000 after teenage worker breaks back",
+      "summary": "Dairy farming business EA & JA Hiscock Ltd has received a £14,000 fine after a tractor overturned in a steep field, leaving a 19-year-old employee with a broken back. The Health and Safety Executive (HSE) found failings in both the management of overturning risks and the arrangements for medical care after the incident.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/ea_ja_hiscock_ltd_fined_14_000_after_teenage_worker_breaks_back_1399873.html",
+      "sourceName": "DairyNews.today",
+      "function": "Animal Health",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-annkoot-pashu-aahar-plans-nationwide-",
+      "title": "Annkoot Pashu Aahar plans nationwide expansion of cattle-feed operations",
+      "summary": "Annkoot Pashu Aahar plans to extend its cattle-feed business across India from its established markets in the north. The proposed expansion covers manufacturing, distribution and retail, with the aim of reaching more dairy farmers.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/annkoot_pashu_aahar_plans_nationwide_expansion_of_cattle_feed_operations_2251821.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-indian-authorities-seize-25-000-litre",
+      "title": "Indian authorities seize 25,000 litres of suspected adulterated milk and arrest seven",
+      "summary": "Uttar Pradesh’s Special Task Force and food-safety officials seized 25,000 litres of suspected chemically adulterated milk and arrested seven people during raids in Lucknow and Hardoi on December 19, 2026. Investigators said the alleged operation had run for more than six months and threatened over 5,000 families.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/indian_authorities_seize_25_000_litres_of_suspected_adulterated_milk_and_arrest_seven_4942689.html",
+      "sourceName": "DairyNews.today",
+      "function": "Quality & Food Safety",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-iskcon-trustee-urges-calf-first-milk-",
+      "title": "ISKCON trustee urges calf-first milk allocation and lifelong cow care",
+      "summary": "ISKCON India trustee Yudhistir Govinda Das has called for dairy production to give calves priority access to milk and provide cows with lifelong protection from slaughter. His commentary also defended the organisation’s lacto-vegetarian school meals amid debate in West Bengal over replacing eggs.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/iskcon_trustee_urges_calf_first_milk_allocation_and_lifelong_cow_care_2378395.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-yakult-wins-brand-of-the-year-for-the",
+      "title": "Yakult wins Brand of the Year for the tenth consecutive time",
+      "summary": "Yakult has received its tenth consecutive Brand of the Year award at the World Branding Awards. The company, whose business spans 40 countries and regions across five continents, celebrated the award at Hampton Court Palace.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/yakult_wins_brand_of_the_year_for_the_tenth_consecutive_time_7896614.html",
+      "sourceName": "DairyNews.today",
+      "function": "Marketing",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-atameken-agro-investiruet-34-mlrd-ten",
+      "title": "Atameken-Agro invests 34 billion tenge in oilseed extraction plant in Kazakhstan",
+      "summary": "Atameken-Agro Oils LLP is building an oilseed extraction plant worth 34 billion tenge in North Kazakhstan Region. According to the Ministry of Agriculture, the facility is scheduled to be commissioned in 2027.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/atameken_agro_investiruet_34_mlrd_tenge_v_masloekstraktsionnyy_zavod_v_kazakhstane_6334474.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-goa-dairy-raises-milk-prices-by-rs-4-",
+      "title": "Goa Dairy raises milk prices by Rs 4–6 per litre",
+      "summary": "Goa Dairy increased retail milk prices from December 20, 2026, marking its second rise in six months. The cooperative attributed the revision to higher milk-procurement, transport, packaging and operating expenses.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/goa_dairy_raises_milk_prices_by_rs_4_6_per_litre_7403777.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-father-and-son-killed-in-india-over-m",
+      "title": "Father and son killed in India over milk-trade customers",
+      "summary": "A shooting linked to a family dispute over milk customers killed a father and son in Morena district, Madhya Pradesh, on December 20, 2026. Two other relatives were critically wounded, and police launched a search for the suspects.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://dairynews.today/news/father_and_son_killed_in_india_over_milk_trade_customers_3646190.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-fonterra-backed-vivici-signs-10-year-india-wh",
+      "title": "Fonterra-Backed Vivici Signs 10-Year India Whey Deal",
+      "summary": "Fonterra-backed Vivici signed a 10-year India whey fermentation deal with Symbiotec Pharmalab, allocating 2027 supply and eyeing 5,000+ tonnes annually.",
+      "date": "2026-12-20",
+      "sourceUrl": "https://en.edairynews.com/fonterra-backed-vivici-signs-10-year-india-whey-deal/",
+      "sourceName": "eDairyNews",
+      "function": "Product Development",
+      "region": "India",
+      "company": "Fonterra",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-24099-vet-arhiv-3150",
+      "title": "Acute phase proteins as biomarkers in Neospora caninum seropositive dairy cows",
+      "summary": "This study aimed to compare acute‑phase serum protein concentrations between Neospora caninum seropositive asymptomatic cows and healthy seronegative cows, and to evaluate their diagnostic usefulness. Blood samples were collected from 1400 dairy cows aged 1‑4 years, 20 cows per farm. Indirect enzyme‑linked immunosorbent assay (ELISA) was performed to determine N. caninum serostatus, identifying 72",
+      "date": "2026-12-20",
+      "sourceUrl": "https://doi.org/10.24099/vet.arhiv.3150",
+      "sourceName": "Veterinarski arhiv",
+      "function": "Animal Health",
+      "region": "Turkey",
+      "institution": "İzmir Bornova Veteriner Kontrol Enstitüsü",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-24099-vet-arhiv-3256",
+      "title": "The impacts of mineral addition on the survival of Salmonella Typhimurium in mixed ruminal microorganism fermentations",
+      "summary": "This study investigates the impact of mineral supplementation on Salmonella Typhimurium in ruminants. Specifically, it examines two hypotheses: the effect of elevated levels of zinc (Zn), copper (Cu), magnesium (Mg), and iron (Fe) on Salmonella populations, and the comparative effectiveness of their organic versus inorganic forms. Our findings indicate a significant increase in the population of S",
+      "date": "2026-12-20",
+      "sourceUrl": "https://doi.org/10.24099/vet.arhiv.3256",
+      "sourceName": "Veterinarski arhiv",
+      "function": "Animal Health",
+      "region": "USA",
+      "institution": "University of Georgia",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-16-24-4083",
+      "title": "Animals, Vol. 16, Pages 4083: A Single-Cell Transcriptomic Atlas of Mongolian Cattle Ovaries Reveals Cellular Remodeling and Transcriptional Dynamics During Maturation",
+      "summary": "The functional maturation of the ovary is a complex process involving coordinated interactions between somatic and immune cell populations. Despite the unique environmental adaptation and reproductive traits of Mongolian cattle, the cell-type-specific molecular mechanisms driving their ovarian development remain uncharacterized. In this study, single-cell RNA sequencing (scRNA-seq) was performed o",
+      "date": "2026-12-20",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/16/24/4083",
+      "sourceName": "MDPI Animals",
+      "function": "Animal Health",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-study-193-ancient-dairy-churns-fall-i",
+      "title": "Study: 193 ancient dairy churns fall into four size groups",
+      "summary": "Researchers classified 193 clay churns into four size groups, with estimated capacities ranging from 1 to 15 litres. They interpret the vessels’ proliferation as evidence of an increased ability to process milk and preserve surpluses for extended periods.",
+      "date": "2026-12-19",
+      "sourceUrl": "https://dairynews.today/news/study_193_ancient_dairy_churns_fall_into_four_size_groups_5914326.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-5281-zenodo-25419837",
+      "title": "Systemic Mistreatment of Milch Animals in the Indian Dairy Industry: Normative and Enforcement Gaps in Animal Welfare Law",
+      "summary": "The Indian dairy industry occupies a major place in the agrarian economy, nutritional security, and rural occupations of India. It is representative not only of the most extensive but also of the least regulated sites of exploitation of animals. Despite the bulwarks like Articles 48, 48 A and 51 A (g) of the Constitution of India, statutory safeguards afforded under the Prevention of Cruelty to An",
+      "date": "2026-12-19",
+      "sourceUrl": "https://doi.org/10.5281/zenodo.25419837",
+      "sourceName": "Zenodo (CERN European Organization for Nuclear Research)",
+      "function": "Nutrition & Feeding",
+      "region": "India",
+      "institution": "University of Petroleum and Energy Studies",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
         "auto-ingested"
       ]
     },
@@ -267,6 +1156,40 @@
       ]
     },
     {
+      "id": "openalex-10-1093-biolre-ioag285",
+      "title": "THE FIRST ENVIRONMENT: HOW THE PREIMPLANTATION CULTURE CONDITIONS PROGRAM EMBRYONIC AND POSTNATAL HEALTH IN DIFFERENT SPECIES",
+      "summary": "The preimplantation embryo develops within a dynamic reproductive-tract environment that changes with anatomical location, reproductive stage, and embryonic development. Conventional embryo culture replaces this environment with a comparatively static and simplified system. This review examines the oviductal and uterine environments, preimplantation embryo metabolism, and culture media composition",
+      "date": "2026-12-18",
+      "sourceUrl": "https://doi.org/10.1093/biolre/ioag285",
+      "sourceName": "Biology of Reproduction",
+      "function": "Breeding & Genetics",
+      "region": "USA",
+      "institution": "University of California, San Francisco",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "arxiv-2612.30284v1",
+      "title": "A re-identification layer for long-term camera tracking of group-housed farm animals: towards longitudinal analysis",
+      "summary": "Video tracking can follow animals in a pen for days, and farms already keep a record of every animal in their management tools; aligning the two could support longitudinal analyses. Trackers, however, switch identities over long video, and one switch misaligns the rest of an animal's visual history. Instead of pursuing higher tracking scores, we developed a lightweight re-identification layer that",
+      "date": "2026-12-18",
+      "sourceUrl": "http://arxiv.org/abs/2612.30284v1",
+      "sourceName": "arXiv",
+      "function": "Digital Platforms & Innovation",
+      "region": "Global",
+      "institution": "Haiyu Yang",
+      "rdType": "Research Paper",
+      "tags": [
+        "arXiv",
+        "preprint",
+        "auto-ingested"
+      ]
+    },
+    {
       "id": "openalex-10-3390-dairy7060113",
       "title": "Genomic Characterization of Mastitis-Associated Escherichia coli from Sardinia, Italy",
       "summary": "Escherichia coli is a leading environmental cause of bovine mastitis. Continued genomic research in specialized dairy systems remains essential for understanding population dynamics and adaptive strategies. We carried out the detailed molecular characterization of mastitis-associated E. coli (MAEC) isolates collected in the Arborea district (Sardinia, Italy) during a period of 7 months. A total of",
@@ -352,30 +1275,13 @@
       ]
     },
     {
-      "id": "openalex-10-1093-biolre-ioag285",
-      "title": "THE FIRST ENVIRONMENT: HOW THE PREIMPLANTATION CULTURE CONDITIONS PROGRAM EMBRYONIC AND POSTNATAL HEALTH IN DIFFERENT SPECIES",
-      "summary": "The preimplantation embryo develops within a dynamic reproductive-tract environment that changes with anatomical location, reproductive stage, and embryonic development. Conventional embryo culture replaces this environment with a comparatively static and simplified system. This review examines the oviductal and uterine environments, preimplantation embryo metabolism, and culture media composition",
-      "date": "2026-12-18",
-      "sourceUrl": "https://doi.org/10.1093/biolre/ioag285",
-      "sourceName": "Biology of Reproduction",
-      "function": "Breeding & Genetics",
-      "region": "USA",
-      "institution": "University of California, San Francisco",
-      "rdType": "Research Paper",
-      "tags": [
-        "OpenAlex",
-        "peer-reviewed",
-        "auto-ingested"
-      ]
-    },
-    {
       "id": "openalex-10-37349-eff-2026-1010213",
       "title": "Consumers exposure to resistant Escherichia coli and Staphylococcus aureus from bovine milk with antibiotic residues sold in Korhogo, Côte d’Ivoire",
       "summary": "Aim: An inappropriate use of antibiotics in farms likely contributes to the transfer of resistant bacteria to milk consumers. This study aimed to assess the exposure of local consumers to resistant Escherichia coli (E. coli) and Staphylococcus aureus (S. aureus) from cow’s milk containing antibiotic residues sold in Korhogo. Methods: A cross-sectional study was carried out from March to June 2023 ",
       "date": "2026-12-18",
       "sourceUrl": "https://doi.org/10.37349/eff.2026.1010213",
       "sourceName": "Exploration of Foods and Foodomics",
-      "function": "Animal Health",
+      "function": "Digital Platforms & Innovation",
       "region": "Global",
       "institution": "Université Pelefero Gon Coulibaly",
       "rdType": "Research Paper",
@@ -900,38 +1806,6 @@
       "tags": [
         "RSS",
         "MDPI Animals",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "rss-Just-Food-https-www-just-food-com-news-nestle-sells-malaysia-ice-cream-",
-      "title": "Nestlé sells Malaysia ice-cream assets to Froneri",
-      "summary": "Nestlé has struck a deal to sell its ice-cream assets in Malaysia to Froneri, the ice-cream business it co-owns with PAI Partners. The post Nestlé sells Malaysia ice-cream assets to Froneri appeared first on Just Food .",
-      "date": "2026-12-17",
-      "sourceUrl": "https://www.just-food.com/news/nestle-sells-malaysia-ice-cream/",
-      "sourceName": "Just Food",
-      "function": "Digital Platforms & Innovation",
-      "region": "Malaysia",
-      "rdType": "Industry News",
-      "tags": [
-        "RSS",
-        "Just Food",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "rss-Just-Food-https-www-just-food-com-news-kwality-walls-go-zero-owner-acquisition-",
-      "title": "Kwality Wall’s buys stake in Go Zero owner",
-      "summary": "Kwality Wall’s (India) has agreed to acquire a “controlling stake” in the owner and operator of Indian wellness ice cream brand Go Zero. The post Kwality Wall’s buys stake in Go Zero owner appeared first on Just Food .",
-      "date": "2026-12-17",
-      "sourceUrl": "https://www.just-food.com/news/kwality-walls-go-zero-owner-acquisition/",
-      "sourceName": "Just Food",
-      "function": "Digital Platforms & Innovation",
-      "region": "India",
-      "rdType": "Industry News",
-      "tags": [
-        "RSS",
-        "Just Food",
         "auto-ingested"
       ]
     },
