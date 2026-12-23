@@ -4,6 +4,9 @@ import { Development, FUNCTION_COLORS } from '@/lib/types';
 import { FUNCTION_ICONS } from '@/lib/icons';
 import { formatRelativeDate, getEntityLabel } from '@/lib/utils';
 import { ExternalLink } from 'lucide-react';
+import { useEffect, useState } from 'react';
+
+const PAGE_SIZE = 60;
 
 export function DevelopmentCard({ development: d }: { development: Development }) {
   const color = FUNCTION_COLORS[d.function];
@@ -45,6 +48,11 @@ export function DevelopmentCard({ development: d }: { development: Development }
 }
 
 export function DevelopmentGrid({ developments }: { developments: Development[] }) {
+  // Render in pages: rendering every match bloats the prerendered HTML past
+  // Vercel's 20 MB page limit and puts thousands of cards in the DOM.
+  const [visible, setVisible] = useState(PAGE_SIZE);
+  useEffect(() => setVisible(PAGE_SIZE), [developments]);
+
   if (developments.length === 0) {
     return (
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
@@ -54,13 +62,30 @@ export function DevelopmentGrid({ developments }: { developments: Development[] 
     );
   }
 
+  const shown = developments.slice(0, visible);
+  const remaining = developments.length - shown.length;
+
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        {developments.map((d) => (
+        {shown.map((d) => (
           <DevelopmentCard key={d.id} development={d} />
         ))}
       </div>
+      {remaining > 0 && (
+        <div className="mt-8 flex flex-col items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setVisible((v) => v + PAGE_SIZE)}
+            className="px-5 py-2 rounded-full bg-white/80 border border-white/80 shadow-sm text-sm font-medium text-ink hover:bg-white"
+          >
+            Load {Math.min(PAGE_SIZE, remaining)} more
+          </button>
+          <p className="text-xs text-muted">
+            Showing {shown.length.toLocaleString()} of {developments.length.toLocaleString()}
+          </p>
+        </div>
+      )}
     </div>
   );
 }
