@@ -826,6 +826,37 @@ async function harvest(mode: 'daily' | 'bulk'): Promise<Development[]> {
   return collected;
 }
 
+/**
+ * Keep data/developments.json under a size budget by dropping the oldest
+ * items first. Input must be sorted newest-first. Override the budget with
+ * the MAX_DATA_MB env var (default 25 MB).
+ */
+const MAX_DATA_BYTES = Number(process.env.MAX_DATA_MB || 25) * 1024 * 1024;
+const METADATA_OVERHEAD_BYTES = 1024;
+
+function pruneOldestToFit(sortedNewestFirst: Development[]): Development[] {
+  let total = METADATA_OVERHEAD_BYTES;
+  let keep = 0;
+  for (const d of sortedNewestFirst) {
+    // Size as written by JSON.stringify(data, null, 2): items sit two levels
+    // deep, so every line gets 4 extra spaces, plus the ",\n" separator.
+    const json = JSON.stringify(d, null, 2);
+    const lines = json.split('\n').length;
+    const size = Buffer.byteLength(json, 'utf8') + lines * 4 + 2;
+    if (total + size > MAX_DATA_BYTES) break;
+    total += size;
+    keep++;
+  }
+  if (keep < sortedNewestFirst.length) {
+    const dropped = sortedNewestFirst.length - keep;
+    console.log(
+      `Size cap ${(MAX_DATA_BYTES / 1048576).toFixed(0)} MB reached: pruned ${dropped} oldest items ` +
+        `(now covering ${sortedNewestFirst[keep - 1]?.date} onward)`
+    );
+  }
+  return sortedNewestFirst.slice(0, keep);
+}
+
 async function main() {
   console.log('Starting ingestion...');
 
@@ -863,15 +894,18 @@ async function main() {
   console.log(`Mode: ${mode}`);
 
   const persist = (developments: Development[]) => {
-    const sorted = [...developments].sort(
-      (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
+    const sorted = pruneOldestToFit(
+      [...developments].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
     );
+    const pruned = sorted.length < developments.length;
+    const oldest = sorted[sorted.length - 1]?.date;
     const updated: DevelopmentsData = {
       metadata: {
         lastRefreshed: new Date().toISOString().slice(0, 10),
         nextRefresh: new Date(Date.now() + 86400000).toISOString().slice(0, 10),
         totalTracked: sorted.length,
-        coverageStart: existing.metadata.coverageStart || '2024-01-01',
+        coverageStart:
+          pruned && oldest ? oldest : existing.metadata.coverageStart || '2024-01-01',
       },
       developments: sorted,
     };
