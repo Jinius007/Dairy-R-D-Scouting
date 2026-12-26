@@ -1,11 +1,188 @@
 {
   "metadata": {
-    "lastRefreshed": "2026-12-25",
-    "nextRefresh": "2026-12-26",
-    "totalTracked": 20240,
+    "lastRefreshed": "2026-12-26",
+    "nextRefresh": "2026-12-27",
+    "totalTracked": 20252,
     "coverageStart": "2024-01-01"
   },
   "developments": [
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-us-farm-bill-raises-dairy-nutrition-i",
+      "title": "US Farm Bill raises dairy nutrition incentive authorisation from $20m to $50m",
+      "summary": "The United States has enacted a Farm Bill expanding dairy nutrition incentives and removing the annual administrative fee for Dairy Margin Coverage. Separately, the US Department of Agriculture has proposed mandatory collection of dairy-processing cost and yield data under legislation approved in 2025.",
+      "date": "2026-12-26",
+      "sourceUrl": "https://dairynews.today/news/us_farm_bill_raises_dairy_nutrition_incentive_authorisation_from_20m_to_50m_1787221.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-asaja-el-campo-castellanoleon-s-perdi",
+      "title": "Asaja: Farming in Spain’s Castile and León lost over €300 million in 2026",
+      "summary": "Donaciano Dujo, president of Asaja Castilla y León, attributed the losses to lower output, high costs and low selling prices. He described 2026 as the worst financial year for crop and livestock farmers, particularly cereal growers.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://dairynews.today/news/asaja_el_campo_castellanoleon_s_perdi_m_s_de_300_millones_de_euros_en_2026_4621653.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Spain",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-welsh-farm-plans-3-592-square-metres-",
+      "title": "Welsh farm plans 3,592 square metres of dairy buildings in shift from sheep",
+      "summary": "Aled and Hayden Jones are pursuing a dairy development at Dyers Hall Farm in Pool Quay, near Welshpool. Their proposal includes two barns, a milking parlour and storage facilities for silage and slurry, and remains at the pre-application stage.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://dairynews.today/news/welsh_farm_plans_3_592_square_metres_of_dairy_buildings_in_shift_from_sheep_4091894.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-eedy-doorman-fame-wins-record-third-n",
+      "title": "Eedy Doorman Fame wins record third National Dairy Show title for Irish-bred cow",
+      "summary": "Eedy Doorman Fame became the first Irish-bred cow to win the Supreme Champion award three times at the National Dairy Show, taking her third title in October 2026. Earlier in the summer, the cow from the Helen family's Eedy Holsteins herd became Ireland's highest-classified cow, achieving EX97 max.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://dairynews.today/news/eedy_doorman_fame_wins_record_third_national_dairy_show_title_for_irish_bred_cow_3352191.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Ireland",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-mark-collins-manages-420-spring-calvi",
+      "title": "Mark Collins manages 420 spring-calving cows on his Irish dairy farm",
+      "summary": "Mark Collins milks Jersey-cross cows through a 60-bale rotary parlour in County Tipperary, using practices adopted after working in New Zealand. Agriland followed his team through a working day during the spring calving season, when 70% of the herd had calved by its late-February visit.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://dairynews.today/news/mark_collins_manages_420_spring_calving_cows_on_his_irish_dairy_farm_8104896.html",
+      "sourceName": "DairyNews.today",
+      "function": "Engineering & Automation",
+      "region": "New Zealand",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-godrej-jersey-chief-calls-for-india-s",
+      "title": "Godrej Jersey chief calls for India's dairy industry to prioritise nutrition",
+      "summary": "Gaurav Pande, chief executive of Creamline Dairy Products Limited, called on December 25 for India's dairy industry to place greater emphasis on everyday nutrition rather than production growth alone. According to UNI, the head of the company behind Godrej Jersey highlighted the need to address nutritional deficiencies through affordable dairy foods.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://dairynews.today/news/godrej_jersey_chief_calls_for_india_s_dairy_industry_to_prioritise_nutrition_2176752.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-feed-only-21-of-surveyed-indian-women",
+      "title": "FEED: Only 21% of surveyed Indian women farmers have AgriStack registration",
+      "summary": "A survey of 2,570 women farmers across 11 Indian states found that 62% held agricultural land in their own names, but only 21% had registered independently with AgriStack. Published in the State of Marginal Farmers Report 2026, the findings also show that 99% had bank accounts, while 28% received agricultural subsidies directly into those accounts.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://dairynews.today/news/feed_only_21_of_surveyed_indian_women_farmers_have_agristack_registration_7377158.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-itogi-2026-s-dairynews-today-kogo-my-",
+      "title": "DairyNews.today names nominees in four categories for its 2026 year-end vote",
+      "summary": "The DairyNews.today editorial team has selected nominees in four categories: Person of the Year, Dairy Company of the Year, Event of the Year and Phenomenon of the Year. We explain why these people, companies and events made the list, and where readers can vote for them.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://dairynews.today/news/itogi-2026-s-dairynews-today-kogo-my-nominirovali-i-pochemu.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-companies-choosing-list-products-edairymarket",
+      "title": "Why more companies are choosing to list their products on eDairyMarket",
+      "summary": "The dairy marketplace features 276 products from 92 suppliers across 21 countries. Between 2024 and 2026, the site recorded more than 2.4 million page views.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://en.edairynews.com/companies-choosing-list-products-edairymarket/",
+      "sourceName": "eDairyNews",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-52578-3134-9765-2026-4-3-11",
+      "title": "A COMPARATIVE ASSESSMENT OF THE OPERATIONAL EFFECTIVENESS OF DAIRY FARMING IN THE SARATOV REGION AND NEIGHBORING REGIONS",
+      "summary": "In this article, the efficiency of the dairy cattle industry is viewed as the ability of the regional system to convert production resources into a sustainable milk output. The assessment combines four aspects of efficiency: cow productivity, its growth trend, the stability of gross output, and the share of the technologically organized sector. The Saratov Region has maintained a large scale of pr",
+      "date": "2026-12-25",
+      "sourceUrl": "https://doi.org/10.52578/3134-9765-2026-4-3-11",
+      "sourceName": "Journal of Economic Transformations",
+      "function": "Farm Management",
+      "region": "Global",
+      "institution": "Zhangir Khan West Kazakhstan Agrarian Technical University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-84066-ijarv3i82026340",
+      "title": "FACTORS INFLUENCING THE BEHAVIOURAL EXPRESSION OF ESTRUS IN CATTLE",
+      "summary": "Behavioural estrus in cattle is the outward expression of a preovulatory endocrine state and remains the main signal used to time insemination in herds without fixed-time breeding. Standing to be mounted is the definitive sign, while mounting, activity, restlessness, sniffing, chin resting, vocalization and vulvar discharge often carry most of the detectable information. Expression varies widely a",
+      "date": "2026-12-25",
+      "sourceUrl": "https://doi.org/10.84066/ijarv3i82026340",
+      "sourceName": "International Journal of Advanced Research",
+      "function": "Breeding & Genetics",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
     {
       "id": "rss-DairyNews-today-https-dairynews-today-news-swiggy-scales-up-ai-assistant-guru-fo",
       "title": "Swiggy scales up AI assistant Guru for restaurants: one in five partners uses it, orders up 11%",
@@ -157,7 +334,7 @@
       "date": "2026-12-25",
       "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/66",
       "sourceName": "MDPI Animals",
-      "function": "Animal Welfare",
+      "function": "Sustainability & Traceability",
       "region": "Brazil",
       "rdType": "Research Paper",
       "tags": [
@@ -179,6 +356,22 @@
       "tags": [
         "RSS",
         "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-macroom-buffalo-cheese-s-herd-grows-t",
+      "title": "Macroom Buffalo Cheese's herd grows to 700–800 animals across five sites",
+      "summary": "The Lynch family now farms 700–800 Italian water buffalo across five sites near Macroom in County Cork, processing all its milk into dairy products at its own factory. Its range has expanded from mozzarella to several other cheeses and flavoured yoghurts.",
+      "date": "2026-12-24",
+      "sourceUrl": "https://dairynews.today/news/macroom_buffalo_cheese_s_herd_grows_to_700_800_animals_across_five_sites_3683373.html",
+      "sourceName": "DairyNews.today",
+      "function": "Dairy Processing",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
         "auto-ingested"
       ]
     },
@@ -478,7 +671,7 @@
       "date": "2026-12-24",
       "sourceUrl": "https://doi.org/10.3389/fanim.2026.2041700",
       "sourceName": "Frontiers in Animal Science",
-      "function": "Farm Management",
+      "function": "Digital Platforms & Innovation",
       "region": "Belgium",
       "institution": "Research Institute of Organic Agriculture",
       "rdType": "Research Paper",
