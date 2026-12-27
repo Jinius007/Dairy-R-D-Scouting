@@ -1,11 +1,173 @@
 {
   "metadata": {
-    "lastRefreshed": "2026-12-26",
-    "nextRefresh": "2026-12-27",
-    "totalTracked": 20252,
+    "lastRefreshed": "2026-12-27",
+    "nextRefresh": "2026-12-28",
+    "totalTracked": 20267,
     "coverageStart": "2024-01-01"
   },
   "developments": [
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-la-justicia-argentina-rechaza-una-rec",
+      "title": "Argentine court rejects recusal request, allowing SanCor liquidation to proceed",
+      "summary": "The Rafaela Court of Appeal rejected Fidulac's request to remove the judge overseeing SanCor's bankruptcy. Marcelo Gelcich will remain in charge of the liquidation proceedings.",
+      "date": "2026-12-27",
+      "sourceUrl": "https://dairynews.today/news/la_justicia_argentina_rechaza_una_recusaci_n_y_mantiene_la_liquidaci_n_de_sancor_6027127.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-80",
+      "title": "Animals, Vol. 17, Pages 80: In Vitro Ruminal Fermentation, Methane Production, and Kinetic Modeling of Diets Containing Essential Oil-Enriched Extruded Urea Using Bovine Rumen Inoculum",
+      "summary": "We hypothesized that replacing conventional urea with NFeed, an extruded urea product enriched with garlic and cinnamon essential oils (430 mg/kg of cinnamaldehyde and 70 mg/kg of diallyl disulfide), could improve ruminal fermentation, increase digestibility, and reduce ammonia and methane production. To test this hypothesis, we evaluated three isoprotein diets differing in their non-protein nitro",
+      "date": "2026-12-27",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/80",
+      "sourceName": "MDPI Animals",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-79",
+      "title": "Animals, Vol. 17, Pages 79: Genome-Wide Identification and Expression Profiling of the Kr&uuml;ppel-like Factor Gene Family in Sheep (Ovis aries) and KLF4 as a Candidate Regulator of Ovine Adipogenesi",
+      "summary": "The Kr&amp;uuml;ppel-like factors (KLFs) are a family of C2H2 zinc-finger transcription factors that regulate cell proliferation, differentiation and metabolism, and KLF4 is a key early regulator of adipogenesis. Sheep (Ovis aries) adipose tissue determines carcass composition and meat quality, yet the KLF family has not been systematically characterised in this species. Here we provide the first ",
+      "date": "2026-12-27",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/79",
+      "sourceName": "MDPI Animals",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-icmsa-farmers-need-milk-prices-nearer",
+      "title": "ICMSA: farmers need milk prices nearer 50c/L as costs rise",
+      "summary": "Denis Drennan, president of the Irish Creamery Milk Suppliers' Association (ICMSA), said farmers need prices approaching 50 cents per litre to cover rising costs. He described 2026 as a difficult year financially, physically and mentally, with expensive inputs and severe weather.",
+      "date": "2026-12-26",
+      "sourceUrl": "https://dairynews.today/news/icmsa_farmers_need_milk_prices_nearer_50c_l_as_costs_rise_4873038.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-sensehub-dairy-and-myherd-integration",
+      "title": "SenseHub Dairy and myHERD integration reduces duplicate herd records, farmers say",
+      "summary": "MSD Animal Health and CRV linked their SenseHub Dairy and myHERD platforms in April, allowing calving, mating, pregnancy-testing and dry-off records to pass between them. Six months later, the companies and two farming customers say the connection has reduced repeated data entry and helped keep herd information current.",
+      "date": "2026-12-26",
+      "sourceUrl": "https://dairynews.today/news/sensehub_dairy_and_myherd_integration_reduces_duplicate_herd_records_farmers_say_3079353.html",
+      "sourceName": "DairyNews.today",
+      "function": "Animal Health",
+      "region": "Global",
+      "company": "CRV",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-nestl-adopted-brazil-s-mo-a-nickname-",
+      "title": "Nestlé adopted Brazil’s Moça nickname for its condensed milk in the 1930s",
+      "summary": "Nestlé officially renamed its Brazilian condensed-milk brand Moça in the 1930s, adopting a customer nickname in place of its English name. Brazilian shoppers had asked for the milk bearing the peasant woman pictured on the tin.",
+      "date": "2026-12-26",
+      "sourceUrl": "https://dairynews.today/news/nestl_adopted_brazil_s_mo_a_nickname_for_its_condensed_milk_in_the_1930s_9761919.html",
+      "sourceName": "DairyNews.today",
+      "function": "Marketing",
+      "region": "Brazil",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-penn-state-skimmed-and-whole-milk-out",
+      "title": "Penn State: skimmed and whole milk outperform water in relieving chilli burn",
+      "summary": "Whole and skimmed milk provided greater relief from capsaicin-induced mouth burn than water in a 2019 controlled study involving 72 volunteers. A separate Penn State experiment in 2023 examined milk proteins, finding that higher protein concentrations were associated with less burning.",
+      "date": "2026-12-26",
+      "sourceUrl": "https://dairynews.today/news/penn_state_skimmed_and_whole_milk_outperform_water_in_relieving_chilli_burn_9580211.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-kazakhstan-vydelil-zhivotnovodstvu-30",
+      "title": "Kazakhstan allocates 300 billion tenge in subsidized livestock loans for 2026",
+      "summary": "The funding supports a five-year plan to develop livestock farming and veterinary services. Kazakhstan’s beef exports reached 43,000 tonnes in the first ten months of 2026, up 34.4%; the country also secured recognition as a foot-and-mouth disease-free zone where vaccination is practised.",
+      "date": "2026-12-26",
+      "sourceUrl": "https://dairynews.today/news/kazakhstan_vydelil_zhivotnovodstvu_300_mlrd_tenge_lgotnykh_kreditov_v_2026_godu_7355620.html",
+      "sourceName": "DairyNews.today",
+      "function": "Animal Health",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1016-j-jcpa-2026-11-009",
+      "title": "Comparative analysis of keratin distribution in lactating and prelactating ruminant mammary tissue",
+      "summary": "To support analysis of the interactions between mammary epithelial cells and mastitis pathogens at the cellular and molecular level, ruminant mammary organoid cultures are being developed. This requires the characterization of antibody reagents that differentiate between the different types of epithelial cells within the ruminant mammary gland and associated mammary organoids. Keratins are a large",
+      "date": "2026-12-26",
+      "sourceUrl": "https://doi.org/10.1016/j.jcpa.2026.11.009",
+      "sourceName": "Journal of Comparative Pathology",
+      "function": "Animal Health",
+      "region": "UK",
+      "institution": "Moredun Research Institute",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1080-09712119-2026-2781585",
+      "title": "SNP-based analysis reveals genetic diversity and population structure of Alatau and Brown Swiss cattle and their crosses in Kazakhstan",
+      "summary": "The conservation of the genetic diversity of locally adapted cattle breeds is particularly important given the ongoing crossbreeding with international commercial breeds. The aim of this study was to compare genetic diversity, population structure, genetic differentiation, and admixture among four cattle populations from Kazakhstan using genome-wide single-nucleotide polymorphism (SNP) data. The a",
+      "date": "2026-12-26",
+      "sourceUrl": "https://doi.org/10.1080/09712119.2026.2781585",
+      "sourceName": "Journal of Applied Animal Research",
+      "function": "Breeding & Genetics",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
     {
       "id": "rss-DairyNews-today-https-dairynews-today-news-us-farm-bill-raises-dairy-nutrition-i",
       "title": "US Farm Bill raises dairy nutrition incentive authorisation from $20m to $50m",
@@ -19,6 +181,87 @@
       "tags": [
         "RSS",
         "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-iran-s-pegah-guilan-lifts-annual-sale",
+      "title": "Iran’s Pegah Guilan lifts annual sales 131% to IRR47.07 trillion",
+      "summary": "Iran’s Pegah Guilan recorded a 131% increase in annual sales. Revenue reached IRR47.07 trillion ($16.2m).",
+      "date": "2026-12-25",
+      "sourceUrl": "https://dairynews.today/news/iran_s_pegah_guilan_lifts_annual_sales_131_to_irr47_07_trillion_9773081.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-welsh-farming-event-to-present-dairy-",
+      "title": "Welsh farming event to present dairy shade trial on January 28, 2027",
+      "summary": "Farmers in Pembrokeshire will hear about a Welsh dairy family’s investigation into whether trees and hedges can reduce heat stress in cattle. The free event near Newport will also bring together specialists in livestock shelter and organisations offering advice on planting support.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://dairynews.today/news/welsh_farming_event_to_present_dairy_shade_trial_on_january_28_2027_3931496.html",
+      "sourceName": "DairyNews.today",
+      "function": "Animal Welfare",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1016-j-afres-2026-103009",
+      "title": "Milk hygiene knowledge, attitudes, and practices of smallholder dairy farmers in Indonesia’s largest milk hub: a cross-sectional mixed-methods study in Boyolali",
+      "summary": "The aim of this present study is to evaluate knowledge, attitude and practice (KAP) regarding safety and hygiene aspects of milk among smallholder dairy farmers in Indonesia, particularly through the application of good farming practices (GFP). The focus is on describing farm level hygiene and disease prevention practices and examining how they are associated with farmer age cohort and with socio ",
+      "date": "2026-12-25",
+      "sourceUrl": "https://doi.org/10.1016/j.afres.2026.103009",
+      "sourceName": "Applied Food Research",
+      "function": "Quality & Food Safety",
+      "region": "Indonesia",
+      "institution": "Universitas Sebelas Maret",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-52578-3134-8572-2026-4-128-138",
+      "title": "MILK PRODUCTIVITY AND NITROGEN METABOLISM INDICATORS IN COWS FED DIETS WITH DIFFERENT COMBINATIONS OF NDF AND OPTIGEN II",
+      "summary": "To compare milk productivity, feed intake, nutrient digestibility and nitrogen metabolism in dairy cows receiving diets with different combined levels of neutral detergent fibre (NDF) and protected urea (Optigen II), and to identify the feeding combination associated with the most favourable observed indicators. Methods. The study was conducted at Pobeda LLP in 2022–2023 using nine third-lactation",
+      "date": "2026-12-25",
+      "sourceUrl": "https://doi.org/10.52578/3134-8572-2026-4-128-138",
+      "sourceName": "Animal Husbandry and Aquaculture",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-52578-3134-8572-2026-4-195-205",
+      "title": "MILK PRODUCTIVITY AND HEMATOLOGICAL BLOOD PARAMETERS OF HOLSTEIN COWS",
+      "summary": "The article presents the results of a study on milk productivity, the physicochemical composition of milk, and hematological blood parameters of Holstein cows depending on the number of lactations. The research was conducted at the dairy complex of Sadchikovskoye LLP, located in the Kostanay District of Kostanay Region, Kazakhstan. The aim of the study was to provide a comparative assessment of th",
+      "date": "2026-12-25",
+      "sourceUrl": "https://doi.org/10.52578/3134-8572-2026-4-195-205",
+      "sourceName": "Animal Husbandry and Aquaculture",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
         "auto-ingested"
       ]
     },
