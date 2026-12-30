@@ -1,11 +1,1042 @@
 {
   "metadata": {
-    "lastRefreshed": "2026-12-29",
-    "nextRefresh": "2026-12-30",
-    "totalTracked": 20414,
+    "lastRefreshed": "2026-12-30",
+    "nextRefresh": "2026-12-31",
+    "totalTracked": 20479,
     "coverageStart": "2024-01-01"
   },
   "developments": [
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-uzbekistan-s-dil-bah-launches-first-l",
+      "title": "Uzbekistan’s Dil-Bah launches first locally produced lactose-free high-protein kefir under Dobroe brand",
+      "summary": "Dil-Bah Dairy Group has launched Dobroe High Protein Kefir, a lactose-free kefir with 24 g of protein and real fruit, now sold nationwide in Korzinka stores.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://dairynews.today/news/uzbekistan-s-dil-bah-launches-first-locally-produced-lactose-free-high-protein-kefir-under-dobroe-br.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-genex-and-trouw-nutrition-in-nigeria-",
+      "title": "GENEX and Trouw Nutrition in Nigeria: conception rates above 60%, AI programmes in Kwara and Ekiti",
+      "summary": "GENEX and Trouw Nutrition held a genetics and nutrition workshop in Lagos; URUS says its AI programmes in Nigeria achieve conception rates above 60%, with 500 cattle inseminated in Kwara State and 30 technicians trained in Ekiti.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://dairynews.today/news/genex-and-trouw-nutrition-in-nigeria-conception-rates-above-60-ai-programmes-in-kwara-and-ekiti.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Nigeria",
+      "company": "Trouw Nutrition",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-australian-and-new-zealand-dairy-lead",
+      "title": "Australian and New Zealand dairy leaders urge food ministers to intervene over FSANZ approval of Eden Brew yeast-derived beta-casein",
+      "summary": "Dairy leaders on both sides of the Tasman are calling on food ministers to step in after FSANZ approved a beta-casein protein made with genetically modified yeast without requiring a name that clearly distinguishes it from milk-derived casein.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://dairynews.today/news/australian-and-new-zealand-dairy-leaders-urge-food-ministers-to-intervene-over-fsanz-approval-of-ede.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Australia",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-eu-modelling-shows-australian-dairy-e",
+      "title": "EU modelling shows Australian dairy exports to Europe would rise just A$8.9m under proposed FTA as domestic dairy output falls A$102m",
+      "summary": "New European Commission modelling shows the proposed EU–Australia free trade agreement would lift Australian dairy exports to the EU by only A$8.9 million by 2036, while EU dairy exports to Australia would grow by almost A$180 million.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://dairynews.today/news/eu-modelling-shows-australian-dairy-exports-to-europe-would-rise-just-a-8-9m-under-proposed-fta-as-d.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Australia",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-ea-risk-us-milk-surplus-will-pressure",
+      "title": "EA Risk: US milk surplus will pressure cheese and butter prices in 2027",
+      "summary": "EA Risk expects expanding US milk supplies to outstrip domestic demand for cheese and butter in 2027. Its analysis identifies Mexico as a key export destination as more American dairy output heads overseas.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://dairynews.today/news/ea_risk_us_milk_surplus_will_pressure_cheese_and_butter_prices_in_2027_5498546.html",
+      "sourceName": "DairyNews.today",
+      "function": "Dairy Processing",
+      "region": "Mexico",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-china-s-chilled-pure-milk-sales-rise-",
+      "title": "China’s chilled pure-milk sales rise 30.7% as ambient sales fall over 15%",
+      "summary": "During China’s 2026 Double 11 shopping festival, sales of low-temperature pure milk rose by 30.7% year on year, while ambient pure-milk sales fell by more than 15%. Dairy companies are expanding fresh-milk and processed-ingredient businesses as raw-milk costs recover and profitability varies across producers.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://dairynews.today/news/china_s_chilled_pure_milk_sales_rise_30_7_as_ambient_sales_fall_over_15_6577556.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "China",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-argentina-podr-a-incorporar-200-robot",
+      "title": "Argentina could add 200 milking robots over the next two years",
+      "summary": "Supplier estimates gathered by Alconada, Argentina's national director of dairy, point to the installation of around 200 additional robotic milking units in the country over the next two years. The sector's agenda also includes an initiative to secure loans with dairy cattle and financing facilities linked to the value of production.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://dairynews.today/news/argentina_podr_a_incorporar_200_robots_de_orde_e_en_los_pr_ximos_dos_a_os_6500176.html",
+      "sourceName": "DairyNews.today",
+      "function": "Robotics & AI",
+      "region": "Argentina",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-us-butterfat-prices-fall-35-as-replac",
+      "title": "US butterfat prices fall 35% as replacement heifers rise to $3,160",
+      "summary": "US dairy margins tightened in 2026 as butterfat prices fell 35% and replacement heifers became more expensive, averaging $3,160 in October. Higher diesel costs, livestock disease and tariff disputes also marked the year.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://dairynews.today/news/us_butterfat_prices_fall_35_as_replacement_heifers_rise_to_3_160_5887840.html",
+      "sourceName": "DairyNews.today",
+      "function": "Animal Health",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-tdnt-inzhiniring-v-2026-godu-uderzhal",
+      "title": "TDNT Engineering maintains RUB 1.95bn revenue, targets over RUB 2bn in 2027",
+      "summary": "Artyom Berezutsky discussed TDNT Engineering’s annual results, Russia’s dairy market leaders and the protein trend at the DairyNews.today Discussion Club.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://dairynews.today/news/tdnt-inzhiniring-v-2026-godu-uderzhala-vyruchku-po-proektam-na-urovne-okolo-1-95-mlrd-rubley-i-rassch.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-minselkhoz-rf-predlozhil-prodlevat-lg",
+      "title": "Russia’s Agriculture Ministry proposes extending subsidized farm loans by up to three years",
+      "summary": "Russia’s Agriculture Ministry has drafted a government resolution on restructuring subsidized loans for agricultural producers. The proposals include deferring principal and interest payments scheduled for 2026–2029.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://dairynews.today/news/minselkhoz_rf_predlozhil_prodlevat_lgotnye_kredity_agrariyam_na_srok_do_tryekh_let_2303731.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-rising-u-s-milk-supply-puts-pressure-on-2027-",
+      "title": "Rising U.S. Milk Supply Puts Pressure on 2027 Cheese and Butter Prices",
+      "summary": "EA Risk warns surging U.S. milk supply from a 9.745M-cow herd is colliding with sluggish domestic cheese and butter demand ahead of 2027.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://en.edairynews.com/rising-u-s-milk-supply-puts-pressure-on-2027-cheese-and-butter-prices/",
+      "sourceName": "eDairyNews",
+      "function": "Dairy Processing",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-2026-dairy-butterfat-drop-6-53-diesel-and-can",
+      "title": "2026 Dairy Butterfat Drop, $6.53 Diesel and Canada Shift Hit Margins",
+      "summary": "A 35% drop in dairy butterfat, $6.53 diesel, $3,160 replacements, U.S.–Canada tariffs, and Canada's P5 protein shift defined North American dairy in 2026.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://en.edairynews.com/2026-dairy-butterfat-drop-6-53-diesel-and-canada-shift-hit-margins/",
+      "sourceName": "eDairyNews",
+      "function": "Nutrition & Feeding",
+      "region": "Canada",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-garelick-farms-owners-sue-east-greenbush-to-k",
+      "title": "Garelick Farms Owners Sue East Greenbush to Keep NY Dairy Plant Open",
+      "summary": "Garelick Farms owners sue East Greenbush in New York state court to protect their sewer permit, 200 plant jobs, and milk intake from 155 regional dairy farms.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://en.edairynews.com/garelick-farms-owners-sue-east-greenbush-to-keep-ny-dairy-plant-open/",
+      "sourceName": "eDairyNews",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-uk-dairy-herd-shrinks-to-decade-low-risking-1",
+      "title": "UK Dairy Herd Shrinks to Decade Low, Risking 1.2B-Litre Supply Drop",
+      "summary": "The Great Britain UK dairy herd shrinks to 1.57M cows as replacement heifer deficits and negative farm margins threaten a 1.2B-litre output drop by 2029.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://en.edairynews.com/uk-dairy-herd-shrinks-to-decade-low-risking-1-2b-litre-supply-drop/",
+      "sourceName": "eDairyNews",
+      "function": "Farm Management",
+      "region": "UK",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-usda-extends-organic-aid-deadline-to-2027-alo",
+      "title": "USDA Extends Organic Aid Deadline to 2027 Alongside Dairy Cost Survey",
+      "summary": "USDA extends OCCSP organic certification reimbursements to March 31, 2027, and opens public comments on mandatory dairy plant cost and yield surveys.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://en.edairynews.com/usda-extends-organic-aid-deadline-to-2027-alongside-dairy-cost-survey/",
+      "sourceName": "eDairyNews",
+      "function": "Breeding & Genetics",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-nighttime-heat-cuts-u-s-dairy-yields-2-5-and-",
+      "title": "Nighttime Heat Cuts U.S. Dairy Yields 2.5% and Costs $871M Yearly",
+      "summary": "Analysis of 155 million U.S. test-day records in Nature Food reveals nighttime heat slashes cow yields 2.5% and costs $871 million annually.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://en.edairynews.com/nighttime-heat-cuts-u-s-dairy-yields-2-5-and-costs-871m-yearly/",
+      "sourceName": "eDairyNews",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-irish-dairy-herds-missing-genetic-targets-lea",
+      "title": "Irish Dairy Herds Missing Genetic Targets Leave €131 per Cow Behind",
+      "summary": "Irish dairy farms underperforming ICBF fat and protein genetic potential sacrifice €131 per cow—or €13,110 per 100 cows—in annual milk revenue.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://en.edairynews.com/irish-dairy-herds-missing-genetic-targets-leave-e131-per-cow-behind/",
+      "sourceName": "eDairyNews",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-russia-orders-tighter-lab-checks-on-nine-bela",
+      "title": "Russia Orders Tighter Lab Checks on Nine Belarusian Dairy Plants",
+      "summary": "Rosselkhoznadzor places nine Belarusian dairy exporters under enhanced EAEU laboratory monitoring after finding drug residues, yeast, and coliforms.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://en.edairynews.com/russia-orders-tighter-lab-checks-on-nine-belarusian-dairy-plants/",
+      "sourceName": "eDairyNews",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-penn-state-study-puts-cattle-fibre-digestion-",
+      "title": "Penn State Study Puts Cattle Fibre Digestion Heritability at 10% to 15%",
+      "summary": "Penn State University researchers estimate cattle fibre digestion heritability at 10% to 15%, highlighting feed-efficiency opportunities and methane-breeding trade-offs.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://en.edairynews.com/penn-state-study-puts-cattle-fibre-digestion-heritability-at-10-to-15/",
+      "sourceName": "eDairyNews",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-eDairyNews-https-en-edairynews-com-greek-yoghurt-exports-to-britain-surge-67-1-a",
+      "title": "Greek Yoghurt Exports to Britain Surge 67.1% Amid €480M Investment",
+      "summary": "Greek yoghurt becomes Greece's number-one export to Britain after surging 67.1% in 2026, backed by over €480 million in Greek dairy plant CapEx.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://en.edairynews.com/greek-yoghurt-exports-to-britain-surge-67-1-amid-e480m-investment/",
+      "sourceName": "eDairyNews",
+      "function": "Farm Management",
+      "region": "Greece",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "eDairyNews",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-the-timing-of-when-a-dollar-arrives-chang",
+      "title": "The timing of when a dollar arrives changes what it’s worth",
+      "summary": "Timing matters on a dairy. We use timing for breeding, dry-off, and harvest, because being late can be costly. Timing matters just as much with money, and age at first calving is one of the [Read More ...]",
+      "date": "2026-12-30",
+      "sourceUrl": "https://dairybusiness.com/the-timing-of-when-a-dollar-arrives-changes-what-its-worth/",
+      "sourceName": "Dairy Business",
+      "function": "Breeding & Genetics",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-118",
+      "title": "Animals, Vol. 17, Pages 118: Facial, Behavioral and Thermographic Indicators Associated with Udder Health in Dairy Cows Milked in a Rotary Parlor: A Pilot Study",
+      "summary": "Facial expression, behavioral responses, and surface temperature are increasingly investigated as non-invasive indicators of udder health in dairy cows. This pilot study evaluated their association with udder health status in 49 dairy cows. Cows were classified as having unhealthy udders based on intramammary infection and/or somatic cell counts above 200,000 cells/mL and/or differential somatic c",
+      "date": "2026-12-30",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/118",
+      "sourceName": "MDPI Animals",
+      "function": "Animal Health",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-108",
+      "title": "Animals, Vol. 17, Pages 108: Effects of Dietary Protein Levels on Growth Performance, Blood Biochemistry, Ruminal Fermentation and Rumen Microorganisms of Belgian Blue &times; Simmental Crossbred Calv",
+      "summary": "Dietary protein is critical for ruminant development, yet the appropriate crude protein (CP) concentration for Belgian Blue &amp;times; Simmental crossbred calves remains to be determined. This trial evaluated three dietary CP levels: low-protein (LP, 14.00%), moderate-protein (MP, 15.50%), and high-protein (HP, 17.00%). Twenty-four male calves at 6 months of age (initial BW: 173.79 &amp;plusmn; 0",
+      "date": "2026-12-30",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/108",
+      "sourceName": "MDPI Animals",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "company": "Genus",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-106",
+      "title": "Animals, Vol. 17, Pages 106: Culling Dynamics and Risk Factors in Peri-Urban and Rural Dairy Herds of Kabul, Afghanistan: A Retrospective Study of Causes, Seasonality, and Management Implications",
+      "summary": "This retrospective study examined culling causes and risk factors in dairy cows from 51 smallholder farms (&amp;asymp;32 peri-urban in eastern Kabul districts; &amp;asymp;19 rural/village-based in western Kabul) in Kabul Province, Afghanistan (2020&amp;ndash;2025; n = 800 culled cows). Infertility (15.8%) and senescence/old age (15.3%) were the predominant causes of removal, followed by voluntary ",
+      "date": "2026-12-30",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/106",
+      "sourceName": "MDPI Animals",
+      "function": "Animal Health",
+      "region": "South Africa",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-59463-rjvs-2025-4-11",
+      "title": "Biochemical predictors of udder health: linking milk composition to somatic cell distribution",
+      "summary": "Somatic cell count (SCC) and differential somatic cell count (DSCC) are widely recognized as reliable indicators of udder health and inflammation in dairy cows. Recent advances in statistical modeling and biochemical analysis have enabled more refined predictions of these indicators using milk composition traits. The objective of this study was to investigate the associations between key milk bioc",
+      "date": "2026-12-30",
+      "sourceUrl": "https://doi.org/10.59463/rjvs.2025.4.11",
+      "sourceName": "Romanian Journal of Veterinary Sciences",
+      "function": "Animal Health",
+      "region": "Romania",
+      "institution": "University of Life Sciences \"King Mihai I\" from Timisoara",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-W7254856124",
+      "title": "Potensi Nanopartikel Perak (AgNPs) terhadap Klebsiella sp. dari Susu Sapi Perah Mastitis",
+      "summary": "Latar Belakang: Mastitis merupakan peradangan kelenjar mammae yang dapat menurunkan produksi dan kualitas susu sapi perah. Penggunaan antibiotik dalam penanganan mastitis menghadapi tantangan berupa resistensi bakteri, sehingga diperlukan alternatif agen antibakteri seperti Silver Nanoparticles (AgNPs). Tujuan: Penelitian ini bertujuan mengetahui potensi aktivitas antibakteri AgNPs terhadap isolat",
+      "date": "2026-12-30",
+      "sourceUrl": "https://openalex.org/W7254856124",
+      "sourceName": "Seminar Nasional KUSUMA",
+      "function": "Animal Health",
+      "region": "Indonesia",
+      "institution": "Universitas Wijaya Kusuma Surabaya",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-W7254856497",
+      "title": "Aktivitas Antibakteri Silver Nanoparticles (AgNPs) terhadap Isolat Escherichia coli dari Susu Sapi Perah Mastitis",
+      "summary": "Latar belakang: Mastitis merupakan peradangan pada kelenjar susu sapi perah yang dapat disebabkan oleh infeksi bakteri, salah satunya Escherichia coli. Silver Nanoparticles (AgNPs) berpotensi dikembangkan sebagai agen antibakteri untuk menghambat pertumbuhan dan membunuh bakteri tersebut. Tujuan: Penelitian ini bertujuan mengetahui aktivitas antibakteri AgNPs terhadap isolat Escherichia coli yang ",
+      "date": "2026-12-30",
+      "sourceUrl": "https://openalex.org/W7254856497",
+      "sourceName": "Seminar Nasional KUSUMA",
+      "function": "Animal Health",
+      "region": "Indonesia",
+      "institution": "Universitas Wijaya Kusuma Surabaya",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-tentor-explotaciones-mejor-gestionada",
+      "title": "Tentor: Better-managed farms recorded 16.9% lower somatic cell counts and 34.9% fewer bacteria",
+      "summary": "An analysis of 14 dairy farms in Córdoba, Argentina, linked personnel management to milk quality indicators between 2017 and 2025. Farms with the highest scores had lower counts and more consistent quality throughout the year.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/tentor_explotaciones_mejor_gestionadas_registraron_16_9_menos_c_lulas_som_ticas_y_34_9_menos_bacteri_6155848.html",
+      "sourceName": "DairyNews.today",
+      "function": "Animal Health",
+      "region": "Argentina",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-uruguay-redujo-un-4-los-env-os-de-vac",
+      "title": "Uruguay’s dairy cow slaughter shipments fell 4% in January–November 2026",
+      "summary": "Uruguayan dairy farms sent 54,906 cows aged at least three years to slaughter between January and November 2026, down 4% from a year earlier. The total was the lowest since 2023.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/uruguay_redujo_un_4_los_env_os_de_vacas_lecheras_a_faena_hasta_noviembre_4153614.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Uruguay",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-nature-food-study-heat-cuts-us-dairy-",
+      "title": "Nature Food study: heat cuts US dairy cows’ milk yields by 2.5%",
+      "summary": "A study published in Nature Food identified night-time heat as the leading climatic trigger of reduced milk production in American dairy herds. It estimated that heat and cold stress together cost the sector $871 million annually, equivalent to 2.3% of national milk revenues.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/nature_food_study_heat_cuts_us_dairy_cows_milk_yields_by_2_5_8582388.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-niderlandy-planiruyut-s-2030-goda-obl",
+      "title": "Netherlands plans tax on foods with over 13% added sugar from 2030",
+      "summary": "The Dutch government has unveiled a two-stage reform of taxes on sugary foods and drinks, Just Food reports. From January 2027, the authorities intend to restrict exemptions for certain dairy and soy drinks, followed three years later by tax rates based on sugar content.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/niderlandy_planiruyut_s_2030_goda_oblagat_nalogom_produkty_s_bolee_chem_13_dobavlennogo_sakhara_3526969.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Netherlands",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-rosselkhoznadzor-poprosil-usilit-kont",
+      "title": "Russia requests tighter testing of products from nine Belarusian dairy enterprises",
+      "summary": "Russia’s Federal Service for Veterinary and Phytosanitary Surveillance (Rosselkhoznadzor) has sent a letter to its regional offices and the Federal Customs Service of Russia requesting increased laboratory testing of products from nine Belarusian dairy enterprises. Antiparasitic drugs and microbiological violations were detected in their dairy products.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/rosselkhoznadzor_poprosil_usilit_kontrol_produktsii_devyati_molochnykh_predpriyatiy_belarusi_6109512.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-upa-spain-s-milk-supplying-farm-numbe",
+      "title": "UPA: Spain’s milk-supplying farm numbers fall 50.2% over a decade",
+      "summary": "Spain had 8,365 farms delivering milk at the start of 2027, compared with approximately 16,800 ten years earlier, according to a review by Unión de Pequeños Agricultores y Ganaderos (UPA). Larger surviving businesses have increased their herds and output per farm as the supplier base has contracted.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/upa_spain_s_milk_supplying_farm_numbers_fall_50_2_over_a_decade_5732430.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Spain",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-garelick-farms-owners-sue-new-york-to",
+      "title": "Garelick Farms owners sue New York town to retain sewer discharge permit",
+      "summary": "The owners of the Garelick Farms processing plant have sued East Greenbush, New York, seeking to prevent the town from revoking its sewer discharge permit. The dispute follows more than $100,000 in state environmental fines paid by the town over treatment-plant overloads attributed to the dairy.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/garelick_farms_owners_sue_new_york_town_to_retain_sewer_discharge_permit_8773209.html",
+      "sourceName": "DairyNews.today",
+      "function": "Sustainability & Traceability",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-gran-breta-a-reduce-un-2-2-su-caba-a-",
+      "title": "Great Britain's dairy herd shrinks 2.2% to 1.57 million cows",
+      "summary": "Great Britain's dairy herd fell in July 2026 to its lowest level in at least a decade, according to figures compiled by Farmers Weekly and consultancy The Andersons Centre. Cow numbers declined by 2.2% year on year to 1.57 million.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/gran_breta_a_reduce_un_2_2_su_caba_a_lechera_hasta_1_57_millones_de_vacas_2877281.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-milk-output-in-mexico-s-sinaloa-rose-",
+      "title": "Milk output in Mexico’s Sinaloa rose 40.1% in 2025",
+      "summary": "Cow’s-milk production in Sinaloa reached 139.8 million litres in 2025, up 40.1% from the previous year, according to CEIEG reports based on SIAP data. Mexico’s national output totalled 13,825 million litres that year.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/milk_output_in_mexico_s_sinaloa_rose_40_1_in_2025_2339565.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Mexico",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-dairy-australia-nsw-dairy-operating-p",
+      "title": "Dairy Australia: NSW dairy operating profits fall despite 4% rise in milk prices",
+      "summary": "Higher farmgate milk prices failed to offset rising production expenses across 34 farms tracked by Dairy Australia’s NSW Dairy Farm Monitor Project. Inflation-adjusted earnings before interest and tax fell, although 31 participating farms retained positive operating earnings.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/dairy_australia_nsw_dairy_operating_profits_fall_despite_4_rise_in_milk_prices_2277459.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Australia",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-nddb-white-revolution-2-0-targets-75-",
+      "title": "NDDB: White Revolution 2.0 targets 75,000 new dairy cooperatives, upgrades for 46,000",
+      "summary": "NDDB chairman Meenesh Shah reaffirmed the board’s commitment to White Revolution 2.0, citing plans to create 75,000 dairy cooperative societies and strengthen 46,000 existing ones. He also highlighted dung-based biogas and compressed biogas initiatives intended to diversify farmers’ earnings.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/nddb_white_revolution_2_0_targets_75_000_new_dairy_cooperatives_upgrades_for_46_000_7065162.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "company": "NDDB",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-indian-state-orders-six-month-fodder-",
+      "title": "Indian state orders six-month fodder plan to prevent dairy feed shortages",
+      "summary": "Andhra Pradesh Chief Minister N. Chandrababu Naidu instructed state departments on December 28, 2026, to draw up a six-month fodder plan. The initiative is intended to maintain feed availability and protect dairy farmers from shortages.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/indian_state_orders_six_month_fodder_plan_to_prevent_dairy_feed_shortages_1381016.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-v-novgorodskoy-oblasti-za-11-mesyatse",
+      "title": "Russia’s Novgorod Region produced 52,200 tonnes of milk in 11 months",
+      "summary": "Farms of all types in Novgorod Region produced 52,200 tonnes of milk between January and November 2026. The Svetich news agency reported the figures, citing the regional Ministry of Agriculture.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/v_novgorodskoy_oblasti_za_11_mesyatsev_proizveli_52_2_tys_tonn_moloka_9299072.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-milk-order-reaches-658-as-extras-expa",
+      "title": "Milk order reaches ₹658 as extras expand an Indian shopper’s basket",
+      "summary": "An order intended for milk, mustard oil and one chocolate reached ₹658 after additional products were selected, according to journalist Jasmine Anand’s account in India Today. In a month-long switch to neighbourhood grocery shops, she reported saving ₹264 on handling and delivery fees over four weeks and reducing unplanned purchases.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/milk_order_reaches_658_as_extras_expand_an_indian_shopper_s_basket_5070531.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "India",
+      "company": "Anand",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-conseleite-mg-projects-0-3-decline-in",
+      "title": "Conseleite MG projects 0.3% decline in Brazilian milk reference value for January payments",
+      "summary": "Conseleite MG’s latest projection points to a 0.3% reduction in the milk reference value for January 2027 payments in Minas Gerais, Brazil. The projected decline is smaller than the one indicated a month earlier.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/conseleite_mg_projects_0_3_decline_in_brazilian_milk_reference_value_for_january_payments_1863280.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Brazil",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-milk-reference-price-in-brazil-s-rio-",
+      "title": "Milk reference price in Brazil’s Rio Grande do Sul fell 2.09% in November",
+      "summary": "The December 2026 milk reference-price projection for Rio Grande do Sul stood at R$2.2815 per litre, based on the month's first 20 days. It exceeded November's preliminary estimate but remained below that month's final figure.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/milk_reference_price_in_brazil_s_rio_grande_do_sul_fell_2_09_in_november_9283416.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Brazil",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-india-considers-120-billion-for-micro",
+      "title": "India considers ₹120 billion for micro food processing over five years",
+      "summary": "India is weighing a five-year allocation of ₹120 billion for its micro food-processing programme under Union Budget 2027, about 20% more than its original funding. ETAgriculture reported the proposal, citing people familiar with the discussions.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/india_considers_120_billion_for_micro_food_processing_over_five_years_9438157.html",
+      "sourceName": "DairyNews.today",
+      "function": "Dairy Processing",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-india-s-milk-prices-rise-4-8-per-litr",
+      "title": "India’s milk prices rise ₹4–₹8 per litre as production growth slows",
+      "summary": "Organised dairy companies in India raised retail prices for selected milk variants by a cumulative ₹4–₹8 per litre during FY2026–27, according to CareEdge Ratings. National milk output increased by 2.40% in 2025–26, while higher feed costs and tighter procurement conditions reduced the price relief traditionally associated with winter production.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/india_s_milk_prices_rise_4_8_per_litre_as_production_growth_slows_8060264.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-india-s-ethanol-tender-earmarks-13-64",
+      "title": "India’s ethanol tender earmarks 13.64m tonnes of maize, raising dairy feed-cost concerns",
+      "summary": "India’s 2026–27 ethanol tender involves roughly a quarter of the country’s maize production, putting distilleries in competition with livestock-feed buyers. Dilip S Patil, regional director for western India at the Indian Federation of Green Energy, warned Reserve Bank of India policymakers that increasing maize use for fuel could raise feed costs and put further pressure on milk prices.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/india_s_ethanol_tender_earmarks_13_64m_tonnes_of_maize_raising_dairy_feed_cost_concerns_7888822.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-indian-minister-orders-outlet-audits-",
+      "title": "Indian minister orders outlet audits over counterfeit Nandini milk packets",
+      "summary": "Karnataka Co-operation Minister Laxman Savadi has ordered strict retail audits following reports of chemically adulterated milk sold in counterfeit Nandini packaging. He said several people associated with the adulteration network had already been arrested.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/indian_minister_orders_outlet_audits_over_counterfeit_nandini_milk_packets_8239939.html",
+      "sourceName": "DairyNews.today",
+      "function": "Quality & Food Safety",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-ganesh-hingmire-india-s-proposed-gi-o",
+      "title": "Ganesh Hingmire: India’s proposed GI opening could disadvantage domestic producers without reciprocal access",
+      "summary": "Intellectual-property specialist Ganesh Hingmire warned that admitting foreign geographical indications to India’s registry could disadvantage local producers unless accompanied by reciprocal access overseas. His comments, carried by PTI and cited by The Week, concern proposed changes to India’s GI framework.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/ganesh_hingmire_india_s_proposed_gi_opening_could_disadvantage_domestic_producers_without_reciprocal_2026261.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-saudi-gas-to-feed-protein-project-tar",
+      "title": "Saudi gas-to-feed protein project targets commercial production in first half of 2028",
+      "summary": "A project in Jubail, Saudi Arabia, is scheduled to begin commercial production of animal-feed protein from natural gas in the first half of 2028, following pilot production. Manufacturer specifications put the product’s protein content at up to 70%.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/saudi_gas_to_feed_protein_project_targets_commercial_production_in_first_half_of_2028_7521375.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Saudi Arabia",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-el-gobierno-colombiano-pide-investiga",
+      "title": "Colombia calls for investigation into Coolechera's deterioration following state intervention",
+      "summary": "The Ministry of Agriculture and Rural Development questioned the management of the state intervention in Coolechera during Gustavo Petro's administration and called for an investigation into the cooperative's deterioration. The case comes amid Colombian producers' concerns over purchases of milk powder from the United States.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/el_gobierno_colombiano_pide_investigar_el_deterioro_de_coolechera_tras_la_intervenci_n_estatal_2830176.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-las-exportaciones-griegas-de-yogur-al",
+      "title": "Greek yoghurt exports to the UK rise 67.1% in value",
+      "summary": "Yoghurt became Greece's leading export to the United Kingdom after the value of shipments rose by 67.1% during the first eight months of 2026. Official trade figures published by Greek City Times place the product ahead of all other Greek goods exported to the British market.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/las_exportaciones_griegas_de_yogur_al_reino_unido_aumentan_un_67_1_en_valor_4792561.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "UK",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-myanmar-builds-animal-feed-factory-wi",
+      "title": "Myanmar builds animal-feed factory with planned capacity of 60 tonnes per hour",
+      "summary": "A new feed plant is under construction at Shwe Pyi Agriculture and Livestock Zone in Yangon Region, with planned output of 60 tonnes an hour. The project accompanies investments in livestock breeding, automated farm facilities and hybrid-maize seed production.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/myanmar_builds_animal_feed_factory_with_planned_capacity_of_60_tonnes_per_hour_1134108.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-brinkworth-dairy-to-showcase-award-wi",
+      "title": "Brinkworth Dairy to showcase award-winning cheeses at Parliament on January 13",
+      "summary": "Brinkworth Dairy will present its cheeses and other dairy products at Britain's Houses of Parliament on January 13, 2027. The family-owned Wiltshire business has been invited to join Taste of the South Cotswolds, where its selection will include Royal Bassett Blue.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/brinkworth_dairy_to_showcase_award_winning_cheeses_at_parliament_on_january_13_9733890.html",
+      "sourceName": "DairyNews.today",
+      "function": "Dairy Processing",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-investitsii-v-selskoe-khozyaystvo-vos",
+      "title": "Agricultural investment in East Kazakhstan doubles to over 50 billion tenge",
+      "summary": "Investment in agriculture in East Kazakhstan Region exceeded 50 billion tenge in 2026, double the previous level, according to the Regional Communications Service. An Aitas Agro Astyk grain storage facility and a dairy farm designed for 600 head of cattle were built in Ulken Naryn District.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/investitsii_v_selskoe_khozyaystvo_vostochnogo_kazakhstana_udvoilis_prevysiv_50_mlrd_tenge_6245770.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-feedworks-usas-john-clark-reaches-100-gal",
+      "title": "Feedworks USA’s John Clark reaches 100-gallon milk donation milestone in 2026",
+      "summary": "Donation efforts support local families, promote the nutritional benefits of whole milk and celebrate the dairy industry John Clark, Feedworks USA Eastern Region Technical Sales Manager, recently marked a significant year-end milestone, having donated 100 [Read More ...]",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairybusiness.com/feedworks-usas-john-clark-reaches-100-gallon-milk-donation-milestone-in-2026/",
+      "sourceName": "Dairy Business",
+      "function": "Nutrition & Feeding",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-helping-food-companies-see-dairys-growth-",
+      "title": "Helping Food Companies See Dairy’s Growth Potential",
+      "summary": "When I talk with farmers and importers about my work at Dairy Management Inc. (DMI), I want them to understand that we’re doing more than getting products in front of consumers. We’re working with companies [Read More ...]",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairybusiness.com/helping-food-companies-see-dairys-growth-potential/",
+      "sourceName": "Dairy Business",
+      "function": "Marketing",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-usda-estimated-improper-payments-of-77-mi",
+      "title": "USDA estimated improper payments of $77 million for Livestock Forage Disaster Program",
+      "summary": "What the GAO Found USDA Needs to Better Address Risks in Livestock and Crop Programs. The Office of Management and Budget designated the U.S. Department of Agriculture’s (USDA) Livestock Forage Disaster Program (LFP) and federal [Read More ...]",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairybusiness.com/usda-estimated-improper-payments-of-77-million-for-livestock-forage-disaster-program/",
+      "sourceName": "Dairy Business",
+      "function": "Nutrition & Feeding",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-john-ellsworth-asks-are-you-prepared-",
+      "title": "John Ellsworth asks, “Are You Prepared?”",
+      "summary": "Recent changes in the dairy markets have made it more challenging to prosper. Milk prices are softer, feed prices are climbing, fuel is out of sight for all of us, and, generally speaking, inflation has [Read More ...]",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairybusiness.com/john-ellsworth-asks-are-you-prepared/",
+      "sourceName": "Dairy Business",
+      "function": "Nutrition & Feeding",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-2026-in-review-the-dairybusiness-news-top",
+      "title": "2026 in Review: The DairyBusiness News Top Stories That Shaped the Year’s Dairy Industry.",
+      "summary": "From record milk production and declining margins to renewed animal-health threats and expanding dairy markets, these 10 issues helped define the dairy industry in 2026. Below are the top 10 areas of focus and concern [Read More ...]",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairybusiness.com/2026-in-review-the-dairybusiness-news-top-stories-that-shaped-the-years-dairy-industry/",
+      "sourceName": "Dairy Business",
+      "function": "Animal Health",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-dont-let-reproductive-disease-undermine-y",
+      "title": "Don’t Let Reproductive Disease Undermine Your Breeding Program",
+      "summary": "Pre-breeding vaccination can help protect reproductive performance and the next generation of your dairy herd. On any dairy, reproductive management requires considerable time and resources. Every successful pregnancy represents an investment in the farm’s future. [Read More ...]",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairybusiness.com/dont-let-reproductive-disease-undermine-your-breeding-program/",
+      "sourceName": "Dairy Business",
+      "function": "Animal Health",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-Dairy-Business-https-dairybusiness-com-dairy-farm-profitability-the-biggest-conc",
+      "title": "Dairy Farm Profitability: The Biggest Concern Facing Producers in 2027",
+      "summary": "2027 Dairy Industry Outlook Lower milk prices, rising operating expenses and expanding production could make financial stability the dairy industry’s greatest challenge in the coming year. As America’s dairy farmers enter 2027, one concern stands [Read More ...]",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairybusiness.com/dairy-farm-profitability-the-biggest-concern-facing-producers-in-2027/",
+      "sourceName": "Dairy Business",
+      "function": "Farm Management",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "Dairy Business",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-95",
+      "title": "Animals, Vol. 17, Pages 95: Inclusion-Dependent Trade-Offs Between Methane Concentration and Substrate Digestibility with Unprotected, Calcium Soap-Protected, and Encapsulated Black Soldier Fly Larval",
+      "summary": "Lipid formulation may influence the effects of black soldier fly larval oil (BSFLO) on ruminal fermentation and substrate digestibility. This study compared three BSFLO formulations (unprotected, calcium soap-protected, and encapsulated) at product inclusion levels of 1%, 3%, 6%, and 9% of concentrate dry matter (DM) in a 3 &amp;times; 4 factorial arrangement. A concentrate containing 3% palm kern",
+      "date": "2026-12-29",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/95",
+      "sourceName": "MDPI Animals",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-91",
+      "title": "Animals, Vol. 17, Pages 91: Hippo Yawning: A Descriptive Report on Hippopotamus amphibius",
+      "summary": "Yawning is a behavior reported in many species of mammals. When a pod of hippos is observed in the evening, one usually sees many hippos yawn with their jaws wide open. Despite yawning being a very evident behavior in hippos, we know of no major studies focused on the function of this behavior aside from being an aspect of threatening encounters between adult males. This study focused on yawning i",
+      "date": "2026-12-29",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/91",
+      "sourceName": "MDPI Animals",
+      "function": "Nutrition & Feeding",
+      "region": "South Africa",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-penn-state-research-puts-heritability",
+      "title": "Penn State research puts heritability of cattle fibre digestion at 10% to 15%",
+      "summary": "A project supported by Holstein Association USA estimated the heritability of neutral detergent fibre digestion in dairy cattle at 10% to 15%. Better fibre digestion was associated with higher milk-fat concentration but lower milk yield.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/penn_state_research_puts_heritability_of_cattle_fibre_digestion_at_10_to_15_2883447.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
     {
       "id": "rss-DairyNews-today-https-dairynews-today-news-greece-s-biosmart-more-than-doubles-r",
       "title": "Greece’s BIOSMART more than doubles revenue in 2026 with rumen microbiome feed technology, plans Italy entry in 2027",
@@ -327,29 +1358,13 @@
       ]
     },
     {
-      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-95",
-      "title": "Animals, Vol. 17, Pages 95: Inclusion-Dependent Trade-Offs Between Methane Concentration and Substrate Digestibility with Unprotected, Calcium Soap-Protected, and Encapsulated Black Soldier Fly Larval",
-      "summary": "Lipid formulation may influence the effects of black soldier fly larval oil (BSFLO) on ruminal fermentation and substrate digestibility. This study compared three BSFLO formulations (unprotected, calcium soap-protected, and encapsulated) at product inclusion levels of 1%, 3%, 6%, and 9% of concentrate dry matter (DM) in a 3 &amp;times; 4 factorial arrangement. A concentrate containing 3% palm kern",
-      "date": "2026-12-29",
-      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/95",
-      "sourceName": "MDPI Animals",
-      "function": "Nutrition & Feeding",
-      "region": "Global",
-      "rdType": "Research Paper",
-      "tags": [
-        "RSS",
-        "MDPI Animals",
-        "auto-ingested"
-      ]
-    },
-    {
       "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-93",
       "title": "Animals, Vol. 17, Pages 93: Systematic Literature Review and Multi-Omics Integration on Fat Deposition in Livestock",
       "summary": "Fat deposition is a fundamental physiological process with agricultural, economic and nutritional implications for both humans and livestock, and it influences meat quality, flavour, juiciness and tenderness. This systematic review addresses the need to synthesise the dispersed omics data on fat deposition in sheep, cattle, pigs, poultry and camelids (with yak, buffalo, goat, duck and rabbit used ",
       "date": "2026-12-29",
       "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/93",
       "sourceName": "MDPI Animals",
-      "function": "Breeding & Genetics",
+      "function": "Nutrition & Feeding",
       "region": "Global",
       "rdType": "Research Paper",
       "tags": [
@@ -365,24 +1380,8 @@
       "date": "2026-12-29",
       "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/92",
       "sourceName": "MDPI Animals",
-      "function": "Animal Health",
-      "region": "Global",
-      "rdType": "Research Paper",
-      "tags": [
-        "RSS",
-        "MDPI Animals",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-91",
-      "title": "Animals, Vol. 17, Pages 91: Hippo Yawning: A Descriptive Report on Hippopotamus amphibius",
-      "summary": "Yawning is a behavior reported in many species of mammals. When a pod of hippos is observed in the evening, one usually sees many hippos yawn with their jaws wide open. Despite yawning being a very evident behavior in hippos, we know of no major studies focused on the function of this behavior aside from being an aspect of threatening encounters between adult males. This study focused on yawning i",
-      "date": "2026-12-29",
-      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/91",
-      "sourceName": "MDPI Animals",
       "function": "Nutrition & Feeding",
-      "region": "South Africa",
+      "region": "Global",
       "rdType": "Research Paper",
       "tags": [
         "RSS",
@@ -596,6 +1595,73 @@
       "tags": [
         "RSS",
         "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-kashmir-dairy-farmers-demand-minimum-",
+      "title": "Kashmir dairy farmers demand minimum procurement price of ₹75 per litre",
+      "summary": "The Kashmir Dairy Farmers Association (KDFA) has called for a minimum farmgate milk price of ₹75 per litre as production expenses rise faster than procurement payments. The association also announced a rate of ₹60 per kilogram from January 2027.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://dairynews.today/news/kashmir_dairy_farmers_demand_minimum_milk_procurement_price_of_rs_75_a_litre_9383763.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1093-jas-skag414",
+      "title": "Single-step genome-wide association study identifies candidate genes for milk production traits in Chinese Holstein cattle",
+      "summary": "Although numerous genome-wide association studies (GWAS) have identified loci associated with milk production traits, most have relied on conventional GWAS approaches that include only genotyped animals, requiring large genotyped populations to detect genomic regions associated with these complex traits with sufficient statistical power. Single-step genome-wide association study (ssGWAS) provides ",
+      "date": "2026-12-28",
+      "sourceUrl": "https://doi.org/10.1093/jas/skag414",
+      "sourceName": "Journal of Animal Science",
+      "function": "Breeding & Genetics",
+      "region": "Ethiopia",
+      "institution": "Wachemo University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3390-fermentation0004780515",
+      "title": "Fermented Foods of Portugal and Spain: Shared Heritage, Product Diversity, and Dietary Relevance",
+      "summary": "Background/Objectives: Fermented foods (FFs) are an important part of the culinary heritage of Spain and Portugal; however, information on their geographical distribution, production, and composition is dispersed across multiple sources. This study mapped FFs in both countries and summarised available information on their production, processing and selected nutritional characteristics. Methods: Da",
+      "date": "2026-12-28",
+      "sourceUrl": "https://doi.org/10.3390/fermentation0004780515",
+      "sourceName": "Fermentation",
+      "function": "Nutrition & Feeding",
+      "region": "Portugal",
+      "institution": "University of Évora",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-17221-113-2026-cjas",
+      "title": "Evaluation of automatic milking system data for predicting common health disorders in dairy cows",
+      "summary": "Automatic milking systems (AMS) provide continuous information on production, behaviour and health-related changes in dairy cows. We investigated 14 indicators derived from daily milk yield (MY), electrical conductivity (EC), milking interval (INT) and number of AMS visits (VIS), and assessed their association with mastitis (MAS), claw diseases and lameness (LAME) and reproductive disorders (REP) ",
+      "date": "2026-12-28",
+      "sourceUrl": "https://doi.org/10.17221/113/2026-cjas",
+      "sourceName": "Czech Journal of Animal Science",
+      "function": "Animal Health",
+      "region": "Czech Republic",
+      "institution": "Institute of Animal Science",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
         "auto-ingested"
       ]
     },
@@ -1216,7 +2282,7 @@
       "date": "2026-12-28",
       "sourceUrl": "https://doi.org/10.1017/s0022029926103021",
       "sourceName": "Journal of Dairy Research",
-      "function": "Nutrition & Feeding",
+      "function": "Animal Health",
       "region": "Portugal",
       "institution": "Universidade do Porto",
       "rdType": "Research Paper",
@@ -2252,22 +3318,6 @@
       ]
     },
     {
-      "id": "rss-DairyNews-today-https-dairynews-today-news-kashmir-dairy-farmers-demand-minimum-",
-      "title": "Kashmir dairy farmers demand minimum milk procurement price of Rs 75 a litre",
-      "summary": "The Kashmir Dairy Farmers Association called for a minimum procurement price of Rs 75 per litre in December 2026. The demand came amid increases in feed, fodder and labour costs.",
-      "date": "2026-12-27",
-      "sourceUrl": "https://dairynews.today/news/kashmir_dairy_farmers_demand_minimum_milk_procurement_price_of_rs_75_a_litre_9383763.html",
-      "sourceName": "DairyNews.today",
-      "function": "Nutrition & Feeding",
-      "region": "India",
-      "rdType": "Industry News",
-      "tags": [
-        "RSS",
-        "DairyNews.today",
-        "auto-ingested"
-      ]
-    },
-    {
       "id": "rss-DairyNews-today-https-dairynews-today-news-telangana-dairy-farmers-demand-single",
       "title": "Telangana dairy farmers demand single state brand and restoration of cooperative elections",
       "summary": "Dairy farmers in Telangana are calling for a “one state, one brand” policy. They also want democratic elections restored across the village, district and state tiers of the dairy cooperative system.",
@@ -2551,7 +3601,7 @@
       "date": "2026-12-25",
       "sourceUrl": "https://doi.org/10.3390/bios0004688713",
       "sourceName": "Biosensors",
-      "function": "Digital Platforms & Innovation",
+      "function": "Animal Health",
       "region": "Lithuania",
       "institution": "Lithuanian University of Health Sciences",
       "rdType": "Research Paper",
@@ -2976,6 +4026,23 @@
       "tags": [
         "RSS",
         "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1016-j-adbios-2026-100006",
+      "title": "Next-generation intelligent nanobiosensor platforms for dairy product monitoring: Advances in nanomaterials, biosensing technologies, and AI-driven food safety systems",
+      "summary": "Ensuring the safety, quality, and authenticity of milk and dairy products presents a significant challenge due to their high perishability and vulnerability to microbial contamination, mycotoxins, antibiotic residues, pesticides, hormones, and various chemical hazards. Traditional analytical methods, such as enzyme-linked immunosorbent assays (ELISA), chromatography, and mass spectrometry, provide",
+      "date": "2026-12-24",
+      "sourceUrl": "https://doi.org/10.1016/j.adbios.2026.100006",
+      "sourceName": "Advanced Biosensors",
+      "function": "Quality & Food Safety",
+      "region": "Iraq",
+      "institution": "University of Basrah",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
         "auto-ingested"
       ]
     },
@@ -3479,22 +4546,6 @@
       "tags": [
         "RSS",
         "Dairy Business",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-23",
-      "title": "Animals, Vol. 17, Pages 23: Difructose Anhydride III Supplementation in Lactating Sows Reduces Suckling Piglet Mortality and Enhances Body Weight Uniformity of Weaning Piglets&mdash;A Pilot Study",
-      "summary": "Difructose anhydride (DFA) III is a plant-derived, non-digestible prebiotic oligosaccharide that enhances intestinal absorption of minerals by transiently modulating epithelial tight junctions. In addition, DFA III promotes the growth of beneficial gut microbiota, improves intestinal health, and may enhance immune function. This pilot study evaluated the effects of DFA III supplementation in sows ",
-      "date": "2026-12-23",
-      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/23",
-      "sourceName": "MDPI Animals",
-      "function": "Animal Health",
-      "region": "Global",
-      "rdType": "Research Paper",
-      "tags": [
-        "RSS",
-        "MDPI Animals",
         "auto-ingested"
       ]
     },
