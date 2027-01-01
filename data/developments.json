@@ -1,11 +1,436 @@
 {
   "metadata": {
-    "lastRefreshed": "2026-12-31",
-    "nextRefresh": "2027-01-01",
-    "totalTracked": 20525,
+    "lastRefreshed": "2027-01-01",
+    "nextRefresh": "2027-01-02",
+    "totalTracked": 20554,
     "coverageStart": "2024-01-01"
   },
   "developments": [
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-clun-president-backs-leche-celta-inte",
+      "title": "CLUN president backs Leche Celta integration to expand investment capacity",
+      "summary": "José Ángel Blanco Purriños, president of CLUN (Cooperativas Lácteas Unidas), has defended its integration with Leche Celta to form CoRural, saying a larger group can invest more and generate wealth. His comments sought to reassure Galician farmers after Spain’s competition authority, the CNMC, approved the transaction on December 15.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://dairynews.today/news/clun_president_backs_leche_celta_integration_to_expand_investment_capacity_6536375.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Spain",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-estados-unidos-los-ingresos-c-rnicos-",
+      "title": "Dairy Herd Management: Beef revenues sustain US milk output, weighing on prices",
+      "summary": "Revenue from beef production is helping sustain US milk output and maintain pressure on milk prices, according to Karen Bohnert’s analysis published in Dairy Herd Management. January Class III milk futures settled near US$15.63 per 100 pounds (45.36 kilograms), approximately US$1.50 below their mid-December level.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://dairynews.today/news/estados_unidos_los_ingresos_c_rnicos_sostienen_la_oferta_l_ctea_y_presionan_sus_precios_6539671.html",
+      "sourceName": "DairyNews.today",
+      "function": "Robotics & AI",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-argentina-asigna-1-889-4-toneladas-de",
+      "title": "Argentina allocates 1,889.4 tonnes of dairy products for export to Colombia in 2027",
+      "summary": "Ten Argentine companies received allocations to sell dairy products to Colombia under preferential tariffs during 2027. The allocation covers 83.3% of the annual quota, following the resumption of shipments under this arrangement in 2026.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://dairynews.today/news/argentina_asigna_1_889_4_toneladas_de_l_cteos_para_exportar_a_colombia_en_2027_6007808.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Argentina",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-china-aplica-derechos-del-7-4-al-11-7",
+      "title": "China imposes 7.4%–11.7% duties on certain EU dairy products",
+      "summary": "Beijing is imposing countervailing duties on certain European dairy imports from February 13, 2026. The duties range from 7.4% to 11.7%, amid a trade dispute with the European Union.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://dairynews.today/news/china_aplica_derechos_del_7_4_al_11_7_a_determinados_l_cteos_europeos_2664780.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "China",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-147",
+      "title": "Animals, Vol. 17, Pages 147: Milk Microbiota Composition in Healthy, Subclinical and Clinical Mastitis in Dairy Cows",
+      "summary": "This cross-sectional study described the milk microbiota of clinically healthy Holstein cows and cows with subclinical or clinical mastitis on one farm in the Akmola Region, Kazakhstan. Milk from 30 cows was combined into three pools (10 cows per pool; one pool per health-status group). The V3&amp;ndash;V4 region of the 16S rRNA gene was sequenced using Illumina MiSeq and analyzed in QIIME 2. Baci",
+      "date": "2027-01-01",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/147",
+      "sourceName": "MDPI Animals",
+      "function": "Animal Health",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-145",
+      "title": "Animals, Vol. 17, Pages 145: Associations of Ovarian Ligation Timing and Post-Ligation Fattening Duration with Carcass Quality in Hanwoo Heifers and Cows",
+      "summary": "This retrospective observational study examined the associations of age at ovarian ligation and post-ligation fattening duration with the attainment of Quality Grade (QG) 1++ in female Hanwoo cattle. Clinical and slaughter records from 5353 animals (4149 heifers and 1204 cows) were analyzed separately by calving history. Exploratory cut-offs were derived using maximally selected rank statistics an",
+      "date": "2027-01-01",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/145",
+      "sourceName": "MDPI Animals",
+      "function": "Quality & Food Safety",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-142",
+      "title": "Animals, Vol. 17, Pages 142: Effects of Dietary Protein Sources on Metabolomics and Proteomics in the Beef Cow&ndash;Placenta&ndash;Calf Axis",
+      "summary": "Sixty periparturient Angus cows were assigned to four dietary groups (one pen of 15/group; pen = experimental unit). Six omics datasets&amp;mdash;metabolomics (plasma of cow and calf, placenta) and proteomics (serum of cow and calf, placenta)&amp;mdash;were generated (n = 6 and 4/group, respectively). With one pen per treatment, the treatment and pen are confounded; findings are exploratory and hy",
+      "date": "2027-01-01",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/142",
+      "sourceName": "MDPI Animals",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-141",
+      "title": "Animals, Vol. 17, Pages 141: Accuracy, Bias, and Ranking of Genomic Predictions for Carcass Traits in Hanwoo Cattle Using Cow- and Steer-Based Reference Populations",
+      "summary": "This study compared the accuracy and bias of genomic prediction for carcass traits in Hanwoo cattle using cow and steer reference populations. Phenotypic data were obtained from 19,168 steers and 6233 cows genotyped using the Illumina Hanwoo 50K SNP chip. For a fair comparison, 6174 steers were randomly selected to match the 6174 cows remaining after quality control (QC). Four carcass traits were ",
+      "date": "2027-01-01",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/141",
+      "sourceName": "MDPI Animals",
+      "function": "Breeding & Genetics",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-136",
+      "title": "Animals, Vol. 17, Pages 136: Nicotinic Acid in Ruminant Nutrition: Molecular Mechanisms, Metabolic Regulation, and Applications for Animal Health and Productivity",
+      "summary": "Nicotinic acid may regulate lipid mobilization in ruminants, but its effects on health and productivity remain inconsistent. This structured critical narrative review evaluates its gastrointestinal fate, bioavailability, molecular mechanisms, and nutritional applications. Literature searches through 28 October 2026 yielded 1065 unique PubMed records. We initially selected 54 publications and added",
+      "date": "2027-01-01",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/136",
+      "sourceName": "MDPI Animals",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-tard-guila-agromercados-uruguay-factu",
+      "title": "Tardáguila Agromercados: Uruguay's 2026 milk revenue projected at US$978 million despite lower prices",
+      "summary": "Tardáguila Agromercados projects that gross revenue from milk delivered to Uruguay's processors would rise by 2.8% in current US dollars compared with 2025. The increase in revenue would coincide with record volumes and a decline in the average price.",
+      "date": "2026-12-31",
+      "sourceUrl": "https://dairynews.today/news/tard_guila_agromercados_uruguay_facturar_a_us_978_millones_por_entregas_de_leche_en_2026_1916993.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Uruguay",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-riva-una-menor-oferta-podr-a-mejorar-",
+      "title": "Riva: Lower Argentine milk output could support prices in 2027",
+      "summary": "Riva expects Argentine milk production to stagnate or decline slightly in 2027, which could support prices. According to the industry leader, most dairy farms operated at a loss or with minimal margins during 2026.",
+      "date": "2026-12-31",
+      "sourceUrl": "https://dairynews.today/news/riva_una_menor_oferta_podr_a_mejorar_el_precio_de_la_leche_argentina_en_2027_9141510.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-spain-s-goat-milk-supplier-count-fall",
+      "title": "Spain’s goat milk supplier count falls nearly 31%; deliveries drop 8.4%",
+      "summary": "Spain’s monthly average of goat farmers reporting milk deliveries fell to 3,532 in January–April 2026, from 5,093 in 2021. Raw goat milk deliveries also declined year on year, while France recorded an increase.",
+      "date": "2026-12-31",
+      "sourceUrl": "https://dairynews.today/news/spain_s_goat_milk_supplier_count_falls_nearly_31_deliveries_drop_8_4_4629359.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "France",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-the-dairy-group-milk-prices-could-ret",
+      "title": "The Dairy Group: milk prices could return to about 39p/litre in January",
+      "summary": "Early signs of stabilisation in cheese markets suggest average milk prices could reach about 39p/litre in January, according to Nick Holt-Martyn, principal consultant at The Dairy Group. He expects broadly steady conditions during the first half of 2027, followed by improvement in the second half.",
+      "date": "2026-12-31",
+      "sourceUrl": "https://dairynews.today/news/the_dairy_group_milk_prices_could_return_to_about_39p_litre_in_january_8020358.html",
+      "sourceName": "DairyNews.today",
+      "function": "Dairy Processing",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-nddb-introduces-ten-point-plan-for-fa",
+      "title": "NDDB introduces ten-point plan for farmer-owned AI in India’s dairy sector",
+      "summary": "India’s National Dairy Development Board (NDDB) has outlined ten priorities for an affordable, farmer-owned artificial-intelligence ecosystem covering farms, milk collection, animal health and processing. The board aims to deliver practical benefits to farmers by December 2027 and plans to seek participation from cooperatives, producer organisations and technology partners.",
+      "date": "2026-12-31",
+      "sourceUrl": "https://dairynews.today/news/nddb_introduces_ten_point_plan_for_farmer_owned_ai_in_india_s_dairy_sector_9013989.html",
+      "sourceName": "DairyNews.today",
+      "function": "Animal Health",
+      "region": "India",
+      "company": "NDDB",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-hatsun-agro-product-s-retail-network-",
+      "title": "Hatsun Agro Product’s retail network exceeds 5,000 stores",
+      "summary": "Hatsun Agro Product Ltd announced on December 31st 2026 that its retail network had surpassed 5,000 stores across several formats. The Chennai-based dairy company described the expansion as part of its strategy to extend its direct-to-consumer presence and improve last-mile distribution.",
+      "date": "2026-12-31",
+      "sourceUrl": "https://dairynews.today/news/hatsun_agro_product_s_retail_network_exceeds_5_000_stores_1393955.html",
+      "sourceName": "DairyNews.today",
+      "function": "Marketing",
+      "region": "Global",
+      "company": "Hatsun",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-maharashtra-approves-1-211-7-million-",
+      "title": "Maharashtra approves ₹1,211.7 million to revive Udgir dairy plant",
+      "summary": "Maharashtra’s government has approved ₹1,211.7 million for the revival of its closed dairy-processing facility in Udgir, in Latur district. The announcement projects benefits for about 15,000 milk producers and direct jobs for more than 100 people.",
+      "date": "2026-12-31",
+      "sourceUrl": "https://dairynews.today/news/maharashtra_approves_1_211_7_million_to_revive_udgir_dairy_plant_3597715.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-india-plans-six-month-fodder-strategy",
+      "title": "India plans six-month fodder strategy after shortages at 811 farm-service centres",
+      "summary": "Andhra Pradesh is preparing a six-month plan to secure livestock fodder after shortages were reported across 811 Rythu Seva Kendras (RSKs). Chief Minister N Chandrababu Naidu has instructed officials to buy supplies from surplus areas, preserve them as silage and arrange deliveries to locations facing shortages.",
+      "date": "2026-12-31",
+      "sourceUrl": "https://dairynews.today/news/india_plans_six_month_fodder_strategy_after_shortages_at_811_farm_service_centres_4062630.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-dairy-processors-prioritise-cheese-an",
+      "title": "Dairy processors prioritise cheese and specialty proteins as demand grows",
+      "summary": "Dairy manufacturers in New Zealand, Europe and the United States are putting greater emphasis on cheese and specialised protein ingredients as demand expands for protein-rich foods. Revenue from whey is influencing how processors allocate milk, alongside returns from cheese and conventional dairy commodities.",
+      "date": "2026-12-31",
+      "sourceUrl": "https://dairynews.today/news/dairy_processors_prioritise_cheese_and_specialty_proteins_as_demand_grows_6943892.html",
+      "sourceName": "DairyNews.today",
+      "function": "Dairy Processing",
+      "region": "USA",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-67407-rppf-2026-2-116",
+      "title": "SEASONAL DISTRIBUTION OF UDDER-HEALTH STATUS AND ITS ASSOCIATION WITH MILK PRODUCTION AND COMPOSITION IN HOLSTEIN COWS",
+      "summary": "Mastitis represents a major production disease in dairy cattle, with substantial implications for udder health, milk yield, and milk composition. This study analysed the seasonal distribution of udder-health status and its associations with milk production in Holstein cows. The dataset comprised 2,509,222 test-day records collected from 01/2013 to 12/2022 within the national milk recording. Record",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.67407/rppf.2026.2.116",
+      "sourceName": "Works of the Faculty of Agriculture and Food Sciences University of Sarajevo",
+      "function": "Animal Health",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-67078-abr-255",
+      "title": "MITIGATING MASTITIS-RELATED MILK LOSS IN SMALLHOLDER DAIRY HERDS THROUGH EARLY DETECTION PROTOCOLS: EVALUATION OF SCREENING AND CONTROL STRATEGIES",
+      "summary": "Mastitis, the inflammation of the udder, is the most costly disease of dairy cattle, and its subclinical form — the inflammation that depresses the milk yield and raises the somatic cell count without the visible signs of the clinical disease — is especially insidious, for it passes unnoticed by the smallholder, who sees no sick cow and no abnormal milk and so does not treat it, while it quietly r",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.67078/abr.255",
+      "sourceName": "Agricultural and Biotechnological Reflections",
+      "function": "Animal Health",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-67407-rppf-2026-2-146",
+      "title": "APPLICATION OF INFRARED THERMOGRAPHY FOR THE ASSESSMENT OF UDDER SURFACE TEMPERATURE IN MARES",
+      "summary": "Infrared thermography (IRT) is a non-invasive technique with potential applications in veterinary medicine for monitoring surface temperature and assessing physiological changes. However, its application to the evaluation of the mare's mammary gland remains insufficiently investigated. The aim of this study was to assess the applicability of IRT for evaluating udder surface temperature in mares wi",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.67407/rppf.2026.2.146",
+      "sourceName": "Works of the Faculty of Agriculture and Food Sciences University of Sarajevo",
+      "function": "Digital Platforms & Innovation",
+      "region": "Croatia",
+      "institution": "University of Osijek",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1002-vetr-71547",
+      "title": "Effects of ultra‐diluted products on the health, metabolic profile and development of Holstein calves",
+      "summary": "BACKGROUND: Respiratory and enteric diseases are major causes of morbidity during calf rearing. This study evaluated the effects of supplementation with an ultra-diluted product on disease occurrence, metabolic profile and performance of Holstein calves from birth to 208 days of age. METHODS: One hundred female Holstein calves were randomly allocated to two groups (n = 50 per group). The control g",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.1002/vetr.71547",
+      "sourceName": "Veterinary Record",
+      "function": "Animal Health",
+      "region": "Brazil",
+      "institution": "Universidade Federal de Pelotas",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-67407-rppf-2026-2-129",
+      "title": "EFFECT OF LACTATION STAGE ON MILK PRODUCTION AND ESTIMATED AMMONIA EMISSIONS IN HOLSTEIN COWS",
+      "summary": "Reducing ammonia emissions from dairy production is an important component of improving the environmental sustainability of the dairy sector. The objective of this study was to evaluate changes in milk production and estimated ammonia emissions in Holstein cows according to lactation stage. Milk recording data were analysed, and cows were classified into four lactation-stage groups: <100, 100–200,",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.67407/rppf.2026.2.129",
+      "sourceName": "Works of the Faculty of Agriculture and Food Sciences University of Sarajevo",
+      "function": "Sustainability & Traceability",
+      "region": "Croatia",
+      "institution": "University of Osijek",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3389-fvets-2026-2002278",
+      "title": "Uterine microbial diversity in postpartum endometritis of beef cattle across different inflammation grades",
+      "summary": "Introduction Postpartum endometritis is a major infectious disease that limits reproductive efficiency in beef cattle, and its occurrence is closely linked to uterine dysbiosis. However, the patterns of microbial community restructuring associated with different clinical grades of endometritis remain unclear. Methods Postpartum beef cattle were classified into four groups based on clinical uterine",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.3389/fvets.2026.2002278",
+      "sourceName": "Frontiers in Veterinary Science",
+      "function": "Animal Health",
+      "region": "China",
+      "institution": "Ningxia University",
+      "company": "Genus",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-5398-tasj-2027-50-2-107",
+      "title": "Cellular Evaluation of Friesian Holstein Sperm Post-Sex-Sorting Treatment Using TLR7/8 Gene Ligand",
+      "summary": "The ability to predetermine offspring sex has considerable advantages in cattle production by improving reproductive efficiency. TLR7/8 ligand-mediated sperm sex-sorting using resiquimod (R848) has emerged as a promising alternative due to its simplicity and lower technical requirements. Therefore, this study aims to evaluate the effects of 0.03 μM R848 on sperm quality, mitochondrial membrane pot",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.5398/tasj.2027.50.2.107",
+      "sourceName": "Tropical Animal Science Journal",
+      "function": "Breeding & Genetics",
+      "region": "Indonesia",
+      "institution": "IPB University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-51755-turkvetj-2103351",
+      "title": "Bibliometric Analysis of Genome-Wide Association Studies in Cattle",
+      "summary": "This study maps the intellectual structure, publication output, collaboration, and thematic patterns of cattle genome-wide association studies (GWAS). We analyzed 1,118 articles published in 173 journals between 2008 and 2026. Bibliographic records were retrieved from the Web of Science Core Collection and analyzed using bibliometrix in R. The annual publication growth rate was 22.03%, and article",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.51755/turkvetj.2103351",
+      "sourceName": "Turkish Veterinary Journal",
+      "function": "Breeding & Genetics",
+      "region": "Turkey",
+      "institution": "Necmettin Erbakan University",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
     {
       "id": "rss-DairyNews-today-https-dairynews-today-news-dairynews-today-podvodit-itogi-2026-g",
       "title": "DairyNews.today reaches 2.9 million unique users in 2026",
@@ -362,6 +787,56 @@
       ]
     },
     {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-ncdfi-emarket-exceeds-50-billion-in-t",
+      "title": "NCDFI eMarket exceeds ₹50 billion in trades within nine months of FY 2026–27",
+      "summary": "NCDFI eMarket handled more than ₹50 billion in transactions during the opening nine months of FY 2026–27. It was the first time the Indian cooperative dairy marketplace had passed that value within a single financial year.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://dairynews.today/news/ncdfi_emarket_exceeds_50_billion_in_trades_within_nine_months_of_fy_2026_27_3654144.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1186-s40168-026-02589-1",
+      "title": "Unveiling the hidden biodiversity of chemosensitive microorganisms in the rare biosphere",
+      "summary": "Background Chemoreception plays a central role in microbial adaptability, influencing both community structure and interactions with the environment. However, many chemosensitive microorganisms occur at low abundances in natural ecosystems, limiting their detection and study using conventional metagenomic sequencing. This detection challenge is compounded by the fact that chemoreceptor (CR) genes ",
+      "date": "2026-12-30",
+      "sourceUrl": "https://doi.org/10.1186/s40168-026-02589-1",
+      "sourceName": "Microbiome",
+      "function": "Nutrition & Feeding",
+      "region": "Spain",
+      "institution": "Instituto Nacional de Investigación y Tecnología Agraria y Alimentaria",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3390-s0004783042",
+      "title": "Machine Learning in Agriculture: The Third Review (2021–2025)",
+      "summary": "As the third installment of an established review series, this study systematically synthesizes ML developments in agriculture during 2021–2025 using a holistic, cross-sectoral approach. It covers four major management domains: Crop (CM), Water (WM), Soil (SM), and Livestock Management (LM). In total, 2146 peer-reviewed journal articles were identified, screened, and analyzed. CM dominated the rev",
+      "date": "2026-12-30",
+      "sourceUrl": "https://doi.org/10.3390/s0004783042",
+      "sourceName": "Sensors",
+      "function": "Robotics & AI",
+      "region": "Greece",
+      "institution": "Centre for Research and Technology Hellas",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
       "id": "rss-DairyNews-today-https-dairynews-today-news-california-milk-output-falls-0-1-as-u",
       "title": "California milk output falls 0.1% as US cheese stocks rise 6%",
       "summary": "California’s milk production declined year on year in November 2026, while US refrigerated cheese inventories increased. Separately, USDA APHIS recorded 329 confirmed US screwworm cases by December 28, alongside cattle detections in Mexico close to the border.",
@@ -675,26 +1150,9 @@
       "date": "2026-12-30",
       "sourceUrl": "https://doi.org/10.1038/s44259-026-00291-8",
       "sourceName": "npj Antimicrobials and Resistance",
-      "function": "Animal Health",
+      "function": "Breeding & Genetics",
       "region": "USA",
       "institution": "University of Wisconsin–Madison",
-      "rdType": "Research Paper",
-      "tags": [
-        "OpenAlex",
-        "peer-reviewed",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "openalex-10-1186-s40168-026-02589-1",
-      "title": "Unveiling the hidden biodiversity of chemosensitive microorganisms in the rare biosphere",
-      "summary": "Background Chemoreception plays a central role in microbial adaptability, influencing both community structure and interactions with the environment. However, many chemosensitive microorganisms occur at low abundances in natural ecosystems, limiting their detection and study using conventional metagenomic sequencing. This detection challenge is compounded by the fact that chemoreceptor (CR) genes ",
-      "date": "2026-12-30",
-      "sourceUrl": "https://doi.org/10.1186/s40168-026-02589-1",
-      "sourceName": "Microbiome",
-      "function": "Nutrition & Feeding",
-      "region": "Spain",
-      "institution": "Instituto Nacional de Investigación y Tecnología Agraria y Alimentaria",
       "rdType": "Research Paper",
       "tags": [
         "OpenAlex",
@@ -712,23 +1170,6 @@
       "function": "Breeding & Genetics",
       "region": "China",
       "institution": "Ministry of Agriculture and Rural Affairs",
-      "rdType": "Research Paper",
-      "tags": [
-        "OpenAlex",
-        "peer-reviewed",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "openalex-10-3390-s0004783042",
-      "title": "Machine Learning in Agriculture: The Third Review (2021–2025)",
-      "summary": "As the third installment of an established review series, this study systematically synthesizes ML developments in agriculture during 2021–2025 using a holistic, cross-sectoral approach. It covers four major management domains: Crop (CM), Water (WM), Soil (SM), and Livestock Management (LM). In total, 2146 peer-reviewed journal articles were identified, screened, and analyzed. CM dominated the rev",
-      "date": "2026-12-30",
-      "sourceUrl": "https://doi.org/10.3390/s0004783042",
-      "sourceName": "Sensors",
-      "function": "Robotics & AI",
-      "region": "Greece",
-      "institution": "Centre for Research and Technology Hellas",
       "rdType": "Research Paper",
       "tags": [
         "OpenAlex",
@@ -2351,7 +2792,7 @@
       "date": "2026-12-28",
       "sourceUrl": "https://doi.org/10.24925/turjaf.v14is1.3982-3992.9210",
       "sourceName": "Turkish Journal of Agriculture - Food Science and Technology",
-      "function": "Digital Platforms & Innovation",
+      "function": "Robotics & AI",
       "region": "Turkey",
       "institution": "Bingöl University",
       "rdType": "Research Paper",
@@ -6956,6 +7397,22 @@
       ]
     },
     {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-uni-n-de-uniones-lactogal-pascual-mer",
+      "title": "Uni N De Uniones Lactogal Pascual Merger Could Control 15 Of Spanish Milk Production",
+      "summary": "A possible merger between Portugal’s Lactogal and Spain’s Pascual could place around 15% of Spanish milk production under one company, according to Unión de Uniones. The farmers’ organisation has raised concerns with Spain’s competition regulator, the CNMC, and requested closer scrutiny of consolidation in the dairy industry.",
+      "date": "2026-12-21",
+      "sourceUrl": "https://dairynews.today/news/uni_n_de_uniones_lactogal_pascual_merger_could_control_15_of_spanish_milk_production_7007834.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Spain",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
       "id": "rss-DairyNews-today-https-dairynews-today-news-ampi-consent-decree-imposes-1-5-milli",
       "title": "AMPI consent decree imposes $1.5 million penalty over alleged wastewater violations",
       "summary": "Associated Milk Producers, Inc. (AMPI) and the United States Department of Justice have entered into a consent decree addressing alleged wastewater violations at the dairy cooperative’s Iowa facility. The decree imposes a $1.5 million civil penalty; AMPI admits no liability to the United States for the conduct alleged in the complaint.",
@@ -10378,6 +10835,23 @@
       "tags": [
         "RSS",
         "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "epmc-10-3389-fvets-2026-1994372",
+      "title": "Research history review: conceptual evolution and metabolic regulation of ketosis in dairy cows.",
+      "summary": "Dairy cow ketosis is the most common metabolic disease in the perinatal period and seriously threatens the health and breeding performance of dairy cows. Traditional studies mainly attribute its etiology to liver metabolic dysfunction induced by negative energy balance during perinatal period. However, a single \"liver-centered theory\" is difficult to use to systematically explain its complex patho",
+      "date": "2026-12-16",
+      "sourceUrl": "https://doi.org/10.3389/fvets.2026.1994372",
+      "sourceName": "Europe PMC",
+      "function": "Animal Health",
+      "region": "China",
+      "institution": "Inner Mongolia Academy of Agricultural and Animal Husbandry Sciences",
+      "rdType": "Academic Study",
+      "tags": [
+        "Europe PMC",
+        "PubMed",
         "auto-ingested"
       ]
     },
