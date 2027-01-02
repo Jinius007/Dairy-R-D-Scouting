@@ -1,11 +1,188 @@
 {
   "metadata": {
-    "lastRefreshed": "2027-01-01",
-    "nextRefresh": "2027-01-02",
-    "totalTracked": 20554,
+    "lastRefreshed": "2027-01-02",
+    "nextRefresh": "2027-01-03",
+    "totalTracked": 20569,
     "coverageStart": "2024-01-01"
   },
   "developments": [
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-quesos-migue-ampliar-su-capacidad-de-",
+      "title": "Quesos Migue to increase daily processing capacity from 70,000 to 140,000 liters",
+      "summary": "Argentine company Quesos Migue is expanding its plant in Vedia, Buenos Aires province, to double the volume of milk it can process. The company plans to resume exports to Brazil in 2027 and use the additional capacity primarily to supply overseas markets.",
+      "date": "2027-01-02",
+      "sourceUrl": "https://dairynews.today/news/quesos_migue_ampliar_su_capacidad_de_70_000_a_140_000_litros_diarios_5051989.html",
+      "sourceName": "DairyNews.today",
+      "function": "Dairy Processing",
+      "region": "Brazil",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-154",
+      "title": "Animals, Vol. 17, Pages 154: Hemp Seed and Press Cake in Animal Nutrition: Feed Value, Species Responses and Quality of Animal-Derived Foods",
+      "summary": "Industrial hemp (Cannabis sativa L.) seed is pressed in Europe mainly for food-grade oil, leaving a press cake that is available as a regional protein feed. This review, based on a systematic search of five databases reported according to PRISMA and a narrative synthesis, evaluated whole seed and press cake as the main feed materials, with solvent-extracted meal, oil and other fractions considered",
+      "date": "2027-01-02",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/154",
+      "sourceName": "MDPI Animals",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-lactalis-tops-30-billion-in-revenue-a",
+      "title": "Lactalis tops €30 billion in revenue after more than 120 acquisitions",
+      "summary": "Lactalis has built a business with revenue exceeding €30 billion and approximately 85,000 employees. The family-controlled dairy group has completed more than 120 acquisitions since 2000, expanding internationally under Emmanuel Besnier.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://dairynews.today/news/lactalis_tops_30_billion_in_revenue_after_more_than_120_acquisitions_8428584.html",
+      "sourceName": "DairyNews.today",
+      "function": "Digital Platforms & Innovation",
+      "region": "Global",
+      "company": "Lactalis",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-cedarmore-ranks-among-ireland-s-four-",
+      "title": "Cedarmore ranks among Ireland’s four highest-classified dairy herds for 2026",
+      "summary": "Bryan and John O’Connor’s 180-cow Cedarmore Holsteins herd is among Ireland’s four highest-classified herds by average score for 2026, according to the Irish Holstein Friesian Association (IHFA). The brothers, who farm near Kanturk in County Cork, also own three of the five highest-classified cows that year.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://dairynews.today/news/cedarmore_ranks_among_ireland_s_four_highest_classified_dairy_herds_for_2026_3576399.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Ireland",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-coag-la-industria-propone-rebajas-mie",
+      "title": "Coag: dairies propose goat milk price cuts as feed costs rise 9.5%",
+      "summary": "The Coordinating Council of Farmers' and Livestock Breeders' Organisations (Coag) says dairy companies are proposing to cut the price paid for goat milk when renewing contracts for the next quarter. The organisation is calling for urgent measures to address rising farm costs and the loss of producers.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://dairynews.today/news/coag_la_industria_propone_rebajas_mientras_la_alimentaci_n_caprina_se_encarece_un_9_5_5228690.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-en-espa-a-las-elecciones-agrarias-de-",
+      "title": "Spain postpones agricultural representation elections in Castile and León from 2028 to 2029",
+      "summary": "The regional government of Castile and León has extended the interval between elections determining the representativeness of professional agricultural organisations (OPA) from five to six years. The change postpones the next election from 2028 to 2029 and has drawn opposition from the Union of Farmers of Castile and León (UCCL).",
+      "date": "2027-01-01",
+      "sourceUrl": "https://dairynews.today/news/en_espa_a_las_elecciones_agrarias_de_castilla_y_le_n_se_aplazan_a_2029_5554092.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Spain",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-vivere-bene-alcanz-17-locales-de-yogu",
+      "title": "Vivere Bene reached 17 frozen yogurt outlets in Argentina in December 2026",
+      "summary": "Argentine chain Vivere Bene reached 17 outlets in December 2026, according to franchise news website Franquisia. Its network spans Buenos Aires province, Santa Fe and Argentina’s capital.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://dairynews.today/news/vivere_bene_alcanz_17_locales_de_yogur_helado_en_argentina_en_diciembre_de_2026_1813481.html",
+      "sourceName": "DairyNews.today",
+      "function": "Product Development",
+      "region": "Argentina",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-teagasc-virtual-fencing-trial-finds-n",
+      "title": "Teagasc: virtual fencing trial finds no difference in milk yields",
+      "summary": "A Teagasc trial at Moorepark found comparable daily milk and milk-solids output per cow under virtual fencing and the comparison treatment. Researchers also recorded more audible warnings than electrical pulses from the collars, which they interpreted as evidence that cows responded to the sounds.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://dairynews.today/news/teagasc_virtual_fencing_trial_finds_no_difference_in_milk_yields_6293692.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "Ireland",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-sudha-dairy-plans-patna-mustard-oil-p",
+      "title": "Sudha Dairy plans Patna mustard oil plant processing 20 tonnes of seeds daily",
+      "summary": "Bihar’s Sudha Dairy plans to enter mustard oil production with a facility in Patna that could start operating in February 2027. The project would link purchases from mustard growers with edible-oil processing and the cooperative’s cattle-feed business.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://dairynews.today/news/sudha_dairy_plans_patna_mustard_oil_plant_processing_20_tonnes_of_seeds_daily_1599200.html",
+      "sourceName": "DairyNews.today",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-142",
+      "title": "Animals, Vol. 17, Pages 142: Effects of Dietary Protein Sources on Metabolomics and Proteomics in the Beef Cow&ndash;Placenta&ndash;Calf Axis",
+      "summary": "Sixty periparturient Angus cows were assigned to four dietary groups (one pen of 15/group; pen = experimental unit). Six omics datasets&amp;mdash;metabolomics (plasma of cow and calf, placenta) and proteomics (serum of cow and calf, placenta)&amp;mdash;were generated (n = 6 and 4/group, respectively). With one pen per treatment, the treatment and pen are confounded; findings are exploratory and hy",
+      "date": "2027-01-01",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/142",
+      "sourceName": "MDPI Animals",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-136",
+      "title": "Animals, Vol. 17, Pages 136: Nicotinic Acid in Ruminant Nutrition: Molecular Mechanisms, Metabolic Regulation, and Applications for Animal Health and Productivity",
+      "summary": "Nicotinic acid may regulate lipid mobilization in ruminants, but its effects on health and productivity remain inconsistent. This structured critical narrative review evaluates its gastrointestinal fate, bioavailability, molecular mechanisms, and nutritional applications. Literature searches through 28 October 2026 yielded 1065 unique PubMed records. We initially selected 54 publications and added",
+      "date": "2027-01-01",
+      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/136",
+      "sourceName": "MDPI Animals",
+      "function": "Nutrition & Feeding",
+      "region": "Global",
+      "rdType": "Research Paper",
+      "tags": [
+        "RSS",
+        "MDPI Animals",
+        "auto-ingested"
+      ]
+    },
     {
       "id": "rss-DairyNews-today-https-dairynews-today-news-clun-president-backs-leche-celta-inte",
       "title": "CLUN president backs Leche Celta integration to expand investment capacity",
@@ -103,22 +280,6 @@
       ]
     },
     {
-      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-142",
-      "title": "Animals, Vol. 17, Pages 142: Effects of Dietary Protein Sources on Metabolomics and Proteomics in the Beef Cow&ndash;Placenta&ndash;Calf Axis",
-      "summary": "Sixty periparturient Angus cows were assigned to four dietary groups (one pen of 15/group; pen = experimental unit). Six omics datasets&amp;mdash;metabolomics (plasma of cow and calf, placenta) and proteomics (serum of cow and calf, placenta)&amp;mdash;were generated (n = 6 and 4/group, respectively). With one pen per treatment, the treatment and pen are confounded; findings are exploratory and hy",
-      "date": "2027-01-01",
-      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/142",
-      "sourceName": "MDPI Animals",
-      "function": "Nutrition & Feeding",
-      "region": "Global",
-      "rdType": "Research Paper",
-      "tags": [
-        "RSS",
-        "MDPI Animals",
-        "auto-ingested"
-      ]
-    },
-    {
       "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-141",
       "title": "Animals, Vol. 17, Pages 141: Accuracy, Bias, and Ranking of Genomic Predictions for Carcass Traits in Hanwoo Cattle Using Cow- and Steer-Based Reference Populations",
       "summary": "This study compared the accuracy and bias of genomic prediction for carcass traits in Hanwoo cattle using cow and steer reference populations. Phenotypic data were obtained from 19,168 steers and 6233 cows genotyped using the Illumina Hanwoo 50K SNP chip. For a fair comparison, 6174 steers were randomly selected to match the 6174 cows remaining after quality control (QC). Four carcass traits were ",
@@ -135,18 +296,139 @@
       ]
     },
     {
-      "id": "rss-MDPI-Animals-https-www-mdpi-com-2076-2615-17-1-136",
-      "title": "Animals, Vol. 17, Pages 136: Nicotinic Acid in Ruminant Nutrition: Molecular Mechanisms, Metabolic Regulation, and Applications for Animal Health and Productivity",
-      "summary": "Nicotinic acid may regulate lipid mobilization in ruminants, but its effects on health and productivity remain inconsistent. This structured critical narrative review evaluates its gastrointestinal fate, bioavailability, molecular mechanisms, and nutritional applications. Literature searches through 28 October 2026 yielded 1065 unique PubMed records. We initially selected 54 publications and added",
-      "date": "2027-01-01",
-      "sourceUrl": "https://www.mdpi.com/2076-2615/17/1/136",
-      "sourceName": "MDPI Animals",
+      "id": "openalex-10-1016-j-chemosphere-2026-145192",
+      "title": "From feed to milk: Transfer dynamics of linear and branched perfluoroalkyl acids (PFAAs) in dairy goats (Capra aegagrus hircus)",
+      "summary": "From feed to milk: Transfer dynamics of linear and branched perfluoroalkyl acids (PFAAs) in dairy goats (Capra aegagrus hircus)",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.1016/j.chemosphere.2026.145192",
+      "sourceName": "Chemosphere",
       "function": "Nutrition & Feeding",
-      "region": "Global",
+      "region": "Germany",
+      "institution": "German Federal Institute for Risk Assessment (BfR)",
       "rdType": "Research Paper",
       "tags": [
-        "RSS",
-        "MDPI Animals",
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1016-j-compag-2026-112870",
+      "title": "Understanding Social Behaviour and Dynamics in Livestock Barns through AI- and Sensor-enabled Precision Livestock Farming: Evidence Mapping, Validation Reliability and Transferability",
+      "summary": "Automated sensing is extending precision livestock farming from individual behaviour to social dynamics. This systematic review develops a cross-species benchmark linking social constructs, reference standards, evaluation units and validation designs to the intended biological inference and operational farm decisions. Searches of Scopus and Web of Science, complemented by citation tracking, journa",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.1016/j.compag.2026.112870",
+      "sourceName": "Computers and Electronics in Agriculture",
+      "function": "Digital Platforms & Innovation",
+      "region": "Russia",
+      "institution": "Peoples' Friendship University of Russia",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1002-vms3-71401",
+      "title": "Dietary Pomegranate Seed Pulp Enhances Early‐Life Growth, Boosts Antioxidant System and Improves Faecal Score in Pre‐Weaned Holstein Calves Without Adverse Metabolic Effects",
+      "summary": "This study evaluated the effects of dietary pomegranate seed pulp (PSP) inclusion on growth performance, body conformation, antioxidant biomarkers, blood metabolites, faecal consistency and diarrhoea incidence in Holstein suckling calves. Twenty-four Holstein calves (3 days of age; initial body weight [IBW] 37.61 ± 1.35 kg) were randomly assigned to three treatments (n = 8 per group): CON (starter",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.1002/vms3.71401",
+      "sourceName": "Veterinary Medicine and Science",
+      "function": "Nutrition & Feeding",
+      "region": "Iran",
+      "institution": "University of Birjand",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3390-ani0004786541",
+      "title": "Concentrate Starch and Fibre Concentrations for Intensively Finished Lambs Offered Grass Silage: Intake, Growth and Carcass Traits",
+      "summary": "Swedish farmers have been advised to keep concentrate starch for finishing lambs below about 200 g/kg dry matter (DM). In two experiments, 76 crossbred lambs, housed in pairs in 21 ram-lamb and 18 ewe-lamb pens, were offered grass silage and ad libitum pelleted concentrates in which starch ranged from 195 to 329 g/kg DM and neutral detergent fibre (NDF) from 287 to 229 g/kg DM. Per 10 g/kg DM incr",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.3390/ani0004786541",
+      "sourceName": "Animals",
+      "function": "Nutrition & Feeding",
+      "region": "Sweden",
+      "institution": "Swedish University of Agricultural Sciences",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-1002-agf2-70041",
+      "title": "Escherichia coli O157:H7 in Food Safety: Contamination Sources, Pathogenesis, Detection Methods, and Control Strategies—A Comprehensive Review",
+      "summary": "Escherichia coli O157:H7 remains a premier global foodborne pathogen, causing severe conditions such as hemorrhagic colitis and hemolytic uremic syndrome (HUS). This comprehensive review explores the multifaceted nature of O157:H7, focusing on its contamination pathways, virulence mechanisms, and evolving control strategies. Ruminants, particularly cattle, are the primary reservoirs, with transmis",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.1002/agf2.70041",
+      "sourceName": "AgriFood: Journal of Agricultural Products for Food",
+      "function": "Animal Health",
+      "region": "Indonesia",
+      "institution": "Badan Pengawas Obat dan Makanan",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3389-fvets-2026-2002278",
+      "title": "Uterine microbial diversity in postpartum endometritis of beef cattle across different inflammation grades",
+      "summary": "Introduction Postpartum endometritis is a major infectious disease that limits reproductive efficiency in beef cattle, and its occurrence is closely linked to uterine dysbiosis. However, the patterns of microbial community restructuring associated with different clinical grades of endometritis remain unclear. Methods Postpartum beef cattle were classified into four groups based on clinical uterine",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.3389/fvets.2026.2002278",
+      "sourceName": "Frontiers in Veterinary Science",
+      "function": "Animal Health",
+      "region": "China",
+      "institution": "Ningxia University",
+      "company": "Genus",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-21924-cst-11-2-2026-2028",
+      "title": "Comparative label-free proteomics of longissimus dorsi muscle reveals distinct molecular profiles in Aceh and brahman cross cattle",
+      "summary": "The objective of this study was to compare the muscle proteomic profiles of Aceh and Brahman Cross cattle to identify breed-associated molecular signatures. Longissimus dorsi samples from six Aceh and three Brahman Cross males were subjected to trypsin-digestion and analysis by liquid chromatography-tandem mass spectrometry (LC-MS/MS). The identification of proteins was conducted using Proteome Di",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.21924/cst.11.2.2026.2028",
+      "sourceName": "Communications in Science and Technology",
+      "function": "Nutrition & Feeding",
+      "region": "Indonesia",
+      "institution": "Universitas Syiah Kuala",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "openalex-10-3390-app0004722035",
+      "title": "Individual and Breed Differences in Heat Tolerance and Resilience of Simmental and Holstein Friesian Cows in an Automatic Milking System",
+      "summary": "Heat stress reduces milk yield, but cows differ in how strongly they respond. We used daily records from an automatic milking system (2021–2026; 95,585 records of 131 cows: 72 Simmental, 59 Holstein Friesian) and an in-barn temperature–humidity index (THI) derived from a nearby weather station to quantify individual and breed differences in the response to heat. Because heat load was strongly conf",
+      "date": "2026-12-31",
+      "sourceUrl": "https://doi.org/10.3390/app0004722035",
+      "sourceName": "Applied Sciences",
+      "function": "Animal Welfare",
+      "region": "Romania",
+      "institution": "University of Life Sciences \"King Mihai I\" from Timisoara",
+      "rdType": "Research Paper",
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
         "auto-ingested"
       ]
     },
@@ -380,31 +662,13 @@
       ]
     },
     {
-      "id": "openalex-10-3389-fvets-2026-2002278",
-      "title": "Uterine microbial diversity in postpartum endometritis of beef cattle across different inflammation grades",
-      "summary": "Introduction Postpartum endometritis is a major infectious disease that limits reproductive efficiency in beef cattle, and its occurrence is closely linked to uterine dysbiosis. However, the patterns of microbial community restructuring associated with different clinical grades of endometritis remain unclear. Methods Postpartum beef cattle were classified into four groups based on clinical uterine",
-      "date": "2026-12-31",
-      "sourceUrl": "https://doi.org/10.3389/fvets.2026.2002278",
-      "sourceName": "Frontiers in Veterinary Science",
-      "function": "Animal Health",
-      "region": "China",
-      "institution": "Ningxia University",
-      "company": "Genus",
-      "rdType": "Research Paper",
-      "tags": [
-        "OpenAlex",
-        "peer-reviewed",
-        "auto-ingested"
-      ]
-    },
-    {
       "id": "openalex-10-5398-tasj-2027-50-2-107",
       "title": "Cellular Evaluation of Friesian Holstein Sperm Post-Sex-Sorting Treatment Using TLR7/8 Gene Ligand",
       "summary": "The ability to predetermine offspring sex has considerable advantages in cattle production by improving reproductive efficiency. TLR7/8 ligand-mediated sperm sex-sorting using resiquimod (R848) has emerged as a promising alternative due to its simplicity and lower technical requirements. Therefore, this study aims to evaluate the effects of 0.03 μM R848 on sperm quality, mitochondrial membrane pot",
       "date": "2026-12-31",
       "sourceUrl": "https://doi.org/10.5398/tasj.2027.50.2.107",
       "sourceName": "Tropical Animal Science Journal",
-      "function": "Breeding & Genetics",
+      "function": "Quality & Food Safety",
       "region": "Indonesia",
       "institution": "IPB University",
       "rdType": "Research Paper",
@@ -787,39 +1051,6 @@
       ]
     },
     {
-      "id": "rss-DairyNews-today-https-dairynews-today-news-ncdfi-emarket-exceeds-50-billion-in-t",
-      "title": "NCDFI eMarket exceeds ₹50 billion in trades within nine months of FY 2026–27",
-      "summary": "NCDFI eMarket handled more than ₹50 billion in transactions during the opening nine months of FY 2026–27. It was the first time the Indian cooperative dairy marketplace had passed that value within a single financial year.",
-      "date": "2026-12-30",
-      "sourceUrl": "https://dairynews.today/news/ncdfi_emarket_exceeds_50_billion_in_trades_within_nine_months_of_fy_2026_27_3654144.html",
-      "sourceName": "DairyNews.today",
-      "function": "Farm Management",
-      "region": "India",
-      "rdType": "Industry News",
-      "tags": [
-        "RSS",
-        "DairyNews.today",
-        "auto-ingested"
-      ]
-    },
-    {
-      "id": "openalex-10-1186-s40168-026-02589-1",
-      "title": "Unveiling the hidden biodiversity of chemosensitive microorganisms in the rare biosphere",
-      "summary": "Background Chemoreception plays a central role in microbial adaptability, influencing both community structure and interactions with the environment. However, many chemosensitive microorganisms occur at low abundances in natural ecosystems, limiting their detection and study using conventional metagenomic sequencing. This detection challenge is compounded by the fact that chemoreceptor (CR) genes ",
-      "date": "2026-12-30",
-      "sourceUrl": "https://doi.org/10.1186/s40168-026-02589-1",
-      "sourceName": "Microbiome",
-      "function": "Nutrition & Feeding",
-      "region": "Spain",
-      "institution": "Instituto Nacional de Investigación y Tecnología Agraria y Alimentaria",
-      "rdType": "Research Paper",
-      "tags": [
-        "OpenAlex",
-        "peer-reviewed",
-        "auto-ingested"
-      ]
-    },
-    {
       "id": "openalex-10-3390-s0004783042",
       "title": "Machine Learning in Agriculture: The Third Review (2021–2025)",
       "summary": "As the third installment of an established review series, this study systematically synthesizes ML developments in agriculture during 2021–2025 using a holistic, cross-sectoral approach. It covers four major management domains: Crop (CM), Water (WM), Soil (SM), and Livestock Management (LM). In total, 2146 peer-reviewed journal articles were identified, screened, and analyzed. CM dominated the rev",
@@ -833,6 +1064,22 @@
       "tags": [
         "OpenAlex",
         "peer-reviewed",
+        "auto-ingested"
+      ]
+    },
+    {
+      "id": "rss-DairyNews-today-https-dairynews-today-news-ncdfi-emarket-exceeds-50-billion-in-t",
+      "title": "NCDFI eMarket exceeds ₹50 billion in trades within nine months of FY 2026–27",
+      "summary": "NCDFI eMarket handled more than ₹50 billion in transactions during the opening nine months of FY 2026–27. It was the first time the Indian cooperative dairy marketplace had passed that value within a single financial year.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://dairynews.today/news/ncdfi_emarket_exceeds_50_billion_in_trades_within_nine_months_of_fy_2026_27_3654144.html",
+      "sourceName": "DairyNews.today",
+      "function": "Farm Management",
+      "region": "India",
+      "rdType": "Industry News",
+      "tags": [
+        "RSS",
+        "DairyNews.today",
         "auto-ingested"
       ]
     },
